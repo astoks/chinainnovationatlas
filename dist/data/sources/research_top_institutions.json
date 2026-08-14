@@ -1,0 +1,238 @@
+{
+  "_comment": "Top five China institutions by institution-credited works in each sector's OpenAlex topic set, 2025. Same query as the prefecture layers in research.<sector>.2025.json, read before aggregation. Coordinates are OpenAlex's institution geo, which is a city centroid rather than a campus address, so several Beijing bodies share one point and the atlas fans them apart. Fetched from OpenAlex for etl/openalex_research.html's topic sets.",
+  "ai": [
+    {
+      "rank": 1,
+      "id": "I99065089",
+      "n": "Tsinghua University",
+      "v": 241,
+      "city": "Beijing",
+      "lat": 39.9075,
+      "lng": 116.39723
+    },
+    {
+      "rank": 2,
+      "id": "I76130692",
+      "n": "Zhejiang University",
+      "v": 235,
+      "city": "Hangzhou",
+      "lat": 30.29365,
+      "lng": 120.16142
+    },
+    {
+      "rank": 3,
+      "id": "I82880672",
+      "n": "Beihang University",
+      "v": 228,
+      "city": "Beijing",
+      "lat": 39.9075,
+      "lng": 116.39723
+    },
+    {
+      "rank": 4,
+      "id": "I20231570",
+      "n": "Peking University",
+      "v": 227,
+      "city": "Beijing",
+      "lat": 39.9075,
+      "lng": 116.39723
+    },
+    {
+      "rank": 5,
+      "id": "I183067930",
+      "n": "Shanghai Jiao Tong University",
+      "v": 194,
+      "city": "Shanghai",
+      "lat": 31.22222,
+      "lng": 121.45806
+    }
+  ],
+  "semis": [
+    {
+      "rank": 1,
+      "id": "I19820366",
+      "n": "Chinese Academy of Sciences",
+      "v": 2650,
+      "city": "Beijing",
+      "lat": 39.9075,
+      "lng": 116.39723
+    },
+    {
+      "rank": 2,
+      "id": "I4210165038",
+      "n": "University of Chinese Academy of Sciences",
+      "v": 1323,
+      "city": "Beijing",
+      "lat": 39.9075,
+      "lng": 116.39723
+    },
+    {
+      "rank": 3,
+      "id": "I76130692",
+      "n": "Zhejiang University",
+      "v": 831,
+      "city": "Hangzhou",
+      "lat": 30.29365,
+      "lng": 120.16142
+    },
+    {
+      "rank": 4,
+      "id": "I126520041",
+      "n": "University of Science and Technology of China",
+      "v": 753,
+      "city": "Hefei",
+      "lat": 31.86389,
+      "lng": 117.28083
+    },
+    {
+      "rank": 5,
+      "id": "I20231570",
+      "n": "Peking University",
+      "v": 705,
+      "city": "Beijing",
+      "lat": 39.9075,
+      "lng": 116.39723
+    }
+  ],
+  "biotech": [
+    {
+      "rank": 1,
+      "id": "I200296433",
+      "n": "Chinese Academy of Medical Sciences & Peking Union Medical College",
+      "v": 246,
+      "city": "Beijing",
+      "lat": 39.9075,
+      "lng": 116.39723
+    },
+    {
+      "rank": 2,
+      "id": "I19820366",
+      "n": "Chinese Academy of Sciences",
+      "v": 245,
+      "city": "Beijing",
+      "lat": 39.9075,
+      "lng": 116.39723
+    },
+    {
+      "rank": 3,
+      "id": "I157773358",
+      "n": "Sun Yat-sen University",
+      "v": 166,
+      "city": "Guangzhou",
+      "lat": 23.11667,
+      "lng": 113.25
+    },
+    {
+      "rank": 4,
+      "id": "I20231570",
+      "n": "Peking University",
+      "v": 146,
+      "city": "Beijing",
+      "lat": 39.9075,
+      "lng": 116.39723
+    },
+    {
+      "rank": 5,
+      "id": "I24185976",
+      "n": "Sichuan University",
+      "v": 135,
+      "city": "Chengdu",
+      "lat": 30.66667,
+      "lng": 104.06667
+    }
+  ],
+  "robotics": [
+    {
+      "rank": 1,
+      "id": "I204983213",
+      "n": "Harbin Institute of Technology",
+      "v": 849,
+      "city": "Harbin",
+      "lat": 45.75,
+      "lng": 126.65
+    },
+    {
+      "rank": 2,
+      "id": "I19820366",
+      "n": "Chinese Academy of Sciences",
+      "v": 567,
+      "city": "Beijing",
+      "lat": 39.9075,
+      "lng": 116.39723
+    },
+    {
+      "rank": 3,
+      "id": "I82880672",
+      "n": "Beihang University",
+      "v": 558,
+      "city": "Beijing",
+      "lat": 39.9075,
+      "lng": 116.39723
+    },
+    {
+      "rank": 4,
+      "id": "I183067930",
+      "n": "Shanghai Jiao Tong University",
+      "v": 556,
+      "city": "Shanghai",
+      "lat": 31.22222,
+      "lng": 121.45806
+    },
+    {
+      "rank": 5,
+      "id": "I99065089",
+      "n": "Tsinghua University",
+      "v": 523,
+      "city": "Beijing",
+      "lat": 39.9075,
+      "lng": 116.39723
+    }
+  ],
+  "nev": [
+    {
+      "rank": 1,
+      "id": "I99065089",
+      "n": "Tsinghua University",
+      "v": 493,
+      "city": "Beijing",
+      "lat": 39.9075,
+      "lng": 116.39723
+    },
+    {
+      "rank": 2,
+      "id": "I204983213",
+      "n": "Harbin Institute of Technology",
+      "v": 404,
+      "city": "Harbin",
+      "lat": 45.75,
+      "lng": 126.65
+    },
+    {
+      "rank": 3,
+      "id": "I76569877",
+      "n": "Southeast University",
+      "v": 354,
+      "city": "Nanjing",
+      "lat": 32.06167,
+      "lng": 118.77778
+    },
+    {
+      "rank": 4,
+      "id": "I125839683",
+      "n": "Beijing Institute of Technology",
+      "v": 341,
+      "city": "Beijing",
+      "lat": 39.9075,
+      "lng": 116.39723
+    },
+    {
+      "rank": 5,
+      "id": "I76130692",
+      "n": "Zhejiang University",
+      "v": 315,
+      "city": "Hangzhou",
+      "lat": 30.29365,
+      "lng": 120.16142
+    }
+  ]
+}

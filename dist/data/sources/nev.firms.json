@@ -1,0 +1,634 @@
+{
+ "_comment": "Curated roster of the principal Chinese new-energy-vehicle organisations — the named-entity layer behind the NEV sector page. Scope: carmakers with a volume NEV line, cell manufacturers, and the upstream materials, drivetrain and charging firms whose primary identity is the NEV chain. Deliberately NOT a market census: it is a hand-maintained roster of the organisations that define the sector, so counts are indicative and additions are a judgement call. Placed at the operating headquarters, not the registered address or the plant — BYD sits in Shenzhen though it assembles in a dozen prefectures, and CATL in Ningde though its gigafactories are national. No street coordinates are held: each entry carries only its prefecture adcode and the map draws one marker per prefecture at the centroid. Each firm carries a `listing` field: the exchange and ticker where it is directly listed, `private`, `state` for a public-sector body, or `unit:<parent>` where the entity is a division of a listed group rather than a listed company itself. Listings are a stable, checkable fact and are given as of the roster date. Market capitalisation, valuation and funding-raised fields are deliberately NOT held: they move daily, this atlas has no market-data feed connected, and a number typed in by hand would be stale the day it was written. The section reports listed-versus-private composition instead, which is what the roster can actually support. A few entries also carry a `sites` list: prefectures that matter for the firm but are not its headquarters — for the vehicle and cell tiers these are the assembly and cell plants, so NIO shows Hefei, where NIO China is run and both its plants sit, though the group is headquartered in Shanghai. Announced-but-unbuilt sites, sales companies and R&D offices are excluded. These are printed on the entry but counted nowhere: every tally and every map marker still uses one headquarters per firm, so the roster cannot double-count. Reading production geography off this layer is a mistake — it is a headquarters layer with plant annotations, not a plant register.",
+ "label": "China NEV companies (curated roster)",
+ "source": "Compiled from company disclosures, exchange filings and MIIT vehicle-model approvals",
+ "confidence": "curated",
+ "asOf": "2026-07",
+ "tiers": {
+  "automaker": {
+   "en": "Vehicle manufacturer",
+   "zh": "整车企业",
+   "c": "#ec3013",
+   "note": "Builds and sells complete vehicles"
+  },
+  "battery": {
+   "en": "Cell manufacturer",
+   "zh": "动力电池企业",
+   "c": "#0b6f68",
+   "note": "Makes traction cells and packs"
+  },
+  "material": {
+   "en": "Materials & components",
+   "zh": "材料与零部件",
+   "c": "#8a6f00",
+   "note": "Cathode, anode, separator, electrolyte, drivetrain"
+  },
+  "charging": {
+   "en": "Charging & hydrogen",
+   "zh": "充电与氢能",
+   "c": "#4a4442",
+   "note": "Charging networks and fuel-cell systems"
+  }
+ },
+ "firms": [
+  {
+   "en": "BYD",
+   "zh": "比亚迪",
+   "ad": 440300,
+   "tier": "automaker",
+   "model": "Han · Qin · Song",
+   "founded": 1995,
+   "note": "The largest NEV maker by volume, and the only one making its own cells",
+   "listing": "SZSE 002594 · HKEX 1211",
+   "sites": [
+    {
+     "ad": 610100
+    },
+    {
+     "ad": 430100
+    },
+    {
+     "ad": 340100
+    },
+    {
+     "ad": 320400
+    },
+    {
+     "ad": 370100
+    },
+    {
+     "ad": 410100
+    },
+    {
+     "ad": 350100
+    }
+   ]
+  },
+  {
+   "en": "Geely Holding",
+   "zh": "吉利控股",
+   "ad": 330100,
+   "tier": "automaker",
+   "model": "Zeekr · Galaxy",
+   "founded": 1986,
+   "note": "Multi-brand group spanning Zeekr, Galaxy and Volvo",
+   "listing": "unit:Geely Auto · HKEX 0175",
+   "sites": [
+    {
+     "ad": 330200,
+     "note": "Hangzhou Bay and Zeekr plants"
+    },
+    {
+     "ad": 610100,
+     "note": "Zeekr"
+    },
+    {
+     "ad": 510100
+    },
+    {
+     "ad": 430300
+    }
+   ]
+  },
+  {
+   "en": "SAIC Motor",
+   "zh": "上汽集团",
+   "ad": 310000,
+   "tier": "automaker",
+   "model": "MG · Roewe · IM",
+   "founded": 1955,
+   "note": "Largest state automaker; the Wuling joint venture dominates the low-cost EV segment",
+   "listing": "SSE 600104",
+   "sites": [
+    {
+     "ad": 320100
+    },
+    {
+     "ad": 410100
+    },
+    {
+     "ad": 350900
+    },
+    {
+     "ad": 450200,
+     "note": "Wuling joint venture"
+    }
+   ]
+  },
+  {
+   "en": "Changan Automobile",
+   "zh": "长安汽车",
+   "ad": 500000,
+   "tier": "automaker",
+   "model": "Deepal · Avatr",
+   "founded": 1862,
+   "note": "Central-SOE automaker, the anchor of Chongqing's vehicle cluster",
+   "listing": "SZSE 000625",
+   "sites": [
+    {
+     "ad": 340100,
+     "note": "Avatr and Deepal"
+    },
+    {
+     "ad": 320100
+    }
+   ]
+  },
+  {
+   "en": "Chery",
+   "zh": "奇瑞汽车",
+   "ad": 340200,
+   "tier": "automaker",
+   "model": "iCar · Exeed",
+   "founded": 1997,
+   "note": "Wuhu's municipal champion and China's largest vehicle exporter",
+   "listing": "HKEX 9973",
+   "sites": [
+    {
+     "ad": 410200
+    },
+    {
+     "ad": 150600
+    }
+   ]
+  },
+  {
+   "en": "Great Wall Motor",
+   "zh": "长城汽车",
+   "ad": 130600,
+   "tier": "automaker",
+   "model": "Ora · Wey · Tank",
+   "founded": 1984,
+   "note": "Baoding-based; pivoted from pickups and SUVs into plug-in hybrids",
+   "listing": "SSE 601633 · HKEX 2333",
+   "sites": [
+    {
+     "ad": 371100
+    },
+    {
+     "ad": 321000
+    },
+    {
+     "ad": 500000
+    },
+    {
+     "ad": 330400,
+     "note": "Pinghu"
+    }
+   ]
+  },
+  {
+   "en": "Dongfeng Motor",
+   "zh": "东风汽车",
+   "ad": 420100,
+   "tier": "automaker",
+   "model": "Voyah · Nammi",
+   "founded": 1969,
+   "note": "Central SOE built around Wuhan's Second Automobile Works",
+   "listing": "HKEX 0489",
+   "sites": [
+    {
+     "ad": 420600
+    },
+    {
+     "ad": 420300
+    },
+    {
+     "ad": 320900
+    }
+   ]
+  },
+  {
+   "en": "FAW Group",
+   "zh": "中国一汽",
+   "ad": 220100,
+   "tier": "automaker",
+   "model": "Hongqi",
+   "founded": 1953,
+   "note": "The original state automaker; Hongqi is the state limousine marque",
+   "listing": "state",
+   "sites": [
+    {
+     "ad": 120000
+    },
+    {
+     "ad": 440600
+    },
+    {
+     "ad": 370200
+    }
+   ]
+  },
+  {
+   "en": "GAC Group",
+   "zh": "广汽集团",
+   "ad": 440100,
+   "tier": "automaker",
+   "model": "Aion · Hyptec",
+   "founded": 1997,
+   "note": "Guangzhou SOE whose Aion line is a fleet and ride-hail mainstay",
+   "listing": "SSE 601238 · HKEX 2238",
+   "sites": [
+    {
+     "ad": 430100
+    }
+   ]
+  },
+  {
+   "en": "NIO",
+   "zh": "蔚来",
+   "ad": 310000,
+   "tier": "automaker",
+   "model": "ET · ES · Onvo",
+   "founded": 2014,
+   "note": "Premium EV maker built on battery swapping; manufactures in Hefei",
+   "listing": "NYSE NIO · HKEX 9866",
+   "sites": [
+    {
+     "ad": 340100,
+     "note": "NIO China headquarters and both assembly plants"
+    }
+   ]
+  },
+  {
+   "en": "Li Auto",
+   "zh": "理想汽车",
+   "ad": 110000,
+   "tier": "automaker",
+   "model": "L6 · L7 · L9 · Mega",
+   "founded": 2015,
+   "note": "Range-extender SUVs; the first of the EV startups to reach sustained profit",
+   "listing": "NASDAQ LI · HKEX 2015",
+   "sites": [
+    {
+     "ad": 320400
+    }
+   ]
+  },
+  {
+   "en": "XPeng",
+   "zh": "小鹏汽车",
+   "ad": 440100,
+   "tier": "automaker",
+   "model": "P7 · G6 · Mona",
+   "founded": 2014,
+   "note": "Assisted-driving-led EV maker, also building eVTOL and a humanoid",
+   "listing": "NYSE XPEV · HKEX 9868",
+   "sites": [
+    {
+     "ad": 441200
+    },
+    {
+     "ad": 420100
+    }
+   ]
+  },
+  {
+   "en": "Xiaomi Auto",
+   "zh": "小米汽车",
+   "ad": 110000,
+   "tier": "automaker",
+   "model": "SU7 · YU7",
+   "founded": 2021,
+   "note": "The consumer-electronics entrant; first delivery 2024",
+   "listing": "unit:Xiaomi · HKEX 1810"
+  },
+  {
+   "en": "Leapmotor",
+   "zh": "零跑汽车",
+   "ad": 330100,
+   "tier": "automaker",
+   "model": "C10 · B10",
+   "founded": 2015,
+   "note": "Vertically integrated value-segment maker, part-owned by Stellantis",
+   "listing": "HKEX 9863",
+   "sites": [
+    {
+     "ad": 330700
+    }
+   ]
+  },
+  {
+   "en": "Seres",
+   "zh": "赛力斯",
+   "ad": 500000,
+   "tier": "automaker",
+   "model": "Aito 问界",
+   "founded": 1986,
+   "note": "Builds the Aito line with Huawei's cockpit and driving stack",
+   "listing": "SSE 601127"
+  },
+  {
+   "en": "BAIC BluePark",
+   "zh": "北汽蓝谷",
+   "ad": 110000,
+   "tier": "automaker",
+   "model": "Arcfox · Stelato",
+   "founded": 2009,
+   "note": "BAIC's NEV arm; the Stelato line is a second Huawei partnership",
+   "listing": "SSE 600733",
+   "sites": [
+    {
+     "ad": 321100,
+     "note": "Arcfox"
+    }
+   ]
+  },
+  {
+   "en": "SAIC-GM-Wuling",
+   "zh": "上汽通用五菱",
+   "ad": 450200,
+   "tier": "automaker",
+   "model": "Hongguang MINI EV",
+   "founded": 2002,
+   "note": "Liuzhou joint venture that made the sub-¥50k city EV a mass product",
+   "listing": "unit:SAIC joint venture",
+   "sites": [
+    {
+     "ad": 370200
+    }
+   ]
+  },
+  {
+   "en": "CATL",
+   "zh": "宁德时代",
+   "ad": 350900,
+   "tier": "battery",
+   "model": "LFP · Qilin · Shenxing",
+   "founded": 2011,
+   "note": "The world's largest traction-cell maker; roughly a third of global supply",
+   "listing": "SZSE 300750 · HKEX 3750",
+   "sites": [
+    {
+     "ad": 320400,
+     "note": "Liyang"
+    },
+    {
+     "ad": 511500
+    },
+    {
+     "ad": 630100
+    },
+    {
+     "ad": 441200
+    },
+    {
+     "ad": 410300
+    }
+   ]
+  },
+  {
+   "en": "CALB",
+   "zh": "中创新航",
+   "ad": 320400,
+   "tier": "battery",
+   "model": "One-Stop cells",
+   "founded": 2007,
+   "note": "Changzhou cell maker supplying GAC, Xpeng and Xiaomi",
+   "listing": "HKEX 3931",
+   "sites": [
+    {
+     "ad": 350200
+    },
+    {
+     "ad": 510100
+    },
+    {
+     "ad": 420100
+    },
+    {
+     "ad": 340100
+    }
+   ]
+  },
+  {
+   "en": "Gotion High-Tech",
+   "zh": "国轩高科",
+   "ad": 340100,
+   "tier": "battery",
+   "model": "JTM packs",
+   "founded": 2006,
+   "note": "Hefei cell maker, part-owned by Volkswagen",
+   "listing": "SZSE 002074",
+   "sites": [
+    {
+     "ad": 450200
+    },
+    {
+     "ad": 320600
+    },
+    {
+     "ad": 360900,
+     "note": "lithium resource base"
+    }
+   ]
+  },
+  {
+   "en": "EVE Energy",
+   "zh": "亿纬锂能",
+   "ad": 441300,
+   "tier": "battery",
+   "model": "Large cylindrical",
+   "founded": 2001,
+   "note": "Huizhou maker spanning consumer, traction and storage cells",
+   "listing": "SZSE 300014",
+   "sites": [
+    {
+     "ad": 420800
+    },
+    {
+     "ad": 510100
+    },
+    {
+     "ad": 530300
+    }
+   ]
+  },
+  {
+   "en": "SVOLT Energy",
+   "zh": "蜂巢能源",
+   "ad": 320400,
+   "tier": "battery",
+   "model": "Short-blade cells",
+   "founded": 2018,
+   "note": "Spun out of Great Wall Motor, now supplying third parties",
+   "listing": "private",
+   "sites": [
+    {
+     "ad": 330500
+    },
+    {
+     "ad": 510100
+    }
+   ]
+  },
+  {
+   "en": "Sunwoda",
+   "zh": "欣旺达",
+   "ad": 440300,
+   "tier": "battery",
+   "model": "HEV/BEV packs",
+   "founded": 1997,
+   "note": "Shenzhen pack assembler that moved upstream into cells",
+   "listing": "SZSE 300207",
+   "sites": [
+    {
+     "ad": 360100
+    },
+    {
+     "ad": 370400
+    }
+   ]
+  },
+  {
+   "en": "Ganfeng Lithium",
+   "zh": "赣锋锂业",
+   "ad": 360500,
+   "tier": "material",
+   "model": "Lithium compounds",
+   "founded": 2000,
+   "note": "Upstream lithium chemicals and increasingly cells",
+   "listing": "SZSE 002460 · HKEX 1772"
+  },
+  {
+   "en": "Tianqi Lithium",
+   "zh": "天齐锂业",
+   "ad": 510100,
+   "tier": "material",
+   "model": "Lithium hydroxide",
+   "founded": 1992,
+   "note": "Chengdu lithium refiner with Australian and Chilean resources",
+   "listing": "SZSE 002466 · HKEX 9696"
+  },
+  {
+   "en": "Yunnan Energy New Material",
+   "zh": "恩捷股份",
+   "ad": 530400,
+   "tier": "material",
+   "model": "Wet separator film",
+   "founded": 1996,
+   "note": "The largest supplier of wet-process separator film",
+   "listing": "SZSE 002812"
+  },
+  {
+   "en": "Guangzhou Tinci Materials",
+   "zh": "天赐材料",
+   "ad": 440100,
+   "tier": "material",
+   "model": "Electrolyte",
+   "founded": 2000,
+   "note": "Leading electrolyte and lithium-salt maker",
+   "listing": "SZSE 002709"
+  },
+  {
+   "en": "Putailai",
+   "zh": "璞泰来",
+   "ad": 310000,
+   "tier": "material",
+   "model": "Anode · coater",
+   "founded": 2012,
+   "note": "Anode material plus the coating equipment to make it",
+   "listing": "SSE 603659"
+  },
+  {
+   "en": "Shanshan",
+   "zh": "杉杉股份",
+   "ad": 330200,
+   "tier": "material",
+   "model": "Artificial graphite anode",
+   "founded": 1992,
+   "note": "Ningbo anode maker, also in polarising film",
+   "listing": "SSE 600884"
+  },
+  {
+   "en": "Huayou Cobalt",
+   "zh": "华友钴业",
+   "ad": 330400,
+   "tier": "material",
+   "model": "Cathode precursor",
+   "founded": 2002,
+   "note": "Cobalt and nickel refining into cathode precursors",
+   "listing": "SSE 603799"
+  },
+  {
+   "en": "Beijing Easpring",
+   "zh": "当升科技",
+   "ad": 110000,
+   "tier": "material",
+   "model": "High-nickel cathode",
+   "founded": 2001,
+   "note": "Cathode maker spun out of the Beijing metallurgy institute",
+   "listing": "SZSE 300073"
+  },
+  {
+   "en": "Inovance",
+   "zh": "汇川技术",
+   "ad": 440300,
+   "tier": "material",
+   "model": "Electric drive · inverter",
+   "founded": 2003,
+   "note": "Industrial-automation group and a top-three traction inverter supplier",
+   "listing": "SZSE 300124"
+  },
+  {
+   "en": "Sanhua Intelligent Controls",
+   "zh": "三花智控",
+   "ad": 330600,
+   "tier": "material",
+   "model": "Thermal management",
+   "founded": 1984,
+   "note": "Vehicle thermal-management valves and pumps",
+   "listing": "SZSE 002050"
+  },
+  {
+   "en": "Tuopu Group",
+   "zh": "拓普集团",
+   "ad": 330200,
+   "tier": "material",
+   "model": "Chassis · actuators",
+   "founded": 1983,
+   "note": "Ningbo tier-one supplier, a core Tesla and NIO vendor",
+   "listing": "SSE 601689"
+  },
+  {
+   "en": "TELD",
+   "zh": "特来电",
+   "ad": 370200,
+   "tier": "charging",
+   "model": "Public DC network",
+   "founded": 2014,
+   "note": "The largest public charging network by connector count",
+   "listing": "unit:TGOOD · SZSE 300001"
+  },
+  {
+   "en": "Star Charge",
+   "zh": "星星充电",
+   "ad": 320400,
+   "tier": "charging",
+   "model": "Public DC network",
+   "founded": 2014,
+   "note": "Changzhou charging operator and hardware maker",
+   "listing": "private"
+  },
+  {
+   "en": "SinoHytec",
+   "zh": "亿华通",
+   "ad": 110000,
+   "tier": "charging",
+   "model": "Fuel-cell stacks",
+   "founded": 2012,
+   "note": "The leading hydrogen fuel-cell system supplier for buses and trucks",
+   "listing": "SSE 688339"
+  },
+  {
+   "en": "Refire",
+   "zh": "重塑能源",
+   "ad": 310000,
+   "tier": "charging",
+   "model": "Fuel-cell systems",
+   "founded": 2015,
+   "note": "Shanghai fuel-cell systems for commercial vehicles",
+   "listing": "HKEX 2570"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>China Innovation Atlas — teaser</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2f2; --ink:#201e1d; --accent:#ec3013;
+    --heading:"Archivo",system-ui,sans-serif;
+  }
+  html,body{margin:0;background:#88857f}
+  #teaser{
+    width:1600px;height:900px;position:relative;overflow:hidden;
+    background:var(--bg);color:var(--ink);font-family:var(--heading);
+    display:grid;grid-template-columns:1fr 900px;
+  }
+  .left{padding:64px 56px 56px 72px;display:flex;flex-direction:column;position:relative;z-index:2}
+  .mark{display:flex;align-items:center;gap:15px;margin-bottom:64px}
+  .mark img{width:66px;height:auto}
+  .mark span{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+    line-height:1.5;max-width:190px}
+  h1{font-size:88px;font-weight:900;line-height:.9;letter-spacing:-.035em;margin:0 0 24px}
+  h1 em{font-style:normal;color:var(--accent)}
+  .lede{font-size:19px;font-weight:500;line-height:1.42;max-width:455px;margin:0 0 auto;
+    text-wrap:pretty;color:#3a3735}
+  .rule{height:3px;background:var(--ink);width:455px;margin-bottom:20px}
+  .stats{display:grid;grid-template-columns:repeat(4,auto);gap:0 34px;width:max-content}
+  .stat b{display:block;font-size:33px;font-weight:800;line-height:1;letter-spacing:-.02em;
+    font-variant-numeric:tabular-nums}
+  .stat i{display:block;font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.1em;
+    text-transform:uppercase;margin-top:7px;color:#615d5a;max-width:98px;line-height:1.35}
+  .right{position:relative}
+  #map{position:absolute;inset:0}
+  .maplab{position:absolute;left:40px;bottom:74px;font-size:10.5px;font-weight:700;
+    letter-spacing:.1em;text-transform:uppercase;color:#615d5a;z-index:3;white-space:nowrap}
+  .scale{position:absolute;left:40px;bottom:48px;display:flex;align-items:center;gap:10px;z-index:3}
+  .scale .sw{display:flex}
+  .scale .sw i{width:26px;height:9px;display:block}
+  .scale span{font-size:10px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;
+    color:#615d5a;white-space:nowrap}
+  .url{margin-top:26px;font-size:12px;font-weight:700;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+</style>
+</head>
+<body>
+<div id="teaser">
+  <div class="left">
+    <div class="mark">
+      <img src="assets/atlas-mark.png" alt="">
+      <span>China<br>Innovation<br>Atlas</span>
+    </div>
+    <h1>China<br>Innovation<br><em>Atlas</em></h1>
+    <div class="lede">Where industrial policy actually lands — six priority sectors and four
+      infrastructure layers, mapped across all 369 prefectures.</div>
+    <div class="rule"></div>
+    <div class="stats">
+      <div class="stat"><b>369</b><i>Prefectures</i></div>
+      <div class="stat"><b>988</b><i>CAC AI filings</i></div>
+      <div class="stat"><b>165k</b><i>Research credits</i></div>
+      <div class="stat"><b>23k</b><i>Power stations</i></div>
+    </div>
+    <div class="url">chinainnovationatlas.org</div>
+  </div>
+  <div class="right">
+    <canvas id="map" width="1800" height="1800"></canvas>
+    <div class="maplab">Composite innovation index · prefecture level</div>
+    <div class="scale"><div class="sw" id="sw"></div><span>Low → High</span></div>
+  </div>
+</div>
+<script src="cia-teaser-map.js"></script>
+</body>
+</html>

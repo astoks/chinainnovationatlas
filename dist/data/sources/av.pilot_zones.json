@@ -1,0 +1,328 @@
+{
+ "id": "av-pilot-zones-2026",
+ "label": "National vehicle-road-cloud integration pilot cities (车路云一体化应用试点)",
+ "source": "MIIT and four-ministry pilot designation, with city V2X/ICV award notices 2019–2026 compiled from Chinese public-procurement portals",
+ "confidence": "reported",
+ "asOf": "2026-07",
+ "_comment": "The 20 cities designated under the national vehicle-road-cloud integration pilot (车路云一体化应用试点), 19 of which are held here — the twentieth is in the designation but carries no compiled record in the source. Two kinds of evidence sit side by side and are NOT comparable. Twelve cities carry a PROCUREMENT record: total V2X and intelligent-connected-vehicle award value 2019–2026, the number of award notices, and the largest single contract, compiled from public tender portals. Seven carry an OPERATIONS record instead: open test-road kilometres, permitted pilot fleet and the number of permitted operators. A city has one or the other, never both, so any national total is a total over a subset — stated as such wherever one appears. The procurement figures carry a specific and serious caveat: several of the largest notices quote announced PROJECT-INVESTMENT figures rather than contract prices, which is why Chengdu reads ¥17.23bn and Ordos ¥4.69bn against Hefei's ¥989M. Those two cities dominate any sum and the sum is not a measure of money contracted. Built from the Embodied Innovation in China research prototype.",
+ "counts": {
+  "cities": 19,
+  "withProcurement": 12,
+  "withOperations": 7,
+  "awardedM": 24844,
+  "notices": 183,
+  "roadKm": 7206,
+  "fleet": 4280,
+  "permits": 149
+ },
+ "zones": [
+  {
+   "key": "chengdu",
+   "name": "Chengdu",
+   "ad": 510100,
+   "status": "Test-base construction",
+   "summary": "A Sino-German test-base play: Chengdu’s headline V2X total is dominated by large announced-investment figures for the Sino-German Intelligent-Connected-Vehicle Sichuan Test Base.",
+   "v2xAwardedM": 17230,
+   "notices": 43,
+   "largestM": 2610,
+   "model": "Chengdu’s procurement record concentrates on the Sino-German ICV Sichuan Test Base in Longquanyi — exhibition-centre landscaping, a closed test track and supporting roads. Several of the largest notices quote announced project-investment figures rather than contract prices, so the ¥17.23bn city total substantially overstates money actually contracted.",
+   "actors": [
+    "Sino-German ICV Sichuan Test Base",
+    "Chengdu Economic-Tech Dev Zone"
+   ]
+  },
+  {
+   "key": "ordos",
+   "name": "Ordos",
+   "ad": 150600,
+   "status": "Manufacturing base + VRC pilot",
+   "summary": "A Chery-anchored NEV/ICV manufacturing base, with Kangbashi district running a vehicle-road-cloud pilot advised by national institutions.",
+   "v2xAwardedM": 4690,
+   "notices": 18,
+   "largestM": 2300,
+   "model": "Ordos’s largest notices quote the announced investment of the Chery (Ordos) NEV-ICV standardised-factory park; contracted V2X work centres on the Kangbashi-district VRC pilot and heavy-truck corridors, with consulting won by Beijing’s national ICV institute (CICV) and the operator of Beijing’s High-Level AV Demonstration Zone.",
+   "actors": [
+    "Chery 奇瑞",
+    "CICV 国汽(北京)",
+    "北京车网科技",
+    "广盛源集团"
+   ]
+  },
+  {
+   "key": "hefei",
+   "name": "Hefei",
+   "ad": 340100,
+   "status": "National testing / quality centre",
+   "summary": "Home to the National ICV & EV Quality Supervision & Inspection Centre and a Yangtze-Delta ICV industrial park in the Baohe economic zone.",
+   "v2xAwardedM": 989.4,
+   "notices": 30,
+   "largestM": 420.5,
+   "model": "Hefei’s V2X spending is anchored by the National ICV & EV Quality Supervision and Inspection Centre and a big-data centre in the Baohe Economic Development Zone (Yangtze-Delta ICV park), plus CAS-spinoff industry-education training bases.",
+   "actors": [
+    "National ICV & EV Quality Centre",
+    "合肥中科谷科技",
+    "艾伦教育科技"
+   ]
+  },
+  {
+   "key": "wuxi",
+   "name": "Wuxi",
+   "ad": 320200,
+   "status": "National IoV pioneer zone",
+   "summary": "China’s national vehicle-networking pioneer zone, building an ICV/AV pilot corridor (Xihu Road, plot C) and an industry incubation park.",
+   "v2xAwardedM": 835.5,
+   "notices": 12,
+   "largestM": 354.7,
+   "model": "Wuxi — home of China’s first national IoV (车联网) pilot zone — concentrates V2X spending on the Xihu Road AV pilot section (plot C: survey, construction, fit-out) and an ICV industry incubation park, largely in the Wuxi New District.",
+   "actors": [
+    "无锡车联网先导区 (National IoV)",
+    "南京中汽智能科技"
+   ]
+  },
+  {
+   "key": "suzhou",
+   "name": "Suzhou",
+   "ad": 320500,
+   "status": "Demonstration-zone build-out",
+   "summary": "A Yangcheng-Lake demonstration project in the High-Speed-Rail New City (Xiangcheng) — also Momenta’s home base.",
+   "v2xAwardedM": 255.1,
+   "notices": 13,
+   "largestM": 195.6,
+   "model": "Suzhou’s V2X spending centres on the Yangcheng West Lake ICV infrastructure demonstration project and the High-Speed-Rail New City intelligent-driving pilot zone in Xiangcheng — infrastructure, fit-out and operations-port works. Xiangcheng’s HSR New City is also the home base of AV software firm Momenta.",
+   "actors": [
+    "Momenta 初速度",
+    "苏州高铁新城",
+    "阳澄湖示范区"
+   ]
+  },
+  {
+   "key": "haikou",
+   "name": "Haikou",
+   "ad": 460100,
+   "status": "VRC integration pilot (2026)",
+   "summary": "A 2026 vehicle-road-cloud integration pilot: Haikou’s V2X value arrives almost entirely with a four-lot city vehicle-road-cloud project.",
+   "v2xAwardedM": 238.7,
+   "notices": 15,
+   "largestM": 165.3,
+   "model": "Haikou’s contracted V2X spending is concentrated in the 2026 vehicle-road-cloud integration application pilot (four lots), reflecting Hainan’s 2024 national VRC designation; earlier activity was the Boao Lecheng ICV pilot construction.",
+   "actors": [
+    "海口车路云 VRC pilot",
+    "博鳌乐城 Boao Lecheng"
+   ]
+  },
+  {
+   "key": "nanjing",
+   "name": "Nanjing",
+   "ad": 320100,
+   "status": "Architecture + lab R&D",
+   "summary": "A Jiangning industrial-architecture project plus a cluster of Purple Mountain Laboratories software awards.",
+   "v2xAwardedM": 184.4,
+   "notices": 9,
+   "largestM": 116,
+   "model": "Nanjing’s largest V2X award industrialises a new-generation ICV vehicle architecture in Jiangning; a distinctive set of smaller awards equips Purple Mountain Laboratories (紫金山实验室) with VRC network-resilience, security and C-V2X testing systems.",
+   "actors": [
+    "中汽创智 CAIC",
+    "紫金山实验室 PML",
+    "北京灰度科技",
+    "南京炫维科技"
+   ]
+  },
+  {
+   "key": "changsha",
+   "name": "Changsha",
+   "ad": 430100,
+   "status": "Cloud-control + industrial park",
+   "summary": "An ICV cloud-control platform and the Xiangjiang ICV industrial park in the Xiangjiang New Area.",
+   "v2xAwardedM": 144.5,
+   "notices": 6,
+   "largestM": 36.1,
+   "model": "Changsha’s V2X spending centres on an ICV cloud-control management platform and the Xiangjiang ICV industrial park (resettlement-housing power works), with a G319 highway V2X safety-warning system — anchored in the Xiangjiang New Area (Yuelu), a long-running AV test bed.",
+   "actors": [
+    "湘江智能 Xiangjiang",
+    "希迪智驾 CiDi",
+    "Baidu Apollo"
+   ]
+  },
+  {
+   "key": "jinan",
+   "name": "Jinan",
+   "ad": 370100,
+   "status": "VRC pilot (2026)",
+   "summary": "A late, concentrated bet: Jinan’s V2X spending arrives in 2026 with the Qibu (New-Old Energy Conversion Starter Zone) vehicle-road-cloud pilot.",
+   "v2xAwardedM": 143.8,
+   "notices": 15,
+   "largestM": 55.9,
+   "model": "Jinan’s contracted V2X value is dominated by the 2026 Qibu District VRC pilot — roadside intelligent infrastructure and a city-level service / cloud-control platform. Earlier awards are small vocational-training purchases won by local education-tech and IT suppliers.",
+   "actors": [
+    "山东星科智能",
+    "山东确信信息",
+    "盛创智慧教育",
+    "山东车网智联"
+   ]
+  },
+  {
+   "key": "shenyang",
+   "name": "Shenyang",
+   "ad": 210100,
+   "status": "Early-stage pilot",
+   "summary": "A single large Dadong-district urban-renewal package plus a vehicle-road-cloud planning study — a nascent pilot.",
+   "v2xAwardedM": 70.3,
+   "notices": 2,
+   "largestM": 69,
+   "model": "Shenyang’s extracted V2X record is thin: a Dadong-district urban-renewal project (Phase I) procuring ICV materials and equipment, and a 2024 vehicle-road-cloud integration planning-consulting study — consistent with an early-stage pilot.",
+   "actors": [
+    "沈阳大东区城市更新",
+    "Shenyang VRC plan"
+   ]
+  },
+  {
+   "key": "hangzhou",
+   "name": "Hangzhou",
+   "ad": 330100,
+   "status": "Road-operations pilots",
+   "summary": "Small, road-operations-led spending — smart bus stops, expressway VRC integration, and Xiaoshan traffic-police roadside equipment.",
+   "v2xAwardedM": 31.5,
+   "notices": 12,
+   "largestM": 8.1,
+   "model": "Hangzhou’s V2X procurement is modest and operations-oriented: a Shixin South Road V2X project with smart bus stops in Xiaoshan, an expressway vehicle-road-cloud digital upgrade won by the provincial SOE design institute, and Xiaoshan / Tonglu traffic-police roadside-equipment packages.",
+   "actors": [
+    "浙江省机电设计研究院",
+    "萧山交警 Xiaoshan"
+   ]
+  },
+  {
+   "key": "fuzhou",
+   "name": "Fuzhou",
+   "ad": 350100,
+   "status": "Intelligent-transport pilot",
+   "summary": "Small-scale: an intelligent-transport pilot demonstration and vocational ICV training laboratories.",
+   "v2xAwardedM": 30.9,
+   "notices": 8,
+   "largestM": 9.9,
+   "model": "Fuzhou’s V2X procurement is small — an intelligent-transport pilot demonstration (ICV application works and transport infrastructure) plus vocational ICV training laboratories won by Xiamen-based education-equipment suppliers and a state-backed data institute.",
+   "actors": [
+    "福州数据技术研究院",
+    "厦门益诚科教设备",
+    "厦门多为教育科技"
+   ]
+  },
+  {
+   "key": "wuhan",
+   "name": "Wuhan",
+   "ad": 420100,
+   "status": "Large-scale commercial service",
+   "summary": "A large-scale robotaxi deployment centered on broad operating geography and rapid fleet expansion.",
+   "roadKm": 3379,
+   "fleet": 1000,
+   "permits": 19,
+   "model": "Wuhan provides a test of fleet scale: autonomous services operate across a wide road network, making the city a key case for studying operational economics, remote assistance, and the relationship between AV fleets and municipal infrastructure.",
+   "actors": [
+    "Baidu Apollo",
+    "Dongfeng",
+    "Wuhan municipal government"
+   ]
+  },
+  {
+   "key": "shanghai",
+   "name": "Shanghai",
+   "ad": 310000,
+   "status": "Demonstration-zone deployment",
+   "summary": "An automotive manufacturing center linking AV trials to OEM production and regional supply chains.",
+   "roadKm": 1003,
+   "fleet": 720,
+   "permits": 28,
+   "model": "Shanghai connects autonomous-driving pilots with an established automotive industrial base. Its demonstration zones illuminate how OEMs, software firms, and district governments coordinate testing and commercialization.",
+   "actors": [
+    "SAIC",
+    "AutoX",
+    "Momenta",
+    "Shanghai municipal government"
+   ]
+  },
+  {
+   "key": "guangzhou",
+   "name": "Guangzhou",
+   "ad": 440100,
+   "status": "Robotaxi pilots",
+   "summary": "A major robotaxi market embedded in the Pearl River Delta automotive and technology ecosystem.",
+   "roadKm": 833,
+   "fleet": 610,
+   "permits": 22,
+   "model": "Guangzhou combines long-running robotaxi pilots with strong local OEM capacity. The city offers a view into how operators move from test fleets toward paid service and deeper vehicle integration.",
+   "actors": [
+    "WeRide",
+    "Pony.ai",
+    "GAC",
+    "Guangzhou municipal government"
+   ]
+  },
+  {
+   "key": "shenzhen",
+   "name": "Shenzhen",
+   "ad": 440300,
+   "status": "Driverless testing",
+   "summary": "A technology and EV manufacturing hub with an early legal framework for driverless road testing.",
+   "roadKm": 771,
+   "fleet": 690,
+   "permits": 26,
+   "model": "Shenzhen pairs a dense private technology ecosystem with local rulemaking. It is a useful case for examining how EV manufacturing, autonomy startups, and urban transport regulation reinforce one another.",
+   "actors": [
+    "DeepRoute.ai",
+    "Pony.ai",
+    "BYD",
+    "Shenzhen municipal government"
+   ]
+  },
+  {
+   "key": "beijing",
+   "name": "Beijing",
+   "ad": 110000,
+   "status": "Commercial pilots",
+   "summary": "A policy and software hub where national platforms meet tightly governed urban demonstration zones.",
+   "roadKm": 600,
+   "fleet": 850,
+   "permits": 34,
+   "model": "Beijing combines a dense autonomy software ecosystem with purpose-built demonstration areas, especially in Yizhuang. The city highlights the role of municipal licensing, high-definition infrastructure, and platform coordination.",
+   "actors": [
+    "Baidu Apollo",
+    "Pony.ai",
+    "WeRide",
+    "BAIC",
+    "NavInfo"
+   ]
+  },
+  {
+   "key": "chongqing",
+   "name": "Chongqing",
+   "ad": 500000,
+   "status": "Complex-road testing",
+   "summary": "A complex topographic test bed connected to a major inland automotive manufacturing cluster.",
+   "roadKm": 500,
+   "fleet": 320,
+   "permits": 14,
+   "model": "Chongqing’s hills, bridges, tunnels, and varied road environments provide unusually demanding conditions for autonomous systems. Its profile links vehicle testing to inland industrial upgrading.",
+   "actors": [
+    "Changan",
+    "Baidu Apollo",
+    "Chongqing municipal government"
+   ]
+  },
+  {
+   "key": "changchun",
+   "name": "Changchun",
+   "ad": 220100,
+   "status": "Manufacturer-led pilot",
+   "summary": "China’s automaking heartland, where state giant FAW and its Hongqi marque anchor a manufacturer-led autonomous-driving program.",
+   "roadKm": 120,
+   "fleet": 90,
+   "permits": 6,
+   "model": "Changchun is the birthplace of Chinese automaking — FAW (First Automobile Works, est. 1953) and its premium Hongqi brand are headquartered here. The city’s AV pilot is manufacturer-led: Hongqi-based robotaxis (with Baidu Apollo) and intelligent-connected-vehicle testing are tied to the Changchun Automobile Economic & Technological Development Zone, linking autonomy to a deep production base.",
+   "actors": [
+    "FAW",
+    "Hongqi",
+    "Baidu Apollo",
+    "Changchun municipal government"
+   ]
+  }
+ ]
+}

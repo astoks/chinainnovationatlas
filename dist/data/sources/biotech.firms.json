@@ -1,0 +1,477 @@
+{
+ "_comment": "Curated roster of the principal Chinese biotech and pharmaceutical organisations — the named-entity layer behind the biotech sector page. Scope: innovative-drug developers, the CRO and CDMO service tier, genomics and in-vitro diagnostics, medical devices, and vaccine makers. Deliberately NOT a market census: China has thousands of pharmaceutical registrants, and this is a hand-maintained roster of the organisations that define the frontier, so counts are indicative and additions are a judgement call. Placed at the operating headquarters, which for this sector often differs from the manufacturing base — WuXi AppTec is run from Shanghai though the campus that named it is in Wuxi. No street coordinates are held: each entry carries a prefecture adcode and the map draws one marker per prefecture at the centroid. Each firm carries a `listing` field: the exchange and ticker where it is directly listed, `private`, `state` for a public-sector body, or `unit:<parent>` where the entity is a division of a listed group rather than a listed company itself. Listings are a stable, checkable fact and are given as of the roster date. Market capitalisation, valuation and funding-raised fields are deliberately NOT held: they move daily, this atlas has no market-data feed connected, and a number typed in by hand would be stale the day it was written. The section reports listed-versus-private composition instead, which is what the roster can actually support. A few entries also carry a `sites` list: prefectures that matter for the firm but are not its headquarters — for the vehicle and cell tiers these are the assembly and cell plants, so NIO shows Hefei, where NIO China is run and both its plants sit, though the group is headquartered in Shanghai. Announced-but-unbuilt sites, sales companies and R&D offices are excluded. These are printed on the entry but counted nowhere: every tally and every map marker still uses one headquarters per firm, so the roster cannot double-count. Reading production geography off this layer is a mistake — it is a headquarters layer with plant annotations, not a plant register.",
+ "label": "China biotech and pharmaceutical companies (curated roster)",
+ "source": "Compiled from company disclosures, HKEX and STAR Market filings, and NMPA approval records",
+ "confidence": "curated",
+ "asOf": "2026-07",
+ "tiers": {
+  "innovator": {
+   "en": "Innovative-drug developer",
+   "zh": "创新药企业",
+   "c": "#ec3013",
+   "note": "Novel therapeutics — biologics, small molecules, cell and gene"
+  },
+  "service": {
+   "en": "CRO / CDMO",
+   "zh": "研发生产服务",
+   "c": "#0b6f68",
+   "note": "Contract research, development and manufacturing"
+  },
+  "genomics": {
+   "en": "Genomics & diagnostics",
+   "zh": "基因与诊断",
+   "c": "#8a6f00",
+   "note": "Sequencing, in-vitro diagnostics, reagents"
+  },
+  "device": {
+   "en": "Medical devices",
+   "zh": "医疗器械",
+   "c": "#4a4442",
+   "note": "Imaging, interventional and monitoring equipment"
+  },
+  "vaccine": {
+   "en": "Vaccines & blood products",
+   "zh": "疫苗与血制品",
+   "c": "#6b4fa0",
+   "note": "Human vaccines and plasma derivatives"
+  }
+ },
+ "firms": [
+  {
+   "en": "BeiGene",
+   "zh": "百济神州",
+   "ad": 110000,
+   "tier": "innovator",
+   "model": "Brukinsa · Tevimbra",
+   "founded": 2010,
+   "note": "The first Chinese biotech to build a global commercial oncology franchise",
+   "listing": "HKEX 6160 · SSE 688235 · NASDAQ",
+   "sites": [
+    {
+     "ad": 310000,
+     "note": "commercial operations"
+    },
+    {
+     "ad": 440300,
+     "note": "biologics plant"
+    }
+   ]
+  },
+  {
+   "en": "Jiangsu Hengrui Pharmaceuticals",
+   "zh": "恒瑞医药",
+   "ad": 320700,
+   "tier": "innovator",
+   "model": "Camrelizumab",
+   "founded": 1970,
+   "note": "The largest domestic pharma by R&D spend; Lianyungang-based",
+   "listing": "SSE 600276 · HKEX 1276"
+  },
+  {
+   "en": "Innovent Biologics",
+   "zh": "信达生物",
+   "ad": 320500,
+   "tier": "innovator",
+   "model": "Tyvyt · Mazdutide",
+   "founded": 2011,
+   "note": "Suzhou BioBAY anchor tenant; broad oncology and metabolic pipeline",
+   "listing": "HKEX 1801"
+  },
+  {
+   "en": "Akeso",
+   "zh": "康方生物",
+   "ad": 442000,
+   "tier": "innovator",
+   "model": "Ivonescimab",
+   "founded": 2012,
+   "note": "Zhongshan developer of bispecific antibodies",
+   "listing": "HKEX 9926"
+  },
+  {
+   "en": "Hansoh Pharmaceutical",
+   "zh": "翰森制药",
+   "ad": 320700,
+   "tier": "innovator",
+   "model": "Aumolertinib",
+   "founded": 1995,
+   "note": "Lianyungang innovator, latterly a prolific out-licensor",
+   "listing": "HKEX 3692"
+  },
+  {
+   "en": "CSPC Pharmaceutical",
+   "zh": "石药集团",
+   "ad": 130100,
+   "tier": "innovator",
+   "model": "Duomeisu · NUOXINTONG",
+   "founded": 1997,
+   "note": "Shijiazhuang group spanning generics and novel formulations",
+   "listing": "HKEX 1093"
+  },
+  {
+   "en": "Junshi Biosciences",
+   "zh": "君实生物",
+   "ad": 310000,
+   "tier": "innovator",
+   "model": "Loqtorzi",
+   "founded": 2012,
+   "note": "First Chinese PD-1 approved by the FDA",
+   "listing": "HKEX 1877 · SSE 688180"
+  },
+  {
+   "en": "Zai Lab",
+   "zh": "再鼎医药",
+   "ad": 310000,
+   "tier": "innovator",
+   "model": "Zejula · Vyvgart",
+   "founded": 2014,
+   "note": "In-licensing model paired with its own discovery engine",
+   "listing": "NASDAQ ZLAB · HKEX 9688"
+  },
+  {
+   "en": "Legend Biotech",
+   "zh": "传奇生物",
+   "ad": 320100,
+   "tier": "innovator",
+   "model": "Carvykti",
+   "founded": 2014,
+   "note": "Nanjing CAR-T developer partnered with Johnson & Johnson",
+   "listing": "NASDAQ LEGN"
+  },
+  {
+   "en": "Fosun Pharma",
+   "zh": "复星医药",
+   "ad": 310000,
+   "tier": "innovator",
+   "model": "Hanlikang · Carteyva",
+   "founded": 1994,
+   "note": "Diversified Shanghai group across biosimilars, CAR-T and devices",
+   "listing": "SSE 600196 · HKEX 2196"
+  },
+  {
+   "en": "Betta Pharmaceuticals",
+   "zh": "贝达药业",
+   "ad": 330100,
+   "tier": "innovator",
+   "model": "Icotinib · Ensartinib",
+   "founded": 2003,
+   "note": "Hangzhou developer of the first domestic targeted lung-cancer drug",
+   "listing": "SZSE 300558"
+  },
+  {
+   "en": "RemeGen",
+   "zh": "荣昌生物",
+   "ad": 370600,
+   "tier": "innovator",
+   "model": "Disitamab vedotin",
+   "founded": 2008,
+   "note": "Yantai developer of antibody-drug conjugates and telitacicept",
+   "listing": "HKEX 9995 · SSE 688331"
+  },
+  {
+   "en": "Kelun-Biotech",
+   "zh": "科伦博泰",
+   "ad": 510100,
+   "tier": "innovator",
+   "model": "Sacituzumab tirumotecan",
+   "founded": 2016,
+   "note": "Chengdu ADC developer; large Merck licensing deal",
+   "listing": "HKEX 6990"
+  },
+  {
+   "en": "3SBio",
+   "zh": "三生制药",
+   "ad": 210100,
+   "tier": "innovator",
+   "model": "TPIAO · 707",
+   "founded": 1993,
+   "note": "Shenyang biologics maker; PD-1/VEGF bispecific licensed to Pfizer",
+   "listing": "HKEX 1530"
+  },
+  {
+   "en": "Duality Biologics",
+   "zh": "映恩生物",
+   "ad": 310000,
+   "tier": "innovator",
+   "model": "DB-1303",
+   "founded": 2020,
+   "note": "Shanghai ADC specialist built on out-licensing",
+   "listing": "HKEX 9606"
+  },
+  {
+   "en": "Hutchmed",
+   "zh": "和黄医药",
+   "ad": 310000,
+   "tier": "innovator",
+   "model": "Fruquintinib",
+   "founded": 2000,
+   "note": "Shanghai small-molecule oncology, listed in three markets",
+   "listing": "NASDAQ HCM · HKEX 0013"
+  },
+  {
+   "en": "Luye Pharma",
+   "zh": "绿叶制药",
+   "ad": 370600,
+   "tier": "innovator",
+   "model": "Rykindo",
+   "founded": 1994,
+   "note": "Yantai group focused on long-acting CNS formulations",
+   "listing": "HKEX 2186"
+  },
+  {
+   "en": "Livzon Pharmaceutical",
+   "zh": "丽珠医药",
+   "ad": 440400,
+   "tier": "innovator",
+   "model": "Injectable microspheres",
+   "founded": 1985,
+   "note": "Zhuhai maker spanning APIs, formulations and diagnostics",
+   "listing": "SZSE 000513 · HKEX 1513"
+  },
+  {
+   "en": "Cathay Biotech",
+   "zh": "凯赛生物",
+   "ad": 310000,
+   "tier": "innovator",
+   "model": "Bio-based polyamide",
+   "founded": 2000,
+   "note": "Synthetic-biology industrial fermentation at commercial scale",
+   "listing": "SSE 688065"
+  },
+  {
+   "en": "WuXi AppTec",
+   "zh": "药明康德",
+   "ad": 310000,
+   "tier": "service",
+   "model": "CRDMO platform",
+   "founded": 2000,
+   "note": "The largest Chinese contract research and manufacturing group",
+   "listing": "SSE 603259 · HKEX 2359",
+   "sites": [
+    {
+     "ad": 320200,
+     "note": "the original campus"
+    }
+   ]
+  },
+  {
+   "en": "WuXi Biologics",
+   "zh": "药明生物",
+   "ad": 320200,
+   "tier": "service",
+   "model": "Biologics CDMO",
+   "founded": 2010,
+   "note": "Wuxi-based biologics development and manufacturing",
+   "listing": "HKEX 2269"
+  },
+  {
+   "en": "Tigermed",
+   "zh": "泰格医药",
+   "ad": 330100,
+   "tier": "service",
+   "model": "Clinical CRO",
+   "founded": 2004,
+   "note": "Hangzhou clinical-trial CRO, the domestic market leader",
+   "listing": "SZSE 300347 · HKEX 3347"
+  },
+  {
+   "en": "Pharmaron",
+   "zh": "康龙化成",
+   "ad": 110000,
+   "tier": "service",
+   "model": "Discovery CRO",
+   "founded": 2004,
+   "note": "Beijing discovery-through-development services",
+   "listing": "SZSE 300759 · HKEX 3759"
+  },
+  {
+   "en": "Asymchem",
+   "zh": "凯莱英",
+   "ad": 120000,
+   "tier": "service",
+   "model": "Small-molecule CDMO",
+   "founded": 1998,
+   "note": "Tianjin process chemistry and commercial manufacturing",
+   "listing": "SZSE 002821 · HKEX 6821"
+  },
+  {
+   "en": "GenScript Biotech",
+   "zh": "金斯瑞",
+   "ad": 320100,
+   "tier": "service",
+   "model": "Gene synthesis",
+   "founded": 2002,
+   "note": "Nanjing gene-synthesis and CDMO group; parent of Legend Biotech",
+   "listing": "HKEX 1548"
+  },
+  {
+   "en": "BGI Genomics",
+   "zh": "华大基因",
+   "ad": 440300,
+   "tier": "genomics",
+   "model": "Sequencing services",
+   "founded": 1999,
+   "note": "Shenzhen genomics group; the largest sequencing provider in Asia",
+   "listing": "SZSE 300676"
+  },
+  {
+   "en": "MGI Tech",
+   "zh": "华大智造",
+   "ad": 440300,
+   "tier": "genomics",
+   "model": "DNBSEQ sequencers",
+   "founded": 2016,
+   "note": "Builds the sequencing instruments, breaking the Illumina dependency",
+   "listing": "SSE 688114"
+  },
+  {
+   "en": "Novogene",
+   "zh": "诺禾致源",
+   "ad": 110000,
+   "tier": "genomics",
+   "model": "Sequencing services",
+   "founded": 2011,
+   "note": "Beijing high-throughput sequencing services",
+   "listing": "SZSE 301047"
+  },
+  {
+   "en": "Burning Rock Biotech",
+   "zh": "燃石医学",
+   "ad": 440100,
+   "tier": "genomics",
+   "model": "NGS oncology panels",
+   "founded": 2014,
+   "note": "Guangzhou cancer-genomics diagnostics",
+   "listing": "NASDAQ BNR"
+  },
+  {
+   "en": "Autobio Diagnostics",
+   "zh": "安图生物",
+   "ad": 410100,
+   "tier": "genomics",
+   "model": "Chemiluminescence",
+   "founded": 1998,
+   "note": "Zhengzhou immunoassay instruments and reagents",
+   "listing": "SSE 603658"
+  },
+  {
+   "en": "Sansure Biotech",
+   "zh": "圣湘生物",
+   "ad": 430100,
+   "tier": "genomics",
+   "model": "PCR assays",
+   "founded": 2008,
+   "note": "Changsha molecular-diagnostics maker",
+   "listing": "SSE 688289"
+  },
+  {
+   "en": "Mike Biotechnology",
+   "zh": "迈克生物",
+   "ad": 510100,
+   "tier": "genomics",
+   "model": "IVD reagents",
+   "founded": 1994,
+   "note": "Chengdu in-vitro diagnostics",
+   "listing": "SZSE 300463"
+  },
+  {
+   "en": "Mindray",
+   "zh": "迈瑞医疗",
+   "ad": 440300,
+   "tier": "device",
+   "model": "Monitors · ultrasound",
+   "founded": 1991,
+   "note": "The largest Chinese medical-device maker by revenue",
+   "listing": "SZSE 300760"
+  },
+  {
+   "en": "United Imaging Healthcare",
+   "zh": "联影医疗",
+   "ad": 310000,
+   "tier": "device",
+   "model": "CT · MR · PET-CT",
+   "founded": 2011,
+   "note": "Shanghai imaging maker competing directly with GE and Siemens",
+   "listing": "SSE 688271"
+  },
+  {
+   "en": "MicroPort Scientific",
+   "zh": "微创医疗",
+   "ad": 310000,
+   "tier": "device",
+   "model": "Stents · valves",
+   "founded": 1998,
+   "note": "Shanghai interventional-device group",
+   "listing": "HKEX 0853"
+  },
+  {
+   "en": "Lepu Medical",
+   "zh": "乐普医疗",
+   "ad": 110000,
+   "tier": "device",
+   "model": "Stents · AI ECG",
+   "founded": 1999,
+   "note": "Beijing cardiovascular devices and diagnostics",
+   "listing": "SZSE 300003"
+  },
+  {
+   "en": "Sinovac Biotech",
+   "zh": "科兴中维",
+   "ad": 110000,
+   "tier": "vaccine",
+   "model": "CoronaVac",
+   "founded": 2001,
+   "note": "Beijing vaccine maker; CoronaVac was the most-exported Chinese vaccine",
+   "listing": "NASDAQ SVA"
+  },
+  {
+   "en": "CanSino Biologics",
+   "zh": "康希诺生物",
+   "ad": 120000,
+   "tier": "vaccine",
+   "model": "Convidecia · MCV4",
+   "founded": 2009,
+   "note": "Tianjin viral-vector and conjugate vaccine developer",
+   "listing": "HKEX 6185 · SSE 688185"
+  },
+  {
+   "en": "Chongqing Zhifei Biological",
+   "zh": "智飞生物",
+   "ad": 500000,
+   "tier": "vaccine",
+   "model": "Recombinant TB · HPV",
+   "founded": 1995,
+   "note": "Chongqing vaccine maker and distributor",
+   "listing": "SZSE 300122"
+  },
+  {
+   "en": "Walvax Biotechnology",
+   "zh": "沃森生物",
+   "ad": 530100,
+   "tier": "vaccine",
+   "model": "PCV13 · HPV",
+   "founded": 2001,
+   "note": "Kunming vaccine maker; domestic pneumococcal conjugate",
+   "listing": "SZSE 300142"
+  },
+  {
+   "en": "Beijing Wantai",
+   "zh": "万泰生物",
+   "ad": 110000,
+   "tier": "vaccine",
+   "model": "Cecolin HPV",
+   "founded": 1991,
+   "note": "Beijing maker of the first domestic HPV vaccine",
+   "listing": "SSE 603392"
+  },
+  {
+   "en": "Hualan Biological",
+   "zh": "华兰生物",
+   "ad": 410700,
+   "tier": "vaccine",
+   "model": "Plasma · influenza",
+   "founded": 1992,
+   "note": "Xinxiang plasma-derivative and influenza-vaccine maker",
+   "listing": "SZSE 002007"
+  }
+ ]
+}

@@ -1,0 +1,451 @@
+{
+ "_comment": "Curated roster of the principal Chinese low-altitude aircraft manufacturers — the named-entity layer behind the low-altitude economy page. Scope: makers of complete aircraft (consumer and industrial multirotor, fixed-wing survey UAV, large state UAV programmes and eVTOL air-mobility airframes), the flight-control and airframe component suppliers those aircraft depend on, and the licensed drone-logistics operators flying them. The sector's own definition is the airframe: the low-altitude economy is read here as who builds the aircraft, starting from Shenzhen, where DJI and Autel between them hold most of the world's civil multirotor market. Deliberately NOT a market census: unit-share and revenue figures for this industry are commercial estimates, not a register, so the roster is a judgement call and counts are indicative. Placed at the operating headquarters. Firms whose primary identity is a listed group's aviation division carry `unit:<parent>` rather than a ticker of their own. No street coordinates are held: each entry carries a prefecture adcode and the map draws one marker per prefecture at the centroid. Market capitalisation, valuation and funding-raised fields are deliberately NOT held: they move daily and this atlas has no market-data feed connected. A few entries carry a `sites` list: prefectures with a production base that is not the headquarters. These are printed on the entry but counted nowhere — every tally and every map marker uses one headquarters per firm, so the roster cannot double-count. Airspace approvals, pilot-zone designations and CAAC type certificates are a separate register and are not in this file.",
+ "label": "China low-altitude aircraft manufacturers and operators (curated roster)",
+ "source": "Compiled from company disclosures, CAAC type-certificate announcements and exchange filings",
+ "confidence": "curated",
+ "asOf": "2026-08",
+ "tiers": {
+  "uav": {
+   "en": "Drone manufacturer",
+   "zh": "无人机整机企业",
+   "c": "#ec3013",
+   "note": "Builds complete multirotor or fixed-wing aircraft for civil, industrial or agricultural use"
+  },
+  "evtol": {
+   "en": "eVTOL & air mobility",
+   "zh": "电动垂直起降航空器",
+   "c": "#0b6f68",
+   "note": "Passenger or heavy-cargo electric vertical take-off airframes"
+  },
+  "state": {
+   "en": "State UAV programme",
+   "zh": "国家队无人机",
+   "c": "#4a4442",
+   "note": "Large UAV built inside an aerospace or defence group"
+  },
+  "component": {
+   "en": "Flight control & airframe supply",
+   "zh": "核心零部件",
+   "c": "#8a6f00",
+   "note": "Flight controllers, propulsion, navigation and survey payloads"
+  },
+  "genav": {
+   "en": "General aviation airframes",
+   "zh": "通用航空整机",
+   "c": "#b04a12",
+   "note": "Manned light aircraft and helicopters — the older half of the low-altitude industry"
+  },
+  "operator": {
+   "en": "Drone logistics operator",
+   "zh": "无人机物流运营",
+   "c": "#6b3fa0",
+   "note": "Licensed to fly scheduled delivery routes rather than to build aircraft"
+  }
+ },
+ "firms": [
+  {
+   "en": "DJI",
+   "zh": "大疆创新",
+   "ad": 440300,
+   "tier": "uav",
+   "model": "Mavic · Matrice · Agras",
+   "founded": 2006,
+   "note": "The reference firm of the sector — consumer, industrial and agricultural airframes from one Shenzhen base",
+   "listing": "private"
+  },
+  {
+   "en": "Autel Robotics",
+   "zh": "道通智能航空",
+   "ad": 440300,
+   "tier": "uav",
+   "model": "EVO II · Dragonfish · Alpha",
+   "founded": 2014,
+   "note": "Shenzhen's second airframe house; the drone arm of a listed diagnostics and aviation group",
+   "listing": "unit:Autel Intelligent Technology (SSE 688208)"
+  },
+  {
+   "en": "XAG",
+   "zh": "极飞科技",
+   "ad": 440100,
+   "tier": "uav",
+   "model": "P100 Pro · V40",
+   "founded": 2007,
+   "note": "Agricultural aviation — spraying and seeding aircraft sold against DJI's Agras line",
+   "listing": "private"
+  },
+  {
+   "en": "Feima Robotics",
+   "zh": "飞马机器人",
+   "ad": 440300,
+   "tier": "uav",
+   "model": "D2000 · V2000",
+   "founded": 2015,
+   "note": "Survey and mapping airframes with matched photogrammetry payloads",
+   "listing": "private"
+  },
+  {
+   "en": "AEE Aviation",
+   "zh": "一电科技",
+   "ad": 440300,
+   "tier": "uav",
+   "model": "Hawk series",
+   "founded": 1999,
+   "note": "Public-safety and police UAV, one of the oldest Shenzhen airframe firms",
+   "listing": "private"
+  },
+  {
+   "en": "Walkera",
+   "zh": "华科尔",
+   "ad": 440100,
+   "tier": "uav",
+   "founded": 1994,
+   "note": "Model-aviation manufacturer turned industrial and training airframe supplier",
+   "listing": "private"
+  },
+  {
+   "en": "JOUAV",
+   "zh": "纵横股份",
+   "ad": 510100,
+   "tier": "uav",
+   "model": "CW-15 · CW-25E",
+   "founded": 2010,
+   "note": "Chengdu's fixed-wing VTOL house — the first pure UAV firm listed on the STAR Market",
+   "listing": "SSE 688070"
+  },
+  {
+   "en": "GDU Technology",
+   "zh": "普宙科技",
+   "ad": 420100,
+   "tier": "uav",
+   "model": "S400 · S200",
+   "founded": 2015,
+   "note": "Wuhan industrial and inspection airframes; Hubei's principal drone manufacturer",
+   "listing": "private"
+  },
+  {
+   "en": "PowerVision",
+   "zh": "臻迪科技",
+   "ad": 110000,
+   "tier": "uav",
+   "model": "PowerEgg · PowerDolphin",
+   "founded": 2009,
+   "note": "Beijing consumer and inspection airframes, including surface-water craft",
+   "listing": "private"
+  },
+  {
+   "en": "Xi'an Aisheng",
+   "zh": "西安爱生技术",
+   "ad": 610100,
+   "tier": "uav",
+   "model": "ASN series",
+   "founded": 2003,
+   "note": "The Northwestern Polytechnical lineage — China's longest-running UAV design house",
+   "listing": "private"
+  },
+  {
+   "en": "Yuneec",
+   "zh": "昊翔电能",
+   "ad": 320500,
+   "tier": "uav",
+   "model": "Typhoon · H520E",
+   "founded": 1999,
+   "note": "Kunshan airframe maker; electric propulsion origins, now industrial platforms",
+   "listing": "private"
+  },
+  {
+   "en": "MMC",
+   "zh": "科比特航空",
+   "ad": 440300,
+   "tier": "uav",
+   "model": "HyDrone series",
+   "founded": 2010,
+   "note": "Hydrogen fuel-cell industrial airframes for grid, pipeline and emergency inspection",
+   "listing": "private"
+  },
+  {
+   "en": "Damoda",
+   "zh": "大漠大智控",
+   "ad": 440300,
+   "tier": "uav",
+   "founded": 2015,
+   "note": "Formation-flight systems and the aircraft flown in them — the drone light-show industry",
+   "listing": "private"
+  },
+  {
+   "en": "Zhuhai Yuren",
+   "zh": "珠海羽人农业航空",
+   "ad": 440400,
+   "tier": "uav",
+   "founded": 2007,
+   "note": "Agricultural spraying aircraft; one of the earliest crop-protection UAV makers",
+   "listing": "private"
+  },
+  {
+   "en": "Hanhe Aviation",
+   "zh": "无锡汉和航空",
+   "ad": 320200,
+   "tier": "uav",
+   "founded": 2007,
+   "note": "Single-rotor agricultural aircraft — Jiangsu's oldest crop-spraying airframe house",
+   "listing": "private"
+  },
+  {
+   "en": "TTA",
+   "zh": "北方天途航空",
+   "ad": 110000,
+   "tier": "uav",
+   "founded": 2010,
+   "note": "Agricultural and training airframes, with one of the largest UAV pilot schools attached",
+   "listing": "private"
+  },
+  {
+   "en": "Wuju Tech",
+   "zh": "沈阳无距科技",
+   "ad": 210100,
+   "tier": "uav",
+   "founded": 2016,
+   "note": "Shenyang flight-control and industrial airframes — the Northeast's principal drone firm",
+   "listing": "private"
+  },
+  {
+   "en": "TFlying",
+   "zh": "一飞智控",
+   "ad": 120000,
+   "tier": "uav",
+   "founded": 2015,
+   "note": "Tianjin swarm-control and cargo aircraft, out of the Tianjin University lineage",
+   "listing": "private"
+  },
+  {
+   "en": "Zerotech",
+   "zh": "零度智控",
+   "ad": 110000,
+   "tier": "uav",
+   "founded": 2007,
+   "note": "Beijing flight-control pioneer that moved up into complete airframes",
+   "listing": "private"
+  },
+  {
+   "en": "EHang",
+   "zh": "亿航智能",
+   "ad": 440100,
+   "tier": "evtol",
+   "model": "EH216-S · VT-35",
+   "founded": 2014,
+   "note": "First autonomous passenger eVTOL in the world to hold a CAAC type certificate",
+   "listing": "NASDAQ EH",
+   "sites": [
+    { "ad": 445300, "note": "Yunfu production base" }
+   ]
+  },
+  {
+   "en": "AutoFlight",
+   "zh": "峰飞航空科技",
+   "ad": 310000,
+   "tier": "evtol",
+   "model": "Prosperity · Carryall",
+   "founded": 2017,
+   "note": "Lift-and-cruise airframes; the two-tonne Carryall cargo variant certified first",
+   "listing": "private",
+   "sites": [
+    { "ad": 320500, "note": "Kunshan production base" }
+   ]
+  },
+  {
+   "en": "XPeng AeroHT",
+   "zh": "小鹏汇天",
+   "ad": 440100,
+   "tier": "evtol",
+   "model": "Land Aircraft Carrier · X3",
+   "founded": 2013,
+   "note": "The carmaker's aviation arm — a road-going carrier vehicle with a detachable aircraft",
+   "listing": "unit:XPeng (NYSE XPEV · HKEX 9868)"
+  },
+  {
+   "en": "AEROFUGIA",
+   "zh": "沃飞长空",
+   "ad": 510100,
+   "tier": "evtol",
+   "model": "AE200",
+   "founded": 2020,
+   "note": "Geely's eVTOL programme, run out of Chengdu with a dedicated assembly base",
+   "listing": "unit:Geely (HKEX 175)"
+  },
+  {
+   "en": "Volant Aerotech",
+   "zh": "沃兰特航空",
+   "ad": 310000,
+   "tier": "evtol",
+   "model": "VE25",
+   "founded": 2021,
+   "note": "Shanghai composite-wing passenger eVTOL, aimed at regional air taxi routes",
+   "listing": "private"
+  },
+  {
+   "en": "TCab Tech",
+   "zh": "时的科技",
+   "ad": 310000,
+   "tier": "evtol",
+   "model": "E20",
+   "founded": 2021,
+   "note": "Tilt-rotor five-seat airframe; Shanghai's third independent eVTOL house",
+   "listing": "private"
+  },
+  {
+   "en": "Gravity Aero",
+   "zh": "零重力飞机工业",
+   "ad": 340100,
+   "tier": "evtol",
+   "model": "RX1E-A · ZG-T6",
+   "founded": 2021,
+   "note": "Hefei airframe maker spanning electric light aircraft and tilt-rotor eVTOL",
+   "listing": "private"
+  },
+  {
+   "en": "Vertaxi",
+   "zh": "御风未来",
+   "ad": 310000,
+   "tier": "evtol",
+   "model": "M1",
+   "founded": 2021,
+   "note": "Two-tonne cargo and passenger eVTOL with in-house flight control",
+   "listing": "private"
+  },
+  {
+   "en": "United Aircraft",
+   "zh": "联合飞机",
+   "ad": 440300,
+   "tier": "state",
+   "model": "TD550 · Q20",
+   "founded": 2014,
+   "note": "Unmanned helicopters for logistics, firefighting and defence customers",
+   "listing": "private",
+   "sites": [
+    { "ad": 120000, "note": "Tianjin production base" }
+   ]
+  },
+  {
+   "en": "AVIC UAV",
+   "zh": "航空工业无人机",
+   "ad": 510100,
+   "tier": "state",
+   "model": "Wing Loong 翼龙",
+   "founded": 2020,
+   "note": "The Chengdu Aircraft lineage — the largest fixed-wing UAV programme in the country",
+   "listing": "unit:AVIC"
+  },
+  {
+   "en": "CASC Feihong",
+   "zh": "航天时代飞鸿",
+   "ad": 110000,
+   "tier": "state",
+   "model": "FH-95 · FH-901",
+   "founded": 2016,
+   "note": "CASC's second UAV house, alongside Rainbow — swarm and loitering airframes",
+   "listing": "unit:CASC"
+  },
+  {
+   "en": "Aerospace Rainbow",
+   "zh": "航天彩虹",
+   "ad": 110000,
+   "tier": "state",
+   "model": "CH-4 · CH-5 · CH-95",
+   "founded": 2002,
+   "note": "CASC's Rainbow series, the principal export UAV family",
+   "listing": "SZSE 002389"
+  },
+  {
+   "en": "CETC Diamond Aircraft",
+   "zh": "中电科芜湖钻石飞机",
+   "ad": 340200,
+   "tier": "genav",
+   "model": "DA40 · DA42",
+   "founded": 2013,
+   "note": "Licensed Diamond light aircraft assembly — the anchor firm of the Wuhu aviation park",
+   "listing": "unit:CETC"
+  },
+  {
+   "en": "AVIC Changhe",
+   "zh": "昌河飞机工业",
+   "ad": 360200,
+   "tier": "genav",
+   "model": "AC311 · AC313",
+   "founded": 1969,
+   "note": "Jingdezhen helicopter works — civil rotorcraft for rescue, survey and utility work",
+   "listing": "unit:AVIC"
+  },
+  {
+   "en": "Shanhe Xinghang",
+   "zh": "山河星航",
+   "ad": 430100,
+   "tier": "genav",
+   "model": "SA60L · Ares",
+   "founded": 2007,
+   "note": "Changsha light-sport and trainer aircraft; Hunan's general-aviation manufacturer",
+   "listing": "unit:Sunward (SZSE 002097)"
+  },
+  {
+   "en": "Zongshen Aero Engine",
+   "zh": "宗申航空发动机",
+   "ad": 500000,
+   "tier": "component",
+   "founded": 2011,
+   "note": "Chongqing piston and hybrid aero engines for light aircraft and heavy UAV",
+   "listing": "unit:Zongshen Power (SZSE 001696)"
+  },
+  {
+   "en": "Topxgun",
+   "zh": "拓攻机器人",
+   "ad": 320100,
+   "tier": "component",
+   "founded": 2015,
+   "note": "Nanjing flight-control systems and agricultural platforms built on them",
+   "listing": "private"
+  },
+  {
+   "en": "CHC Navigation",
+   "zh": "华测导航",
+   "ad": 310000,
+   "tier": "component",
+   "founded": 2003,
+   "note": "High-precision GNSS and lidar survey payloads carried by most Chinese mapping UAV",
+   "listing": "SZSE 300627"
+  },
+  {
+   "en": "T-Motor",
+   "zh": "T-MOTOR 高科新农",
+   "ad": 330700,
+   "tier": "component",
+   "founded": 2007,
+   "note": "Jinhua propulsion supplier — brushless motors and propellers across the industry",
+   "listing": "private"
+  },
+  {
+   "en": "SF Feiyi",
+   "zh": "丰翼科技",
+   "ad": 440300,
+   "tier": "operator",
+   "founded": 2018,
+   "note": "SF Express's drone arm, flying the largest licensed cargo route network",
+   "listing": "unit:SF Holding (SZSE 002352 · HKEX 6936)"
+  },
+  {
+   "en": "Meituan UAV",
+   "zh": "美团无人机",
+   "ad": 110000,
+   "tier": "operator",
+   "founded": 2017,
+   "note": "Urban food-delivery routes; operations concentrated in Shenzhen and Shanghai",
+   "listing": "unit:Meituan (HKEX 3690)"
+  },
+  {
+   "en": "Antwork",
+   "zh": "迅蚁科技",
+   "ad": 330100,
+   "tier": "operator",
+   "founded": 2015,
+   "note": "Hangzhou medical and parcel routes under one of the first CAAC operator approvals",
+   "listing": "private"
+  }
+ ]
+}

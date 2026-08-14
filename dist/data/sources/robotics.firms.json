@@ -1,0 +1,321 @@
+{
+ "_comment": "Curated roster of the principal Chinese humanoid-robotics organisations — the named-entity layer behind the robotics sector page. Scope: humanoid and general-purpose robot developers, the state-backed innovation centres, the actuator, reducer and dexterous-hand suppliers the humanoids depend on, and the industrial-robot incumbents now building bipeds. Deliberately NOT a market census: the sector is two years old and the roster is a judgement call, so counts are indicative. Placed at the operating headquarters. Firms whose primary identity is AI software sit in the AI layer and chip designers in semiconductors, so nothing is counted twice. No street coordinates are held: each entry carries a prefecture adcode and the map draws one marker per prefecture at the centroid. Each firm carries a `listing` field: the exchange and ticker where it is directly listed, `private`, `state` for a public-sector body, or `unit:<parent>` where the entity is a division of a listed group rather than a listed company itself. Listings are a stable, checkable fact and are given as of the roster date. Market capitalisation, valuation and funding-raised fields are deliberately NOT held: they move daily, this atlas has no market-data feed connected, and a number typed in by hand would be stale the day it was written. The section reports listed-versus-private composition instead, which is what the roster can actually support. A few entries also carry a `sites` list: prefectures that matter for the firm but are not its headquarters — for the vehicle and cell tiers these are the assembly and cell plants, so NIO shows Hefei, where NIO China is run and both its plants sit, though the group is headquartered in Shanghai. Announced-but-unbuilt sites, sales companies and R&D offices are excluded. These are printed on the entry but counted nowhere: every tally and every map marker still uses one headquarters per firm, so the roster cannot double-count. Reading production geography off this layer is a mistake — it is a headquarters layer with plant annotations, not a plant register.",
+ "label": "China humanoid-robotics companies and innovation centres (curated roster)",
+ "source": "Compiled from company disclosures, provincial innovation-centre announcements and MIIT humanoid-robotics programme documents",
+ "confidence": "curated",
+ "asOf": "2026-07",
+ "tiers": {
+  "humanoid": {
+   "en": "Humanoid developer",
+   "zh": "人形机器人企业",
+   "c": "#ec3013",
+   "note": "Building a general-purpose humanoid or biped"
+  },
+  "centre": {
+   "en": "State innovation centre",
+   "zh": "创新中心",
+   "c": "#0b6f68",
+   "note": "State or municipally backed humanoid innovation centre"
+  },
+  "component": {
+   "en": "Actuator & transmission",
+   "zh": "核心零部件",
+   "c": "#8a6f00",
+   "note": "Joint modules, reducers, servos, dexterous hands"
+  },
+  "industrial": {
+   "en": "Industrial-robot incumbent",
+   "zh": "工业机器人企业",
+   "c": "#4a4442",
+   "note": "Established arm maker moving into humanoids"
+  }
+ },
+ "firms": [
+  {
+   "en": "Unitree Robotics",
+   "zh": "宇树科技",
+   "ad": 330100,
+   "tier": "humanoid",
+   "model": "H1 · G1 · B2",
+   "founded": 2016,
+   "note": "Hangzhou quadruped maker whose G1 set the low price point for humanoids",
+   "listing": "private"
+  },
+  {
+   "en": "AgiBot",
+   "zh": "智元机器人",
+   "ad": 310000,
+   "tier": "humanoid",
+   "model": "Yuanzheng A2 · Genie",
+   "founded": 2023,
+   "note": "Founded by Huawei's Zhihui Jun; among the fastest to volume production",
+   "listing": "private"
+  },
+  {
+   "en": "UBTech",
+   "zh": "优必选",
+   "ad": 440300,
+   "tier": "humanoid",
+   "model": "Walker S",
+   "founded": 2012,
+   "note": "The longest-running humanoid maker; Walker S works in car plants",
+   "listing": "HKEX 9880"
+  },
+  {
+   "en": "Fourier Intelligence",
+   "zh": "傅利叶智能",
+   "ad": 310000,
+   "tier": "humanoid",
+   "model": "GR-1 · GR-2 · N1",
+   "founded": 2015,
+   "note": "Came from rehabilitation robotics into full-size humanoids",
+   "listing": "private"
+  },
+  {
+   "en": "Galbot",
+   "zh": "银河通用",
+   "ad": 110000,
+   "tier": "humanoid",
+   "model": "G1 wheeled humanoid",
+   "founded": 2023,
+   "note": "Peking University spinout; wheeled base with a grasping-first stack",
+   "listing": "private"
+  },
+  {
+   "en": "Robot Era",
+   "zh": "星动纪元",
+   "ad": 110000,
+   "tier": "humanoid",
+   "model": "XBot · STAR1",
+   "founded": 2023,
+   "note": "Tsinghua spinout building fully electric bipeds",
+   "listing": "private"
+  },
+  {
+   "en": "Kepler Robotics",
+   "zh": "开普勒机器人",
+   "ad": 310000,
+   "tier": "humanoid",
+   "model": "Forerunner K2",
+   "founded": 2023,
+   "note": "Shanghai humanoid aimed explicitly at factory labour",
+   "listing": "private"
+  },
+  {
+   "en": "EngineAI",
+   "zh": "众擎机器人",
+   "ad": 440300,
+   "tier": "humanoid",
+   "model": "PM01 · SE01",
+   "founded": 2023,
+   "note": "Shenzhen biped maker known for high-dynamic gait demonstrations",
+   "listing": "private"
+  },
+  {
+   "en": "LimX Dynamics",
+   "zh": "逐际动力",
+   "ad": 440300,
+   "tier": "humanoid",
+   "model": "CL-1 · TRON 1",
+   "founded": 2022,
+   "note": "Shenzhen legged-locomotion specialist",
+   "listing": "private"
+  },
+  {
+   "en": "PNDbotics",
+   "zh": "松延动力",
+   "ad": 110000,
+   "tier": "humanoid",
+   "model": "Adam · N2",
+   "founded": 2023,
+   "note": "Beijing biped maker; competed in the humanoid half-marathon",
+   "listing": "private"
+  },
+  {
+   "en": "Booster Robotics",
+   "zh": "加速进化",
+   "ad": 110000,
+   "tier": "humanoid",
+   "model": "Booster T1",
+   "founded": 2023,
+   "note": "Beijing developer selling a research platform to universities",
+   "listing": "private"
+  },
+  {
+   "en": "Leju Robotics",
+   "zh": "乐聚机器人",
+   "ad": 440300,
+   "tier": "humanoid",
+   "model": "Kuavo 夸父",
+   "founded": 2016,
+   "note": "Harbin Institute of Technology lineage; Huawei ecosystem partner",
+   "listing": "private",
+   "sites": [
+    {
+     "ad": 230100,
+     "note": "research base"
+    }
+   ]
+  },
+  {
+   "en": "XPeng Robotics",
+   "zh": "小鹏机器人",
+   "ad": 440100,
+   "tier": "humanoid",
+   "model": "IRON",
+   "founded": 2020,
+   "note": "The carmaker's humanoid unit, reusing its vehicle drive and vision stack",
+   "listing": "unit:XPeng · NYSE XPEV"
+  },
+  {
+   "en": "Xiaomi Robotics",
+   "zh": "小米机器人",
+   "ad": 110000,
+   "tier": "humanoid",
+   "model": "CyberOne",
+   "founded": 2021,
+   "note": "Xiaomi's humanoid programme, sharing the CyberDog actuator line",
+   "listing": "unit:Xiaomi · HKEX 1810"
+  },
+  {
+   "en": "Beijing Humanoid Robot Innovation Center",
+   "zh": "北京人形机器人创新中心",
+   "ad": 110000,
+   "tier": "centre",
+   "model": "Tiangong 天工",
+   "founded": 2023,
+   "note": "State-backed centre; Tiangong is an open reference humanoid",
+   "listing": "state"
+  },
+  {
+   "en": "National & Local Humanoid Robot Innovation Center",
+   "zh": "国家地方共建人形机器人创新中心",
+   "ad": 310000,
+   "tier": "centre",
+   "model": "Qinglong 青龙",
+   "founded": 2023,
+   "note": "Shanghai centre publishing the OpenLoong open-source humanoid",
+   "listing": "state"
+  },
+  {
+   "en": "Zhejiang Humanoid Robot Innovation Center",
+   "zh": "浙江人形机器人创新中心",
+   "ad": 330200,
+   "tier": "centre",
+   "model": "Navigator 领航者",
+   "founded": 2023,
+   "note": "Ningbo centre led by Zhejiang University roboticists",
+   "listing": "state"
+  },
+  {
+   "en": "Guangdong Humanoid Robot Innovation Center",
+   "zh": "广东省人形机器人创新中心",
+   "ad": 440300,
+   "tier": "centre",
+   "model": "—",
+   "founded": 2024,
+   "note": "Provincial centre coordinating the Pearl River Delta supply chain",
+   "listing": "state"
+  },
+  {
+   "en": "Leaderdrive",
+   "zh": "绿的谐波",
+   "ad": 320500,
+   "tier": "component",
+   "model": "Harmonic reducers",
+   "founded": 2003,
+   "note": "The domestic harmonic-reducer leader; the joint bottleneck for humanoids",
+   "listing": "SSE 688017"
+  },
+  {
+   "en": "Shuanghuan Driveline",
+   "zh": "双环传动",
+   "ad": 331000,
+   "tier": "component",
+   "model": "Planetary roller screws",
+   "founded": 1980,
+   "note": "Gear maker scaling roller screws for linear humanoid joints",
+   "listing": "SZSE 002472"
+  },
+  {
+   "en": "Zhaowei Machinery",
+   "zh": "兆威机电",
+   "ad": 440300,
+   "tier": "component",
+   "model": "Dexterous hand modules",
+   "founded": 1997,
+   "note": "Micro-drive specialist supplying multi-finger hand assemblies",
+   "listing": "SZSE 003021"
+  },
+  {
+   "en": "Sanhua Intelligent Controls",
+   "zh": "三花智控",
+   "ad": 330600,
+   "tier": "component",
+   "model": "Linear actuators",
+   "founded": 1984,
+   "note": "Moved from vehicle thermal valves into humanoid actuator assemblies",
+   "listing": "SZSE 002050"
+  },
+  {
+   "en": "Tuopu Group",
+   "zh": "拓普集团",
+   "ad": 330200,
+   "tier": "component",
+   "model": "Actuator assemblies",
+   "founded": 1983,
+   "note": "Tier-one car supplier building a dedicated actuator line",
+   "listing": "SSE 601689"
+  },
+  {
+   "en": "Inovance",
+   "zh": "汇川技术",
+   "ad": 440300,
+   "tier": "component",
+   "model": "Frameless servo motors",
+   "founded": 2003,
+   "note": "Servo and motion-control supplier across industrial and humanoid",
+   "listing": "SZSE 300124"
+  },
+  {
+   "en": "Estun Automation",
+   "zh": "埃斯顿",
+   "ad": 320100,
+   "tier": "industrial",
+   "model": "6-axis arms",
+   "founded": 1993,
+   "note": "Nanjing arm maker; the largest domestic industrial-robot vendor",
+   "listing": "SZSE 002747"
+  },
+  {
+   "en": "Siasun Robot",
+   "zh": "新松机器人",
+   "ad": 210100,
+   "tier": "industrial",
+   "model": "Arms · AGV",
+   "founded": 2000,
+   "note": "Shenyang SOE spun out of the CAS automation institute",
+   "listing": "SZSE 300024"
+  },
+  {
+   "en": "Efort Intelligent Equipment",
+   "zh": "埃夫特",
+   "ad": 340200,
+   "tier": "industrial",
+   "model": "6-axis arms",
+   "founded": 2007,
+   "note": "Wuhu arm maker seeded by Chery's own production needs",
+   "listing": "SSE 688165"
+  },
+  {
+   "en": "Dobot",
+   "zh": "越疆科技",
+   "ad": 440300,
+   "tier": "industrial",
+   "model": "Collaborative arms",
+   "founded": 2015,
+   "note": "Shenzhen cobot maker, now shipping a humanoid upper body",
+   "listing": "HKEX 2432"
+  }
+ ]
+}

@@ -1,0 +1,6913 @@
+{
+ "_comment": "China data-centre master list (807 rows; 5 duplicate rows dropped). Base is the datacenters.com colocation directory, extended with Baxtel map metadata, operator announcements, Chinese IDC trade press, and mapped facility outlines (WKT layers per operator: China Mobile, China Unicom, Huawei, Tencent, Chindata, and a government/SOE layer). 690 carry coordinates; 117 carry only a City name and are placed at that prefecture's centroid at load time. Precision tiers: exact 447, point_from_wkt 174, city_centroid 117, campus_approx 43, district_approx 12, city_approx 10, strategy_implied 2, polygon_centroid 2 — 'exact' and 'point_from_wkt' are facility-level, everything else is an estimate. Generic Operator values in the source (Government, SOE, Bank, National, Other) are ownership categories rather than named operators and are relabelled as such. Fields: n=name, zh=Chinese name, o=operator, c=city, prov=province when given, lat/lng when known, prec=precision tier, unver=unverified estimate, src=provenance, note=row note.",
+ "source": "datacenters.com China directory, extended with Baxtel, operator announcements, Chinese IDC trade press and mapped facility outlines",
+ "confidence": "reported",
+ "generated": "2026-07-29",
+ "counts": {
+  "rows": 807,
+  "withCoords": 690,
+  "cityOnly": 117,
+  "exact": 621,
+  "byPrecision": {
+   "exact": 447,
+   "district_approx": 12,
+   "campus_approx": 43,
+   "city_approx": 10,
+   "strategy_implied": 2,
+   "city_centroid": 117,
+   "point_from_wkt": 174,
+   "polygon_centroid": 2
+  },
+  "operators": 52
+ },
+ "points": [
+  {
+   "n": "Digital Edge - Beijing PEK1",
+   "o": "Digital Edge DC",
+   "c": "Beijing",
+   "lat": 39.986984,
+   "lng": 116.502172,
+   "prec": "exact",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Sinnet Shanghai Jiading Cloud Computing Center – Shanghai, China",
+   "o": "Sinnet",
+   "c": "Shanghai",
+   "lat": 31.443291095740264,
+   "lng": 121.1800247,
+   "prec": "exact",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Wenzhou Rui'an Anyang IDC Data Center",
+   "o": "China Telecom",
+   "c": "Wenzhou",
+   "lat": 27.830787266299783,
+   "lng": 120.6734587,
+   "prec": "exact",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Guangzhou Data Center",
+   "o": "Efly Cloud Computing",
+   "c": "Guangzhou",
+   "lat": 23.107086079085832,
+   "lng": 113.272419,
+   "prec": "exact",
+   "note": "citycentroid"
+  },
+  {
+   "n": "CT International Gateway Center",
+   "o": "OneSource Cloud Corporation",
+   "c": "Hegang",
+   "lat": 47.312669,
+   "lng": 130.278373,
+   "prec": "exact"
+  },
+  {
+   "n": "Kunshan Data Center",
+   "o": "GDS",
+   "c": "Harbin",
+   "lat": 45.973349,
+   "lng": 126.601365,
+   "prec": "exact"
+  },
+  {
+   "n": "China Mobile (Harbin) Data Center",
+   "o": "China Mobile",
+   "c": "Harbin",
+   "zh": "中国移动（哈尔滨）数据中心",
+   "lat": 45.85,
+   "lng": 126.58,
+   "prec": "district_approx",
+   "unver": 1,
+   "src": "Heilongjiang provincial govt / IDC trade press; coordinate is a district centroid estimate",
+   "note": "One of China Mobile's three national nodes. Planned ~596,000 sqm, 54,000 racks, 880,000 servers, investment ~RMB 12bn. Phase 3 broke ground 2022. EXACT SITE NOT CONFIRMED - verify coordinate before use.",
+   "prov": "Heilongjiang"
+  },
+  {
+   "n": "China Unicom Northeast (Harbin) Cloud Data Center",
+   "o": "China Unicom",
+   "c": "Harbin",
+   "zh": "中国联通（哈尔滨）云数据中心",
+   "lat": 45.85,
+   "lng": 126.58,
+   "prec": "district_approx",
+   "unver": 1,
+   "src": "Caixin/idcquan listing of the ten cloud bases; coordinate is a Harbin New Area (Songbei) centroid estimate",
+   "note": "One of China Unicom's ten national cloud data centers (2015 programme: Xi'an, Langfang, Hohhot, Harbin, Zhengzhou, Wuxi/Deqing, Chongqing/Chengdu, Dongguan, Gui'an, Hong Kong). Programme total: 250,000+ racks, 30T+ bandwidth, capacity for ~3m servers. Northeast hub. Site-level detail not published in the sources reviewed. Note: China Unicom's separately named \"Xiangjiang\" (香江) data center in Harbin - a 4-star group-rated, ~4,000 sqm three-storey facility described as the largest professional IDC in Northeast China - is an older, distinct facility and is NOT this campus. EXACT SITE NOT CONFIRMED.",
+   "prov": "Heilongjiang"
+  },
+  {
+   "n": "Harbin Data Center",
+   "o": "Towngas Telecom",
+   "c": "Harbin",
+   "lat": 45.56286842,
+   "lng": 126.63884,
+   "prec": "exact",
+   "note": "inferred"
+  },
+  {
+   "n": "Heilongjian Telecom Data Center",
+   "o": "China Telecom",
+   "c": "Harbin",
+   "lat": 45.56286842,
+   "lng": 126.63884,
+   "prec": "exact",
+   "note": "inferred"
+  },
+  {
+   "n": "Urumqi II Hub IDC Data Center",
+   "o": "China Telecom",
+   "c": "Urumqi",
+   "lat": 43.419754,
+   "lng": 87.319461,
+   "prec": "exact"
+  },
+  {
+   "n": "Hami Data Center",
+   "o": "China Telecom",
+   "c": "Kumul",
+   "lat": 42.818501,
+   "lng": 93.512036,
+   "prec": "exact"
+  },
+  {
+   "n": "Tianjin Data Center (TJ1)",
+   "o": "GDS",
+   "c": "Jilin",
+   "lat": 42.535834,
+   "lng": 125.692528,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Data Center",
+   "o": "China Unicom",
+   "c": "Shenyang",
+   "lat": 41.802872,
+   "lng": 123.463776,
+   "prec": "exact"
+  },
+  {
+   "n": "Shenyang Data Center",
+   "o": "China Telecom",
+   "c": "Shenyang",
+   "lat": 41.745339,
+   "lng": 123.39389,
+   "prec": "exact"
+  },
+  {
+   "n": "Shenzen Data Center",
+   "o": "IPTP Networks",
+   "c": "Shenzhen",
+   "lat": 41.287775,
+   "lng": 114.769295,
+   "prec": "exact"
+  },
+  {
+   "n": "Zhangbei Data Center",
+   "o": "GDS",
+   "c": "Zhangjiakou",
+   "lat": 41.287775,
+   "lng": 114.769295,
+   "prec": "exact"
+  },
+  {
+   "n": "Zhangbei Data Center (ZB1)",
+   "o": "GDS",
+   "c": "Zhangjiakou",
+   "lat": 41.287775,
+   "lng": 114.769295,
+   "prec": "exact"
+  },
+  {
+   "n": "Zhangbei Data Center (ZB2)",
+   "o": "GDS",
+   "c": "Zhangjiakou",
+   "lat": 41.287775,
+   "lng": 114.769295,
+   "prec": "exact"
+  },
+  {
+   "n": "Alibaba Zhongdu Grassland Project - Campus",
+   "o": "Alibaba Cloud",
+   "c": "Zhangjiakou",
+   "zh": "阿里巴巴中都草原数据中心",
+   "lat": 41.285,
+   "lng": 114.685,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Alibaba Cloud's Zhongdu Grassland campus in Zhangbei County.",
+   "prov": "Hebei"
+  },
+  {
+   "n": "Alibaba: Grassland B",
+   "o": "Alibaba Cloud",
+   "c": "Zhangjiakou",
+   "zh": "阿里巴巴中都草原数据中心 B区",
+   "lat": 41.285,
+   "lng": 114.685,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Facility within Alibaba Cloud's Zhongdu Grassland campus.",
+   "prov": "Hebei"
+  },
+  {
+   "n": "Alibaba: Grassland C",
+   "o": "Alibaba Cloud",
+   "c": "Zhangjiakou",
+   "zh": "阿里巴巴中都草原数据中心 C区",
+   "lat": 41.285,
+   "lng": 114.685,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Facility within Alibaba Cloud's Zhongdu Grassland campus.",
+   "prov": "Hebei"
+  },
+  {
+   "n": "Alibaba: Grassland D",
+   "o": "Alibaba Cloud",
+   "c": "Zhangjiakou",
+   "zh": "阿里巴巴中都草原数据中心 D区",
+   "lat": 41.285,
+   "lng": 114.685,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Projects D and E (completed 2021) added two data halls totalling ~3,000 cabinets.",
+   "prov": "Hebei"
+  },
+  {
+   "n": "Alibaba: Grassland E",
+   "o": "Alibaba Cloud",
+   "c": "Zhangjiakou",
+   "zh": "阿里巴巴中都草原数据中心 E区",
+   "lat": 41.285,
+   "lng": 114.685,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Projects D and E (completed 2021) added two data halls totalling ~3,000 cabinets.",
+   "prov": "Hebei"
+  },
+  {
+   "n": "Alibaba Zhangbei Yun Calculation Data Center - Campus",
+   "o": "Alibaba Cloud",
+   "c": "Zhangjiakou",
+   "zh": "阿里巴巴张北云计算数据中心",
+   "lat": 41.185,
+   "lng": 114.695,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "One of Alibaba Cloud's five super data centers; among the largest cloud campuses in China. Wind/solar-powered, free-cooling design.",
+   "prov": "Hebei"
+  },
+  {
+   "n": "Alibaba: Zhangbei 2",
+   "o": "Alibaba Cloud",
+   "c": "Zhangjiakou",
+   "zh": "阿里巴巴张北云计算数据中心 2号",
+   "lat": 41.185,
+   "lng": 114.695,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Facility within Alibaba Cloud's Zhangbei Yun Calculation Data Center campus.",
+   "prov": "Hebei"
+  },
+  {
+   "n": "Alibaba: Zhangbei 3",
+   "o": "Alibaba Cloud",
+   "c": "Zhangjiakou",
+   "zh": "阿里巴巴张北云计算数据中心 3号",
+   "lat": 41.185,
+   "lng": 114.695,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Facility within Alibaba Cloud's Zhangbei Yun Calculation Data Center campus.",
+   "prov": "Hebei"
+  },
+  {
+   "n": "Alibaba: Zhangbei 4",
+   "o": "Alibaba Cloud",
+   "c": "Zhangjiakou",
+   "zh": "阿里巴巴张北云计算数据中心 4号",
+   "lat": 41.185,
+   "lng": 114.695,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Facility within Alibaba Cloud's Zhangbei Yun Calculation Data Center campus.",
+   "prov": "Hebei"
+  },
+  {
+   "n": "Alibaba: Zhangbei 5",
+   "o": "Alibaba Cloud",
+   "c": "Zhangjiakou",
+   "zh": "阿里巴巴张北云计算数据中心 5号",
+   "lat": 41.185,
+   "lng": 114.695,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Facility within Alibaba Cloud's Zhangbei Yun Calculation Data Center campus.",
+   "prov": "Hebei"
+  },
+  {
+   "n": "Alibaba: Zhangbei 6",
+   "o": "Alibaba Cloud",
+   "c": "Zhangjiakou",
+   "zh": "阿里巴巴张北云计算数据中心 6号",
+   "lat": 41.185,
+   "lng": 114.705,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Facility within Alibaba Cloud's Zhangbei Yun Calculation Data Center campus.",
+   "prov": "Hebei"
+  },
+  {
+   "n": "Alibaba: Zhangbei 7",
+   "o": "Alibaba Cloud",
+   "c": "Zhangjiakou",
+   "zh": "阿里巴巴张北云计算数据中心 7号",
+   "lat": 41.185,
+   "lng": 114.705,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Facility within Alibaba Cloud's Zhangbei Yun Calculation Data Center campus.",
+   "prov": "Hebei"
+  },
+  {
+   "n": "Alibaba: Zhangbei 8",
+   "o": "Alibaba Cloud",
+   "c": "Zhangjiakou",
+   "zh": "阿里巴巴张北云计算数据中心 8号",
+   "lat": 41.185,
+   "lng": 114.705,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Facility within Alibaba Cloud's Zhangbei Yun Calculation Data Center campus.",
+   "prov": "Hebei"
+  },
+  {
+   "n": "Alibaba: Zhangbei 9",
+   "o": "Alibaba Cloud",
+   "c": "Zhangjiakou",
+   "zh": "阿里巴巴张北云计算数据中心 9号",
+   "lat": 41.185,
+   "lng": 114.705,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Facility within Alibaba Cloud's Zhangbei Yun Calculation Data Center campus.",
+   "prov": "Hebei"
+  },
+  {
+   "n": "Alibaba: Zhangbei 10",
+   "o": "Alibaba Cloud",
+   "c": "Zhangjiakou",
+   "zh": "阿里巴巴张北云计算数据中心 10号",
+   "lat": 41.185,
+   "lng": 114.705,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Facility within Alibaba Cloud's Zhangbei Yun Calculation Data Center campus.",
+   "prov": "Hebei"
+  },
+  {
+   "n": "Alibaba Wanguo Campus (GDS-built, Alibaba-leased)",
+   "o": "Alibaba Cloud",
+   "c": "Zhangjiakou",
+   "zh": "万国数据张家口园区（阿里巴巴整租）",
+   "lat": 41.185,
+   "lng": 114.865,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Campus developed by GDS Holdings (Wanguo) in Hebei and fully leased by Alibaba.",
+   "prov": "Hebei"
+  },
+  {
+   "n": "Alibaba: Wanguo B",
+   "o": "Alibaba Cloud",
+   "c": "Zhangjiakou",
+   "zh": "万国数据张家口园区 B栋（阿里巴巴整租）",
+   "lat": 41.185,
+   "lng": 114.865,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Facility within the GDS-developed campus fully leased by Alibaba.",
+   "prov": "Hebei"
+  },
+  {
+   "n": "Alibaba: Wanguo C",
+   "o": "Alibaba Cloud",
+   "c": "Zhangjiakou",
+   "zh": "万国数据张家口园区 C栋（阿里巴巴整租）",
+   "lat": 41.185,
+   "lng": 114.865,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Facility within the GDS-developed campus fully leased by Alibaba.",
+   "prov": "Hebei"
+  },
+  {
+   "n": "Alibaba: Wanguo D",
+   "o": "Alibaba Cloud",
+   "c": "Zhangjiakou",
+   "zh": "万国数据张家口园区 D栋（阿里巴巴整租）",
+   "lat": 41.185,
+   "lng": 114.865,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Facility within the GDS-developed campus fully leased by Alibaba.",
+   "prov": "Hebei"
+  },
+  {
+   "n": "Changping CM",
+   "o": "OneSource Cloud Corporation",
+   "c": "Aksu",
+   "lat": 41.16867,
+   "lng": 80.258188,
+   "prec": "exact"
+  },
+  {
+   "n": "Huawei Cloud Ulanqab Data Center",
+   "o": "Huawei Cloud",
+   "c": "Ulanqab",
+   "zh": "华为云乌兰察布数据中心",
+   "lat": 40.99,
+   "lng": 113.13,
+   "prec": "city_approx",
+   "unver": 1,
+   "src": "Huawei Cloud announcements / Xinhua; coordinate is a city centroid",
+   "note": "One of Huawei Cloud's three core national hubs. Built in four phases; phase 1 online 2016. EXACT SITE NOT CONFIRMED.",
+   "prov": "Inner Mongolia"
+  },
+  {
+   "n": "Ulanqab City Data Center",
+   "o": "Apple Inc",
+   "c": "Ulanqaab",
+   "lat": 40.98955445,
+   "lng": 113.244418,
+   "prec": "exact",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Alibaba Ulanqab Campus",
+   "o": "Alibaba Cloud",
+   "c": "Ulanqab",
+   "zh": "阿里巴巴乌兰察布数据中心",
+   "lat": 40.985,
+   "lng": 113.245,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "One of three hyperscale data centers Alibaba Cloud brought online in 2020; one of its five super data centers.",
+   "prov": "Inner Mongolia"
+  },
+  {
+   "n": "Alibaba: Ulanqab B",
+   "o": "Alibaba Cloud",
+   "c": "Ulanqab",
+   "zh": "阿里巴巴乌兰察布数据中心 B区",
+   "lat": 40.985,
+   "lng": 113.245,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Facility within Alibaba Cloud's Ulanqab campus.",
+   "prov": "Inner Mongolia"
+  },
+  {
+   "n": "Alibaba: Ulanqab C",
+   "o": "Alibaba Cloud",
+   "c": "Ulanqab",
+   "zh": "阿里巴巴乌兰察布数据中心 C区",
+   "lat": 40.985,
+   "lng": 113.245,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Facility within Alibaba Cloud's Ulanqab campus.",
+   "prov": "Inner Mongolia"
+  },
+  {
+   "n": "Alibaba: Ulanqab D",
+   "o": "Alibaba Cloud",
+   "c": "Ulanqab",
+   "zh": "阿里巴巴乌兰察布数据中心 D区",
+   "lat": 40.985,
+   "lng": 113.245,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Facility within Alibaba Cloud's Ulanqab campus.",
+   "prov": "Inner Mongolia"
+  },
+  {
+   "n": "Alibaba: Ulanqab E",
+   "o": "Alibaba Cloud",
+   "c": "Ulanqab",
+   "zh": "阿里巴巴乌兰察布数据中心 E区",
+   "lat": 40.985,
+   "lng": 113.245,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Facility within Alibaba Cloud's Ulanqab campus.",
+   "prov": "Inner Mongolia"
+  },
+  {
+   "n": "Hohhot Yun Data Center",
+   "o": "China Unicom",
+   "c": "Hohhot",
+   "lat": 40.807039,
+   "lng": 111.617224,
+   "prec": "exact"
+  },
+  {
+   "n": "China North 2-Beijing",
+   "o": "Microsoft Azure",
+   "c": "Beijing",
+   "lat": 40.698637,
+   "lng": 116.891728,
+   "prec": "exact",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "China North-Bejing",
+   "o": "Microsoft Azure",
+   "c": "Beijing",
+   "lat": 40.698637,
+   "lng": 116.891728,
+   "prec": "exact",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Inner Mongolia Xinxiyuan Data Center",
+   "o": "China Telecom",
+   "c": "Hohhot",
+   "lat": 40.543935,
+   "lng": 111.828625,
+   "prec": "exact",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "China Mobile (Hohhot) Data Center - Horinger Campus",
+   "o": "China Mobile",
+   "c": "Hohhot",
+   "zh": "中国移动（呼和浩特）数据中心",
+   "lat": 40.535,
+   "lng": 111.815,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "One of China Mobile's three national nodes under its \"4+3+X\" strategy. 1,402 mu / 621,000 sqm; 18 warehouse-style data halls; ~120,000 racks at full build. Phase 1: 24,000 racks / 120,000 servers. Phase 2: 60,000 racks / 180,000 servers. Investment ~US$1.92bn.",
+   "prov": "Inner Mongolia"
+  },
+  {
+   "n": "China Mobile: Hohhot 2",
+   "o": "China Mobile",
+   "c": "Hohhot",
+   "zh": "中国移动（呼和浩特）数据中心 2号机楼",
+   "lat": 40.535,
+   "lng": 111.815,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Data hall within China Mobile's Hohhot (Horinger) campus.",
+   "prov": "Inner Mongolia"
+  },
+  {
+   "n": "China Mobile: Hohhot 3",
+   "o": "China Mobile",
+   "c": "Hohhot",
+   "zh": "中国移动（呼和浩特）数据中心 3号机楼",
+   "lat": 40.535,
+   "lng": 111.815,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Data hall within China Mobile's Hohhot (Horinger) campus.",
+   "prov": "Inner Mongolia"
+  },
+  {
+   "n": "China Mobile: Hohhot 4",
+   "o": "China Mobile",
+   "c": "Hohhot",
+   "zh": "中国移动（呼和浩特）数据中心 4号机楼",
+   "lat": 40.535,
+   "lng": 111.815,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Data hall within China Mobile's Hohhot (Horinger) campus.",
+   "prov": "Inner Mongolia"
+  },
+  {
+   "n": "China Mobile: Hohhot 5",
+   "o": "China Mobile",
+   "c": "Hohhot",
+   "zh": "中国移动（呼和浩特）数据中心 5号机楼",
+   "lat": 40.535,
+   "lng": 111.815,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Data hall within China Mobile's Hohhot (Horinger) campus.",
+   "prov": "Inner Mongolia"
+  },
+  {
+   "n": "China Mobile: Hohhot 6",
+   "o": "China Mobile",
+   "c": "Hohhot",
+   "zh": "中国移动（呼和浩特）数据中心 6号机楼",
+   "lat": 40.535,
+   "lng": 111.815,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Data hall within China Mobile's Hohhot (Horinger) campus.",
+   "prov": "Inner Mongolia"
+  },
+  {
+   "n": "China Mobile: Hohhot 7",
+   "o": "China Mobile",
+   "c": "Hohhot",
+   "zh": "中国移动（呼和浩特）数据中心 7号机楼",
+   "lat": 40.535,
+   "lng": 111.815,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Data hall within China Mobile's Hohhot (Horinger) campus.",
+   "prov": "Inner Mongolia"
+  },
+  {
+   "n": "China Mobile: Hohhot 8",
+   "o": "China Mobile",
+   "c": "Hohhot",
+   "zh": "中国移动（呼和浩特）数据中心 8号机楼",
+   "lat": 40.535,
+   "lng": 111.815,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Data hall within China Mobile's Hohhot (Horinger) campus.",
+   "prov": "Inner Mongolia"
+  },
+  {
+   "n": "Tencent Huailai Ruibei Data Center",
+   "o": "Tencent Cloud",
+   "c": "Zhangjiakou",
+   "zh": "腾讯怀来瑞北数据中心",
+   "lat": 40.485,
+   "lng": 115.565,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "One of Tencent's two facilities in the Beijing-Tianjin-Hebei national hub.",
+   "prov": "Hebei"
+  },
+  {
+   "n": "Tencent Huailai Dongyuan Data Center",
+   "o": "Tencent Cloud",
+   "c": "Zhangjiakou",
+   "zh": "腾讯怀来东园数据中心",
+   "lat": 40.325,
+   "lng": 115.815,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "One of Tencent's two facilities in the Beijing-Tianjin-Hebei national hub.",
+   "prov": "Hebei"
+  },
+  {
+   "n": "Beijing Data Center (BJ10)",
+   "o": "GDS",
+   "c": "Beijing",
+   "lat": 40.221681,
+   "lng": 116.623444,
+   "prec": "exact"
+  },
+  {
+   "n": "Beijing Data Center (BJ11)",
+   "o": "GDS",
+   "c": "Beijing",
+   "lat": 40.221681,
+   "lng": 116.623444,
+   "prec": "exact"
+  },
+  {
+   "n": "Beijing Data Center (BJ12)",
+   "o": "GDS",
+   "c": "Beijing",
+   "lat": 40.221681,
+   "lng": 116.623444,
+   "prec": "exact"
+  },
+  {
+   "n": "PEK17 Beijing Data Center",
+   "o": "Zenlayer",
+   "c": "Beijing",
+   "lat": 40.219646,
+   "lng": 116.225091,
+   "prec": "exact"
+  },
+  {
+   "n": "PEK15 Beijing Data Center",
+   "o": "Zenlayer",
+   "c": "Changping District",
+   "lat": 40.202619,
+   "lng": 116.236463,
+   "prec": "exact"
+  },
+  {
+   "n": "BJS11 Shunyi District",
+   "o": "Amazon AWS",
+   "c": "Beijing",
+   "lat": 40.14875,
+   "lng": 116.653875,
+   "prec": "exact"
+  },
+  {
+   "n": "Beijing Data Center (BJ16)",
+   "o": "GDS",
+   "c": "Beijing",
+   "lat": 40.14875,
+   "lng": 116.653875,
+   "prec": "exact"
+  },
+  {
+   "n": "China Mobile Changping AI Data Center, Beijing",
+   "o": "China Mobile",
+   "c": "Beijing",
+   "zh": "中国移动（北京昌平）数据中心",
+   "lat": 40.145,
+   "lng": 116.225,
+   "prec": "district_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Approx. 57,000 sqm. Houses 4,000 AI accelerator cards, ~33% of chips domestically produced in China.",
+   "prov": "Beijing"
+  },
+  {
+   "n": "Beijing Xierqi IDC Data Center",
+   "o": "China Telecom",
+   "c": "Beijing",
+   "lat": 40.043255,
+   "lng": 116.303799,
+   "prec": "exact"
+  },
+  {
+   "n": "Shangdi Data Center",
+   "o": "OneSource Cloud Corporation",
+   "c": "Beijing",
+   "lat": 40.03162,
+   "lng": 116.311913,
+   "prec": "exact"
+  },
+  {
+   "n": "Beijing Wangjing Data Center",
+   "o": "China Telecom",
+   "c": "Beijing",
+   "lat": 40.019629,
+   "lng": 116.473185,
+   "prec": "exact"
+  },
+  {
+   "n": "Ji'an Data Center",
+   "o": "China Telecom",
+   "c": "Ji'an",
+   "lat": 40.00648,
+   "lng": 116.467567,
+   "prec": "exact"
+  },
+  {
+   "n": "Honghua Jiayuan Data Center",
+   "o": "OneSource Cloud Corporation",
+   "c": "Beijing",
+   "lat": 39.993431,
+   "lng": 116.408418,
+   "prec": "exact"
+  },
+  {
+   "n": "Beijing Data Center",
+   "o": "Efly Cloud Computing",
+   "c": "Beijing",
+   "lat": 39.993431,
+   "lng": 116.408418,
+   "prec": "exact",
+   "note": "inferred"
+  },
+  {
+   "n": "PEK16 Beijing Data Center",
+   "o": "Zenlayer",
+   "c": "Beijing",
+   "lat": 39.986984,
+   "lng": 116.502172,
+   "prec": "exact"
+  },
+  {
+   "n": "Sinnet Jiuxianqiao IDC – Beijing, China",
+   "o": "Sinnet",
+   "c": "Beijing",
+   "lat": 39.986984,
+   "lng": 116.502172,
+   "prec": "exact"
+  },
+  {
+   "n": "Panzhihua Renmin Street Data Center",
+   "o": "China Telecom",
+   "c": "Panzhihua",
+   "lat": 39.986964,
+   "lng": 116.327479,
+   "prec": "exact"
+  },
+  {
+   "n": "Beijing Digital Building IDC Data Center",
+   "o": "China Telecom",
+   "c": "Beijing",
+   "lat": 39.984992,
+   "lng": 116.381229,
+   "prec": "exact"
+  },
+  {
+   "n": "BJS10 Chaoyang",
+   "o": "Amazon AWS",
+   "c": "Beijing",
+   "lat": 39.982753,
+   "lng": 116.483696,
+   "prec": "exact"
+  },
+  {
+   "n": "Beijing Data Center (BJ9)",
+   "o": "GDS",
+   "c": "Beijing",
+   "lat": 39.982753,
+   "lng": 116.483696,
+   "prec": "exact"
+  },
+  {
+   "n": "Beijing Zhaowei IDC Data Center",
+   "o": "China Telecom",
+   "c": "Chaoyang",
+   "lat": 39.982753,
+   "lng": 116.483696,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Fuhua IDC Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "lat": 39.982753,
+   "lng": 116.483696,
+   "prec": "exact"
+  },
+  {
+   "n": "Yibin IDC Data Center",
+   "o": "China Telecom",
+   "c": "Yibin",
+   "lat": 39.97967,
+   "lng": 116.320694,
+   "prec": "exact"
+  },
+  {
+   "n": "Jiuxianqiao Data Center,",
+   "o": "Datahouse",
+   "c": "Beijing",
+   "lat": 39.97643618,
+   "lng": 116.4988199,
+   "prec": "exact",
+   "note": "infered from name"
+  },
+  {
+   "n": "Qixinggang IDC Data Center",
+   "o": "China Telecom",
+   "c": "Guangzhou",
+   "lat": 39.974889,
+   "lng": 116.315831,
+   "prec": "exact"
+  },
+  {
+   "n": "Zhaowei Data Center (National T4)",
+   "o": "OneSource Cloud Corporation",
+   "c": "Beijing",
+   "lat": 39.973099,
+   "lng": 116.484409,
+   "prec": "exact"
+  },
+  {
+   "n": "Zhangbei Data Center (ZB3)",
+   "o": "GDS",
+   "c": "Zhangjiakou",
+   "lat": 39.968109,
+   "lng": 116.483697,
+   "prec": "exact"
+  },
+  {
+   "n": "Beijing Jingan IDC Data Center",
+   "o": "China Telecom",
+   "c": "Beijing",
+   "lat": 39.965401,
+   "lng": 116.434488,
+   "prec": "exact"
+  },
+  {
+   "n": "Shenzhen Gaoke Building IDC Data Center",
+   "o": "China Telecom",
+   "c": "Shenzhen",
+   "lat": 39.964524,
+   "lng": 116.396207,
+   "prec": "exact"
+  },
+  {
+   "n": "Beijing Yongfeng IDC Data Center",
+   "o": "China Telecom",
+   "c": "Beijing",
+   "lat": 39.958072,
+   "lng": 116.292405,
+   "prec": "exact"
+  },
+  {
+   "n": "Beijing Yongfeng E-Data Cloud Computing Data Center",
+   "o": "Yovole",
+   "c": "Beijing",
+   "lat": 39.958072,
+   "lng": 116.292405,
+   "prec": "exact"
+  },
+  {
+   "n": "Beijing Shangdi IDC Data Center",
+   "o": "China Telecom",
+   "c": "Beijing",
+   "lat": 39.958072,
+   "lng": 116.292405,
+   "prec": "exact"
+  },
+  {
+   "n": "Beijing 263 Data Port Data Center",
+   "o": "China Telecom",
+   "c": "Beijing",
+   "lat": 39.954736,
+   "lng": 116.426067,
+   "prec": "exact"
+  },
+  {
+   "n": "Blue Hall Data Campus",
+   "o": "GDS",
+   "c": "Beijing",
+   "lat": 39.929191,
+   "lng": 116.116207,
+   "prec": "exact"
+  },
+  {
+   "n": "21 Vianet Beijing Data Center",
+   "o": "China Telecom",
+   "c": "Beijing",
+   "lat": 39.92045,
+   "lng": 116.436911,
+   "prec": "exact"
+  },
+  {
+   "n": "Beijing Jiu Xian Qiao Data Center",
+   "o": "China Telecom",
+   "c": "Beijing",
+   "lat": 39.92045,
+   "lng": 116.436911,
+   "prec": "exact"
+  },
+  {
+   "n": "Beijing BEZ Data Center",
+   "o": "Telehouse",
+   "c": "Beijing",
+   "lat": 39.92045,
+   "lng": 116.436911,
+   "prec": "exact"
+  },
+  {
+   "n": "Fengjingxian Data Center",
+   "o": "OneSource Cloud Corporation",
+   "c": "Beijing",
+   "lat": 39.92045,
+   "lng": 116.436911,
+   "prec": "exact"
+  },
+  {
+   "n": "Wangjing Data Center",
+   "o": "OneSource Cloud Corporation",
+   "c": "Beijing",
+   "lat": 39.92045,
+   "lng": 116.436911,
+   "prec": "exact"
+  },
+  {
+   "n": "Daily-Tech Guanzhuang Data Center",
+   "o": "China Telecom",
+   "c": "",
+   "lat": 39.92045,
+   "lng": 116.436911,
+   "prec": "exact"
+  },
+  {
+   "n": "Yunfu IDC Data Center",
+   "o": "China Telecom",
+   "c": "Yunfu",
+   "lat": 39.911904,
+   "lng": 116.431995,
+   "prec": "exact"
+  },
+  {
+   "n": "Pangu Data Center",
+   "o": "OneSource Cloud Corporation",
+   "c": "Beijing",
+   "lat": 39.911389,
+   "lng": 116.727626,
+   "prec": "exact"
+  },
+  {
+   "n": "PEK5 Data Center",
+   "o": "Zenlayer",
+   "c": "Beijing",
+   "lat": 39.909955,
+   "lng": 116.353458,
+   "prec": "exact"
+  },
+  {
+   "n": "Foshan Kepler Data Center",
+   "o": "China Telecom",
+   "c": "Foshan",
+   "lat": 39.909955,
+   "lng": 116.353458,
+   "prec": "exact"
+  },
+  {
+   "n": "Beijing Data Center (BJ6)",
+   "o": "GDS",
+   "c": "Guomao",
+   "lat": 39.907016,
+   "lng": 116.455647,
+   "prec": "exact"
+  },
+  {
+   "n": "Xiantao Fuyang Avenue Data Center",
+   "o": "China Telecom",
+   "c": "Xiantao",
+   "lat": 39.90692,
+   "lng": 116.463435,
+   "prec": "exact"
+  },
+  {
+   "n": "Beijing Data Center (BJ5)",
+   "o": "GDS",
+   "c": "Beijing",
+   "lat": 39.906918,
+   "lng": 116.651692,
+   "prec": "exact"
+  },
+  {
+   "n": "PEK8 Beijing Data Center",
+   "o": "Zenlayer",
+   "c": "Beijing",
+   "lat": 39.906918,
+   "lng": 116.651692,
+   "prec": "exact"
+  },
+  {
+   "n": "Beijing Zhong Jing Cloud Data Center",
+   "o": "China Telecom",
+   "c": "Beijing",
+   "lat": 39.906918,
+   "lng": 116.651692,
+   "prec": "exact"
+  },
+  {
+   "n": "Beijing Data Center (BJ14)",
+   "o": "GDS",
+   "c": "Beijing",
+   "lat": 39.906918,
+   "lng": 116.651692,
+   "prec": "exact"
+  },
+  {
+   "n": "Majuqiao Data Center",
+   "o": "OneSource Cloud Corporation",
+   "c": "Beijing",
+   "lat": 39.906918,
+   "lng": 116.651692,
+   "prec": "exact",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Beijing Data Center (BJ15)",
+   "o": "GDS",
+   "c": "Beijing",
+   "lat": 39.906918,
+   "lng": 116.651692,
+   "prec": "exact"
+  },
+  {
+   "n": "Beijing Majuqiao Data Center",
+   "o": "China Telecom",
+   "c": "Beijng",
+   "lat": 39.906918,
+   "lng": 116.651692,
+   "prec": "exact"
+  },
+  {
+   "n": "Beijing Data Center (BJ13)",
+   "o": "GDS",
+   "c": "Tongzhou",
+   "lat": 39.906918,
+   "lng": 116.651692,
+   "prec": "exact"
+  },
+  {
+   "n": "Beijing Data Center",
+   "o": "China Unicom",
+   "c": "Beijing",
+   "lat": 39.906164,
+   "lng": 116.315226,
+   "prec": "exact"
+  },
+  {
+   "n": "Beijing Xidan IDC Data Center",
+   "o": "China Telecom",
+   "c": "Beijing",
+   "lat": 39.905787,
+   "lng": 116.381061,
+   "prec": "exact"
+  },
+  {
+   "n": "BJS9 Tongzhou",
+   "o": "Amazon AWS",
+   "c": "Beijing",
+   "lat": 39.90266642,
+   "lng": 116.6677172,
+   "prec": "exact",
+   "note": "infered"
+  },
+  {
+   "n": "Beijing Dajiaoting IDC Data Center",
+   "o": "China Telecom",
+   "c": "Beijing",
+   "lat": 39.891769,
+   "lng": 116.511201,
+   "prec": "exact"
+  },
+  {
+   "n": "Guang Ju Data Center",
+   "o": "OneSource Cloud Corporation",
+   "c": "Beijing",
+   "lat": 39.889905,
+   "lng": 116.319849,
+   "prec": "exact"
+  },
+  {
+   "n": "PEK13 Beijing Data Center",
+   "o": "Zenlayer",
+   "c": "Beijing",
+   "lat": 39.857118,
+   "lng": 116.280417,
+   "prec": "exact"
+  },
+  {
+   "n": "Yangqiao Data Center",
+   "o": "OneSource Cloud Corporation",
+   "c": "Beijing",
+   "lat": 39.857118,
+   "lng": 116.280417,
+   "prec": "exact"
+  },
+  {
+   "n": "Data Centre, Baoding 02",
+   "o": "CapitaLand Data Centre",
+   "c": "Beijing",
+   "lat": 39.817196,
+   "lng": 116.534592,
+   "prec": "exact"
+  },
+  {
+   "n": "PEK09 Beijing Data Center",
+   "o": "Zenlayer",
+   "c": "Beijing",
+   "lat": 39.807004,
+   "lng": 116.544917,
+   "prec": "exact"
+  },
+  {
+   "n": "Beijing Data Center (BJ8)",
+   "o": "GDS",
+   "c": "Beijing",
+   "lat": 39.807004,
+   "lng": 116.544917,
+   "prec": "exact"
+  },
+  {
+   "n": "Chengdu Xixin IDC Data Center",
+   "o": "China Telecom",
+   "c": "Chengdu",
+   "lat": 39.807004,
+   "lng": 116.544917,
+   "prec": "exact"
+  },
+  {
+   "n": "Tianfu Hotline 2 Hub Data Center",
+   "o": "China Telecom",
+   "c": "Chengdu",
+   "lat": 39.807004,
+   "lng": 116.544917,
+   "prec": "exact"
+  },
+  {
+   "n": "Guangzhou Huangpu Campus",
+   "o": "GDS",
+   "c": "Guangzhou",
+   "lat": 39.807004,
+   "lng": 116.544917,
+   "prec": "exact"
+  },
+  {
+   "n": "PEK2 Beijing Data Center",
+   "o": "Zenlayer",
+   "c": "Beijing",
+   "lat": 39.786485,
+   "lng": 116.523424,
+   "prec": "exact"
+  },
+  {
+   "n": "BJS12 Daxing District",
+   "o": "Amazon AWS",
+   "c": "Beijing",
+   "lat": 39.725413,
+   "lng": 116.335442,
+   "prec": "exact"
+  },
+  {
+   "n": "PEK14 Beijing Data Center",
+   "o": "Zenlayer",
+   "c": "Beijing",
+   "lat": 39.725413,
+   "lng": 116.335442,
+   "prec": "exact"
+  },
+  {
+   "n": "Beijing Data Center",
+   "o": "China Telecom",
+   "c": "Beijing",
+   "lat": 39.725413,
+   "lng": 116.335442,
+   "prec": "exact"
+  },
+  {
+   "n": "Beijing Yizhuang Yinghai Data Center",
+   "o": "China Telecom",
+   "c": "Beijing",
+   "lat": 39.725413,
+   "lng": 116.335442,
+   "prec": "exact"
+  },
+  {
+   "n": "Beijing Data Center (BJ2)",
+   "o": "GDS",
+   "c": "Beijing",
+   "lat": 39.725413,
+   "lng": 116.335442,
+   "prec": "exact"
+  },
+  {
+   "n": "GDS BJ2 Data Center",
+   "o": "China Telecom",
+   "c": "Beijing",
+   "lat": 39.725413,
+   "lng": 116.335442,
+   "prec": "exact"
+  },
+  {
+   "n": "Beijing Data Center",
+   "o": "IPTP Networks",
+   "c": "Beijing",
+   "lat": 39.725413,
+   "lng": 116.335442,
+   "prec": "exact"
+  },
+  {
+   "n": "Dahongmen Data Center",
+   "o": "OneSource Cloud Corporation",
+   "c": "Beijing",
+   "lat": 39.725413,
+   "lng": 116.335442,
+   "prec": "exact"
+  },
+  {
+   "n": "Sinnet Tianjin Baodi Cloud Computing Center – Tianjin, China",
+   "o": "Sinnet",
+   "c": "Tianjing",
+   "lat": 39.715845,
+   "lng": 117.303416,
+   "prec": "exact"
+  },
+  {
+   "n": "PEK18 Beijing Data Center",
+   "o": "Zenlayer",
+   "c": "Beijing",
+   "lat": 39.648745,
+   "lng": 116.394318,
+   "prec": "exact"
+  },
+  {
+   "n": "Tangshan IDC Data Center",
+   "o": "China Telecom",
+   "c": "Tangshan",
+   "lat": 39.62316,
+   "lng": 118.194529,
+   "prec": "exact"
+  },
+  {
+   "n": "Langfang Data Center",
+   "o": "China Unicom",
+   "c": "Langfang",
+   "lat": 39.538886,
+   "lng": 116.72249,
+   "prec": "exact"
+  },
+  {
+   "n": "Runze International",
+   "o": "OneSource Cloud Corporation",
+   "c": "Langfang",
+   "lat": 39.538886,
+   "lng": 116.72249,
+   "prec": "exact"
+  },
+  {
+   "n": "Langfang Data Center I",
+   "o": "GDS",
+   "c": "Langfang",
+   "lat": 39.504582,
+   "lng": 116.692502,
+   "prec": "exact"
+  },
+  {
+   "n": "Langfang Data Center III",
+   "o": "GDS",
+   "c": "Langfang",
+   "lat": 39.504582,
+   "lng": 116.692502,
+   "prec": "exact"
+  },
+  {
+   "n": "Langfang Data Center IV",
+   "o": "GDS",
+   "c": "Langfang",
+   "lat": 39.504582,
+   "lng": 116.692502,
+   "prec": "exact"
+  },
+  {
+   "n": "Langfang Data Center II",
+   "o": "GDS",
+   "c": "Langfang",
+   "lat": 39.504582,
+   "lng": 116.692502,
+   "prec": "exact"
+  },
+  {
+   "n": "Data Centre, Baoding 01",
+   "o": "CapitaLand Data Centre",
+   "c": "Baoding",
+   "lat": 39.48335,
+   "lng": 115.96858,
+   "prec": "exact"
+  },
+  {
+   "n": "Princeton Digital Beijing",
+   "o": "Princeton Digital Group",
+   "c": "Baoding",
+   "lat": 39.48335,
+   "lng": 115.96858,
+   "prec": "exact"
+  },
+  {
+   "n": "Princeton Digital BJ1",
+   "o": "Princeton Digital Group",
+   "c": "Baoding",
+   "lat": 39.48335,
+   "lng": 115.96858,
+   "prec": "exact"
+  },
+  {
+   "n": "BJS20",
+   "o": "Amazon AWS",
+   "c": "Langfang",
+   "lat": 39.46658539,
+   "lng": 116.7599244,
+   "prec": "exact",
+   "note": "inferred"
+  },
+  {
+   "n": "Beijing-Tianjin Data Center",
+   "o": "EdgeConneX",
+   "c": "Tianjin",
+   "lat": 39.223057,
+   "lng": 117.129784,
+   "prec": "exact"
+  },
+  {
+   "n": "China North 3-Hebei",
+   "o": "Microsoft Azure",
+   "c": "Tianjin",
+   "lat": 39.15785729,
+   "lng": 117.2041989,
+   "prec": "exact",
+   "note": "infered from map"
+  },
+  {
+   "n": "Tianjin Tianbo Data Center",
+   "o": "China Telecom",
+   "c": "Tianjin",
+   "lat": 39.127211,
+   "lng": 117.245664,
+   "prec": "exact"
+  },
+  {
+   "n": "Tencent Tianjin Data Center",
+   "o": "Tencent Cloud",
+   "c": "Tianjin",
+   "zh": "腾讯天津数据中心",
+   "lat": 39.1,
+   "lng": 117.35,
+   "prec": "district_approx",
+   "unver": 1,
+   "src": "Tencent corporate ESG/press pages; coordinate is a district centroid estimate",
+   "note": "Large North China facility using natural cooling and waste-heat recovery; first LEED v4 O+M Platinum certification in China. EXACT SITE NOT CONFIRMED.",
+   "prov": "Tianjin"
+  },
+  {
+   "n": "TSN1 Tianjin Data Center",
+   "o": "Zenlayer",
+   "c": "Tianjin",
+   "lat": 39.089242,
+   "lng": 117.112099,
+   "prec": "exact"
+  },
+  {
+   "n": "Baidu Xushui Intelligent Cloud Computing Center (Baoding)",
+   "o": "Baidu AI Cloud",
+   "c": "Baoding",
+   "zh": "百度保定徐水智能云计算中心",
+   "lat": 39.02,
+   "lng": 115.65,
+   "prec": "district_approx",
+   "unver": 1,
+   "src": "RFID World / OFweek Chinese trade press; coordinate is a district centroid estimate",
+   "note": "Construction began Oct 2019. ~150 mu, ~110,000 sqm, direct construction investment ~RMB 2bn; capacity 120,000+ high-performance AI servers. Opened Aug 2020. EXACT SITE NOT CONFIRMED.",
+   "prov": "Hebei"
+  },
+  {
+   "n": "Tianjin Dagang Data Center",
+   "o": "China Telecom",
+   "c": "Tianjin",
+   "lat": 39.014862,
+   "lng": 117.688823,
+   "prec": "exact"
+  },
+  {
+   "n": "BCIDS Tianjin Data Center",
+   "o": "CIDS Data System China",
+   "c": "Tianjin",
+   "lat": 38.96303769,
+   "lng": 117.3404676,
+   "prec": "exact",
+   "note": "Street address — coords not found"
+  },
+  {
+   "n": "Dalian Data Center",
+   "o": "Towngas Telecom",
+   "c": "Dalian",
+   "lat": 38.95665861,
+   "lng": 121.5926418,
+   "prec": "exact",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Dalian IDC Data Center",
+   "o": "China Telecom",
+   "c": "Dalian",
+   "lat": 38.860638,
+   "lng": 121.520456,
+   "prec": "exact"
+  },
+  {
+   "n": "SJW1 Shijiazhuang Data Center",
+   "o": "Zenlayer",
+   "c": "Shijiazhuang",
+   "lat": 38.003112,
+   "lng": 114.614019,
+   "prec": "exact"
+  },
+  {
+   "n": "Taiyuan Data Center",
+   "o": "China Unicom",
+   "c": "Taiyuan",
+   "lat": 37.869992,
+   "lng": 112.543708,
+   "prec": "exact"
+  },
+  {
+   "n": "Baidu Cloud Computing (Yangquan) Center",
+   "o": "Baidu AI Cloud",
+   "c": "Yangquan",
+   "zh": "百度云计算（阳泉）中心",
+   "lat": 37.86,
+   "lng": 113.6,
+   "prec": "city_approx",
+   "src": "Baidu Baike / Honeywell China case study / Chinese tech press; coordinate is a development-zone centroid estimate",
+   "note": "Baidu's largest data center. Groundbreaking Aug 2012. ~360 mu, ~120,000 sqm, 8 module buildings, ~6,000 40A cabinets, 160,000+ servers. Upgraded Mar 2023 to ~4 exaFLOPS-class capacity supporting ERNIE Bot (Wenxin Yiyan); ~4,000 PFLOPS after server expansion.",
+   "prov": "Shanxi"
+  },
+  {
+   "n": "ZHY53/BJS21",
+   "o": "Amazon AWS",
+   "c": "Ningxia",
+   "lat": 37.63099243,
+   "lng": 105.3362568,
+   "prec": "exact",
+   "note": "inferred"
+  },
+  {
+   "n": "AWS - Yingshuiqiao",
+   "o": "Amazon AWS",
+   "c": "Zhongwei",
+   "lat": 37.515668,
+   "lng": 105.168453,
+   "prec": "exact"
+  },
+  {
+   "n": "ZHY2 Ningxia Data Center",
+   "o": "Zenlayer",
+   "c": "Zhongwei",
+   "lat": 37.515668,
+   "lng": 105.168453,
+   "prec": "exact"
+  },
+  {
+   "n": "Jinyu High-tech Industrial Park Campus",
+   "o": "GDS",
+   "c": "Yantai",
+   "lat": 37.510269,
+   "lng": 121.43995,
+   "prec": "exact"
+  },
+  {
+   "n": "China Unicom Ningxia (Zhongwei) Western Hub Node",
+   "o": "China Unicom",
+   "c": "Zhongwei",
+   "zh": "中国联通宁夏（中卫）枢纽节点",
+   "lat": 37.51,
+   "lng": 105.19,
+   "prec": "strategy_implied",
+   "unver": 1,
+   "src": "China Unicom \"5+4+31+X\" strategy statements naming Meng-Gui-Gan-Ning as its four western hub nodes; coordinate is a city centroid",
+   "note": "PLACEHOLDER ROW. Ningxia's national western hub is the Zhongwei cluster. A specific Unicom facility at Zhongwei was NOT confirmed in this research pass - treat as a lead to verify, not a confirmed site.",
+   "prov": "Ningxia"
+  },
+  {
+   "n": "Weihai Telecom Huancui Communication Data Center",
+   "o": "China Telecom",
+   "c": "Weihai",
+   "lat": 37.457043,
+   "lng": 122.129461,
+   "prec": "exact"
+  },
+  {
+   "n": "Jinan Hub Building Data Center",
+   "o": "China Telecom",
+   "c": "Jinan",
+   "lat": 36.67199,
+   "lng": 117.109169,
+   "prec": "exact"
+  },
+  {
+   "n": "TNA4 Jinan Data Center",
+   "o": "Zenlayer",
+   "c": "Jinan",
+   "lat": 36.651065,
+   "lng": 116.992014,
+   "prec": "exact"
+  },
+  {
+   "n": "Lanzhou Second Hub Data Center",
+   "o": "China Telecom",
+   "c": "Langzhou",
+   "lat": 36.06052,
+   "lng": 103.823944,
+   "prec": "exact"
+  },
+  {
+   "n": "China Unicom Gansu (Qingyang) Western Hub Node",
+   "o": "China Unicom",
+   "c": "Qingyang",
+   "zh": "中国联通甘肃（庆阳）枢纽节点",
+   "lat": 35.73,
+   "lng": 107.64,
+   "prec": "strategy_implied",
+   "unver": 1,
+   "src": "China Unicom \"5+4+31+X\" strategy statements naming Meng-Gui-Gan-Ning (Inner Mongolia, Guizhou, Gansu, Ningxia) as its four western hub nodes; coordinate is a city centroid",
+   "note": "PLACEHOLDER ROW. China Unicom publicly commits to building at all four national western (\"West Computing\") hub nodes, of which Gansu's is the Qingyang cluster. A specific Unicom facility at Qingyang was NOT confirmed in this research pass - treat as a lead to verify, not a confirmed site.",
+   "prov": "Gansu"
+  },
+  {
+   "n": "China Unicom Central China (Zhengzhou) Data Base",
+   "o": "China Unicom",
+   "c": "Zhengzhou",
+   "zh": "中国联通中原数据基地",
+   "lat": 34.81,
+   "lng": 113.52,
+   "prec": "district_approx",
+   "src": "Sohu/Zhihu/C114 Chinese trade press (published street bounding box); coordinate is a high-tech-zone centroid estimate",
+   "note": "Central China (\"Zhongyuan\") base - one of China Unicom's ten national cloud data centers and the only T3+ certified facility in central China. 317 mu, 267,000 sqm, 30,000 racks, 12.6T egress bandwidth; investment ~RMB 9.3bn. Power and security systems built to T4. Positioned as combined IDC + disaster-recovery (DRC) + cloud (VDC) centre. Published street bounding box allows this coordinate to be refined to facility level.",
+   "prov": "Henan"
+  },
+  {
+   "n": "Xian Data Center",
+   "o": "CenterServ",
+   "c": "Xianyang",
+   "lat": 34.614238,
+   "lng": 108.925647,
+   "prec": "exact"
+  },
+  {
+   "n": "Lianyungang Hailian Road IDC Data Center",
+   "o": "China Telecom",
+   "c": "Lianyungang",
+   "lat": 34.611238,
+   "lng": 119.165197,
+   "prec": "exact"
+  },
+  {
+   "n": "Xi'an IDC Data Center",
+   "o": "China Telecom",
+   "c": "Xi'an",
+   "lat": 34.294636,
+   "lng": 108.941607,
+   "prec": "exact"
+  },
+  {
+   "n": "Xian Data Center",
+   "o": "China Unicom",
+   "c": "Xi'an",
+   "lat": 34.224068,
+   "lng": 108.944071,
+   "prec": "exact"
+  },
+  {
+   "n": "XIY5 Xi'an Data Center",
+   "o": "Zenlayer",
+   "c": "Xi'an",
+   "lat": 34.158595,
+   "lng": 108.918023,
+   "prec": "exact"
+  },
+  {
+   "n": "Suqian Suyu IDC Data Center",
+   "o": "China Telecom",
+   "c": "Suqian",
+   "lat": 33.94856,
+   "lng": 118.325796,
+   "prec": "exact"
+  },
+  {
+   "n": "Suqian Jingdong Data Center",
+   "o": "China Telecom",
+   "c": "Suqian",
+   "lat": 33.94075128,
+   "lng": 118.2706829,
+   "prec": "exact",
+   "note": "citycentroid"
+  },
+  {
+   "n": "Jiangsu huai 'an IDC Data Center",
+   "o": "China Telecom",
+   "c": "Huaian",
+   "lat": 33.553794,
+   "lng": 119.021043,
+   "prec": "exact"
+  },
+  {
+   "n": "Yancheng Jiefang North IDC Data Center",
+   "o": "China Telecom",
+   "c": "Yancheng",
+   "lat": 33.398557,
+   "lng": 120.145254,
+   "prec": "exact"
+  },
+  {
+   "n": "Anhui Telecom Computer Room Data Center",
+   "o": "China Telecom",
+   "c": "Bengbu",
+   "lat": 32.934469,
+   "lng": 117.405871,
+   "prec": "exact"
+  },
+  {
+   "n": "Shiyan Data Center",
+   "o": "China Telecom",
+   "c": "Shiyan",
+   "lat": 32.636766,
+   "lng": 110.871555,
+   "prec": "exact"
+  },
+  {
+   "n": "Taizhou Telecom South Jiangyan Data Center",
+   "o": "China Telecom",
+   "c": "Taizhou",
+   "lat": 32.511269,
+   "lng": 120.123183,
+   "prec": "exact"
+  },
+  {
+   "n": "Jiangsu Yangzhou Telecom Data Center",
+   "o": "China Telecom",
+   "c": "Yangzhou",
+   "lat": 32.39142925,
+   "lng": 119.4221368,
+   "prec": "exact",
+   "note": "citycentroid"
+  },
+  {
+   "n": "Xiangyang IDC Data Center",
+   "o": "China Telecom",
+   "c": "Xiangyang",
+   "lat": 32.060371,
+   "lng": 112.129763,
+   "prec": "exact"
+  },
+  {
+   "n": "Nanjing Liyuan IDC Data Center",
+   "o": "China Telecom",
+   "c": "Nanjing",
+   "lat": 32.06014258,
+   "lng": 118.7790044,
+   "prec": "exact",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "China Mobile Yangtze River Delta (Nanjing) Data Center",
+   "o": "China Mobile",
+   "c": "Nanjing",
+   "zh": "中国移动长三角（南京）数据中心",
+   "lat": 32.06,
+   "lng": 118.8,
+   "prec": "city_approx",
+   "unver": 1,
+   "src": "China Mobile \"4+3+X\" strategy statements; coordinate is a city centroid",
+   "note": "One of the four regional hubs in China Mobile's \"4+3+X\" layout (Yangtze River Delta). EXACT SITE NOT CONFIRMED - placeholder city coordinate.",
+   "prov": "Jiangsu"
+  },
+  {
+   "n": "Nanjing Youfu West IDC Data Center",
+   "o": "China Telecom",
+   "c": "Yanling Alley",
+   "lat": 32.032498,
+   "lng": 118.781425,
+   "prec": "exact"
+  },
+  {
+   "n": "Nantong Changqiao IDC Data Center",
+   "o": "China Telecom",
+   "c": "Nantong",
+   "lat": 32.015599,
+   "lng": 120.860957,
+   "prec": "exact"
+  },
+  {
+   "n": "CIDS Beijing Data Center",
+   "o": "CIDS Data System China",
+   "c": "Beijing",
+   "lat": 31.993114,
+   "lng": 118.773958,
+   "prec": "exact"
+  },
+  {
+   "n": "Alibaba Nantong Super Data Center",
+   "o": "Alibaba Cloud",
+   "c": "Nantong",
+   "zh": "阿里巴巴南通数据中心",
+   "lat": 31.98,
+   "lng": 120.89,
+   "prec": "city_approx",
+   "unver": 1,
+   "src": "ThePaper / Alibaba Cloud announcements; coordinate is a city centroid",
+   "note": "One of Alibaba Cloud's five super data centers, announced online 2020 alongside Hangzhou and Ulanqab. EXACT SITE NOT CONFIRMED.",
+   "prov": "Jiangsu"
+  },
+  {
+   "n": "NKG1 | Nanjing",
+   "o": "BDx",
+   "c": "Nanjing",
+   "lat": 31.955218,
+   "lng": 118.83482,
+   "prec": "exact"
+  },
+  {
+   "n": "Princeton Digital NJ1",
+   "o": "Princeton Digital Group",
+   "c": "Nanjing",
+   "lat": 31.955218,
+   "lng": 118.83482,
+   "prec": "exact"
+  },
+  {
+   "n": "Suqian Data Center",
+   "o": "Asia Tone",
+   "c": "Nanjing",
+   "lat": 31.955218,
+   "lng": 118.83482,
+   "prec": "exact"
+  },
+  {
+   "n": "Wuhan Optical Valley IDC Data Center",
+   "o": "China Telecom",
+   "c": "Wuhan",
+   "lat": 31.955218,
+   "lng": 118.83482,
+   "prec": "exact"
+  },
+  {
+   "n": "Beijing Data Center (BJ3)",
+   "o": "GDS",
+   "c": "Zhenjiang",
+   "lat": 31.947824,
+   "lng": 119.163397,
+   "prec": "exact"
+  },
+  {
+   "n": "Beijing Data Center (BJ1)",
+   "o": "GDS",
+   "c": "Zhenjiang",
+   "lat": 31.947824,
+   "lng": 119.163397,
+   "prec": "exact"
+  },
+  {
+   "n": "Princeton Digital NT1",
+   "o": "Princeton Digital Group",
+   "c": "Nantong",
+   "lat": 31.937529,
+   "lng": 120.913132,
+   "prec": "exact"
+  },
+  {
+   "n": "Hefei Shengquan Road IDC Data Center",
+   "o": "China Telecom",
+   "c": "Hefei",
+   "lat": 31.883825,
+   "lng": 117.215755,
+   "prec": "exact"
+  },
+  {
+   "n": "Suzhou Chang'an Road Data Center",
+   "o": "China Telecom",
+   "c": "Suzhou",
+   "lat": 31.878298,
+   "lng": 120.55146,
+   "prec": "exact"
+  },
+  {
+   "n": "Kunshan Data Center (KS2)",
+   "o": "GDS",
+   "c": "Suzhou",
+   "lat": 31.878298,
+   "lng": 120.55146,
+   "prec": "exact"
+  },
+  {
+   "n": "Kunshan Data Center (KS3)",
+   "o": "GDS",
+   "c": "Suzhou",
+   "lat": 31.878298,
+   "lng": 120.55146,
+   "prec": "exact"
+  },
+  {
+   "n": "Hefei Telecom Chuangxin Building IDC Data Center",
+   "o": "China Telecom",
+   "c": "Hefei",
+   "lat": 31.85131897,
+   "lng": 117.0971091,
+   "prec": "exact",
+   "note": "inferred"
+  },
+  {
+   "n": "Changzhou Qinye Road IDC Data Center",
+   "o": "China Telecom",
+   "c": "Zhonglou Qu",
+   "lat": 31.804079,
+   "lng": 119.89706,
+   "prec": "exact"
+  },
+  {
+   "n": "Changzhou Qingliang Road IDC Data Center",
+   "o": "China Telecom",
+   "c": "Changzhou",
+   "lat": 31.793924,
+   "lng": 119.994954,
+   "prec": "exact"
+  },
+  {
+   "n": "Changshu Campus",
+   "o": "GDS",
+   "c": "Suzhou",
+   "lat": 31.657295,
+   "lng": 120.748076,
+   "prec": "exact"
+  },
+  {
+   "n": "Jiangsu Yixing International Data Center",
+   "o": "China Telecom",
+   "c": "Wuxi",
+   "lat": 31.60389391,
+   "lng": 120.3268009,
+   "prec": "exact",
+   "note": "citycentroid"
+  },
+  {
+   "n": "WUX3 Data Center",
+   "o": "Zenlayer",
+   "c": "Wuxi",
+   "lat": 31.544552,
+   "lng": 120.253169,
+   "prec": "exact"
+  },
+  {
+   "n": "Wuxi Dafu IDC Data Center",
+   "o": "China Telecom",
+   "c": "Wuxi",
+   "lat": 31.482797,
+   "lng": 120.233089,
+   "prec": "exact"
+  },
+  {
+   "n": "Princeton Digital LF2",
+   "o": "Princeton Digital Group",
+   "c": "Mianyang",
+   "lat": 31.46932542,
+   "lng": 104.6960536,
+   "prec": "exact",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "WUX2 Wuxi Data Center",
+   "o": "Zenlayer",
+   "c": "Wuxi",
+   "lat": 31.466672,
+   "lng": 120.363566,
+   "prec": "exact"
+  },
+  {
+   "n": "Princeton Digital LF1",
+   "o": "Princeton Digital Group",
+   "c": "Mianyang",
+   "lat": 31.46312237,
+   "lng": 104.6803411,
+   "prec": "exact",
+   "note": "citycentroid"
+  },
+  {
+   "n": "Taicang Data Center Campus",
+   "o": "VNET Group",
+   "c": "Suzhou",
+   "lat": 31.459037,
+   "lng": 121.126477,
+   "prec": "exact"
+  },
+  {
+   "n": "Mianyang Yongxing Data Center",
+   "o": "China Telecom",
+   "c": "Mianyang",
+   "lat": 31.456061,
+   "lng": 104.757542,
+   "prec": "exact"
+  },
+  {
+   "n": "Changzhou Houyang Street IDC Data Center",
+   "o": "China Telecom",
+   "c": "Changzhou",
+   "lat": 31.448826,
+   "lng": 119.470952,
+   "prec": "exact",
+   "note": "inferred"
+  },
+  {
+   "n": "Liyang Kunlun Road IDC Data Center",
+   "o": "China Telecom",
+   "c": "Changzhou",
+   "lat": 31.448826,
+   "lng": 119.470952,
+   "prec": "exact"
+  },
+  {
+   "n": "Changzhou IDC Data Center",
+   "o": "China Telecom",
+   "c": "Changzhou",
+   "lat": 31.448826,
+   "lng": 119.470952,
+   "prec": "exact",
+   "note": "inferred"
+  },
+  {
+   "n": "Changzhou Data Center",
+   "o": "Efly Cloud Computing",
+   "c": "Changzhou",
+   "lat": 31.448826,
+   "lng": 119.470952,
+   "prec": "exact",
+   "note": "inferred"
+  },
+  {
+   "n": "Wuhu Cloud Computing Data Center",
+   "o": "China Telecom",
+   "c": "Wuhu",
+   "lat": 31.444265,
+   "lng": 118.375043,
+   "prec": "exact"
+  },
+  {
+   "n": "Suzhou Taicang IDC Data Center",
+   "o": "China Telecom",
+   "c": "Suzhou",
+   "lat": 31.437532,
+   "lng": 121.11332,
+   "prec": "exact"
+  },
+  {
+   "n": "Mianyang China Telecom Data Center",
+   "o": "China Telecom",
+   "c": "Mianyang",
+   "lat": 31.410067,
+   "lng": 104.695464,
+   "prec": "exact"
+  },
+  {
+   "n": "Baoxin Data Center",
+   "o": "OneSource Cloud Corporation",
+   "c": "Shanghai",
+   "lat": 31.407391,
+   "lng": 121.484838,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Jiyun IDC Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "lat": 31.407391,
+   "lng": 121.484838,
+   "prec": "exact"
+  },
+  {
+   "n": "Suzhou Data Center",
+   "o": "VNET Group",
+   "c": "Kunshan",
+   "lat": 31.386932,
+   "lng": 120.976468,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Data Center (SH13)",
+   "o": "GDS",
+   "c": "Shanghai",
+   "lat": 31.377756,
+   "lng": 121.260612,
+   "prec": "exact"
+  },
+  {
+   "n": "Huawei Cloud Wuhu Data Center",
+   "o": "Huawei Cloud",
+   "c": "Wuhu",
+   "zh": "华为云芜湖数据中心",
+   "lat": 31.35,
+   "lng": 118.38,
+   "prec": "city_approx",
+   "unver": 1,
+   "src": "Xinhua / Jiemian, June 2024; coordinate is a city centroid",
+   "note": "Opened June 2024, completing Huawei Cloud's national storage-compute-network hub layout (Wuhu, Gui'an, Ulanqab). Three fibre-linked parks with Tb-level internet egress; latency ring as low as 2 ms. EXACT SITE NOT CONFIRMED.",
+   "prov": "Anhui"
+  },
+  {
+   "n": "Shanghai Hulan IDC Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "lat": 31.341575,
+   "lng": 121.433079,
+   "prec": "exact"
+  },
+  {
+   "n": "SH04 Data Center",
+   "o": "VNET Group",
+   "c": "Shanghai",
+   "lat": 31.341113,
+   "lng": 121.429437,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Huma IDC Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "lat": 31.340795,
+   "lng": 121.443036,
+   "prec": "exact"
+  },
+  {
+   "n": "Hongkou Data Center",
+   "o": "Asia Tone",
+   "c": "Shanghai",
+   "lat": 31.330523,
+   "lng": 121.518732,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "lat": 31.323198,
+   "lng": 121.600066,
+   "prec": "exact",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Information Park Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "lat": 31.323198,
+   "lng": 121.600066,
+   "prec": "exact",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Shanghai Data Center",
+   "o": "CDS Global",
+   "c": "Shanghai",
+   "lat": 31.323198,
+   "lng": 121.600066,
+   "prec": "exact",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Shanghai Data Center",
+   "o": "Telstra",
+   "c": "Shanghai",
+   "lat": 31.323198,
+   "lng": 121.600066,
+   "prec": "exact",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Waigaoqiao Data Center",
+   "o": "GDS",
+   "c": "Shanghaiai",
+   "lat": 31.323198,
+   "lng": 121.600066,
+   "prec": "exact"
+  },
+  {
+   "n": "SHA13 Shanghai Data Center",
+   "o": "Zenlayer",
+   "c": "Shanghai",
+   "lat": 31.322188,
+   "lng": 121.377316,
+   "prec": "exact"
+  },
+  {
+   "n": "SHA12 Shanghai Data Center",
+   "o": "Zenlayer",
+   "c": "Shanghai",
+   "lat": 31.297033,
+   "lng": 121.435316,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Data Center",
+   "o": "IPTP Networks",
+   "c": "Shanghai",
+   "lat": 31.297033,
+   "lng": 121.435316,
+   "prec": "exact"
+  },
+  {
+   "n": "Suzhou Zhuhui IDC Data Center",
+   "o": "China Telecom",
+   "c": "Suzhou",
+   "lat": 31.296659,
+   "lng": 120.632538,
+   "prec": "exact"
+  },
+  {
+   "n": "Guangdong Zhuhai IDC Data Center",
+   "o": "China Telecom",
+   "c": "Zhuhai",
+   "lat": 31.284739,
+   "lng": 121.496949,
+   "prec": "exact"
+  },
+  {
+   "n": "SHA5 Shanghai Data Center",
+   "o": "Zenlayer",
+   "c": "Shanghai",
+   "lat": 31.28272,
+   "lng": 121.534678,
+   "prec": "exact"
+  },
+  {
+   "n": "SH5 Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "lat": 31.277627,
+   "lng": 121.540705,
+   "prec": "exact"
+  },
+  {
+   "n": "SHA19 Shanghai Data Center",
+   "o": "Zenlayer",
+   "c": "Shanghai",
+   "lat": 31.277627,
+   "lng": 121.540705,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Guoding IDC Data Center",
+   "o": "China Telecom",
+   "c": "Yangpu",
+   "lat": 31.273139,
+   "lng": 121.509153,
+   "prec": "exact"
+  },
+  {
+   "n": "Jinqiao Data Center",
+   "o": "Asia Tone",
+   "c": "Shanghai",
+   "lat": 31.27199752,
+   "lng": 121.6257531,
+   "prec": "exact",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Puxi Data Center",
+   "o": "Asia Tone",
+   "c": "Shanghai",
+   "lat": 31.271967,
+   "lng": 121.473546,
+   "prec": "exact"
+  },
+  {
+   "n": "SH5 Yangpu District Data Center",
+   "o": "Equinix",
+   "c": "Shanghai",
+   "lat": 31.271282,
+   "lng": 121.544938,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai North IDC Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "lat": 31.269483,
+   "lng": 121.452875,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Telecom Guoli Data Center",
+   "o": "China Telecom",
+   "c": "",
+   "lat": 31.269483,
+   "lng": 121.452875,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Hengbin IDC Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "lat": 31.266442,
+   "lng": 121.500779,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Ouyang Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "lat": 31.266442,
+   "lng": 121.500779,
+   "prec": "exact"
+  },
+  {
+   "n": "SZV2 Suzhou Data Center",
+   "o": "Zenlayer",
+   "c": "Suzhou",
+   "lat": 31.265493,
+   "lng": 120.627942,
+   "prec": "exact"
+  },
+  {
+   "n": "Suzhou Nanshi Street IDC Data Center",
+   "o": "China Telecom",
+   "c": "Suzhou",
+   "lat": 31.265493,
+   "lng": 120.627942,
+   "prec": "exact"
+  },
+  {
+   "n": "Suzhou Jinji Lake IDC Data Center",
+   "o": "China Telecom",
+   "c": "Wuzhong District",
+   "lat": 31.265493,
+   "lng": 120.627942,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Jinhai IDC Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "lat": 31.261443,
+   "lng": 121.573072,
+   "prec": "exact"
+  },
+  {
+   "n": "GDS SZ4 Data Center",
+   "o": "China Telecom",
+   "c": "Shenzhen",
+   "lat": 31.261443,
+   "lng": 121.573072,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Haining Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "lat": 31.255149,
+   "lng": 121.485053,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Jinqiao Cloud Computing Data Center",
+   "o": "Yovole",
+   "c": "Shanghai",
+   "lat": 31.25275659,
+   "lng": 121.6194806,
+   "prec": "exact",
+   "note": "Street address — coords not found"
+  },
+  {
+   "n": "Shanghai Quanhua IDC Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "lat": 31.244674,
+   "lng": 121.519722,
+   "prec": "exact"
+  },
+  {
+   "n": "China Data Center",
+   "o": "Kyndryl",
+   "c": "Shanghai",
+   "lat": 31.242162,
+   "lng": 121.503026,
+   "prec": "exact"
+  },
+  {
+   "n": "SHE2 Shenyang Data Center (Shanghai)",
+   "o": "Zenlayer",
+   "c": "Shanghai",
+   "lat": 31.240918,
+   "lng": 121.47818,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Data Center (SH10)",
+   "o": "GDS",
+   "c": "Pudong",
+   "lat": 31.240575,
+   "lng": 121.49314,
+   "prec": "exact"
+  },
+  {
+   "n": "SH6 Shanghai Data Center",
+   "o": "Equinix",
+   "c": "Shanghai",
+   "lat": 31.240575,
+   "lng": 121.49314,
+   "prec": "exact"
+  },
+  {
+   "n": "SH3 Pudong New Area Data Center",
+   "o": "Equinix",
+   "c": "Shanghai",
+   "lat": 31.240575,
+   "lng": 121.49314,
+   "prec": "exact"
+  },
+  {
+   "n": "SH2 Pudong New Area Data Center",
+   "o": "Equinix",
+   "c": "Shanghai",
+   "lat": 31.240575,
+   "lng": 121.49314,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Data Center (SH4)",
+   "o": "GDS",
+   "c": "Shanghai",
+   "lat": 31.240575,
+   "lng": 121.49314,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Data Center (SH14)",
+   "o": "GDS",
+   "c": "Shanghai",
+   "lat": 31.240575,
+   "lng": 121.49314,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Data Center (SH11)",
+   "o": "GDS",
+   "c": "Shanghai",
+   "lat": 31.240575,
+   "lng": 121.49314,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Data Center (SH2)",
+   "o": "GDS",
+   "c": "Shanghai",
+   "lat": 31.240575,
+   "lng": 121.49314,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Data Center (SH6)",
+   "o": "GDS",
+   "c": "Shanghai",
+   "lat": 31.240575,
+   "lng": 121.49314,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Data Center (SH19)",
+   "o": "GDS",
+   "c": "Shanghai",
+   "lat": 31.240575,
+   "lng": 121.49314,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Data Center (SH7)",
+   "o": "GDS",
+   "c": "Shanghai",
+   "lat": 31.240575,
+   "lng": 121.49314,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Data Center (SH8)",
+   "o": "GDS",
+   "c": "Shanghai",
+   "lat": 31.240575,
+   "lng": 121.49314,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Data Center (SH3)",
+   "o": "GDS",
+   "c": "Shanghai",
+   "lat": 31.240575,
+   "lng": 121.49314,
+   "prec": "exact"
+  },
+  {
+   "n": "XIY2 Xi'an Data Center",
+   "o": "Zenlayer",
+   "c": "Shanghai",
+   "lat": 31.240575,
+   "lng": 121.49314,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Data Center (SH9)",
+   "o": "GDS",
+   "c": "Shanghai",
+   "lat": 31.240575,
+   "lng": 121.49314,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai - WaiGaoQiao Data Centre",
+   "o": "OneAs1a",
+   "c": "Shanghai",
+   "lat": 31.240575,
+   "lng": 121.49314,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Data Center (SH5)",
+   "o": "GDS",
+   "c": "Shanghai",
+   "lat": 31.240575,
+   "lng": 121.49314,
+   "prec": "exact"
+  },
+  {
+   "n": "Hedan Data Center",
+   "o": "OneSource Cloud Corporation",
+   "c": "Shanghai",
+   "lat": 31.240575,
+   "lng": 121.49314,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Huajing IDC Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "lat": 31.240575,
+   "lng": 121.49314,
+   "prec": "exact"
+  },
+  {
+   "n": "SHA20 Shanghai Data Center",
+   "o": "Zenlayer",
+   "c": "Shanghai",
+   "lat": 31.240575,
+   "lng": 121.49314,
+   "prec": "exact"
+  },
+  {
+   "n": "Waigaoqiao Data Center",
+   "o": "Datahouse",
+   "c": "Shanghai",
+   "lat": 31.240575,
+   "lng": 121.49314,
+   "prec": "exact"
+  },
+  {
+   "n": "Nanchong Data Center",
+   "o": "China Telecom",
+   "c": "Mianyang",
+   "lat": 31.240448,
+   "lng": 121.483775,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Hotline Information Building Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "lat": 31.240168,
+   "lng": 121.497945,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Lujiazui IDC Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "lat": 31.240168,
+   "lng": 121.497945,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai East Gate IDC Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "lat": 31.233593,
+   "lng": 121.479864,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Nanwaitan Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "lat": 31.233593,
+   "lng": 121.479864,
+   "prec": "exact"
+  },
+  {
+   "n": "China East-Shanghai",
+   "o": "Microsoft Azure",
+   "c": "Shanghai",
+   "lat": 31.228492,
+   "lng": 121.402114,
+   "prec": "exact",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "China East 2-Shanghai",
+   "o": "Microsoft Azure",
+   "c": "Shanghai",
+   "lat": 31.228223,
+   "lng": 121.495321,
+   "prec": "exact",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Kunshan Data Center (KS1)",
+   "o": "GDS",
+   "c": "Shanghai",
+   "lat": 31.221752,
+   "lng": 121.361536,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Data Center (SH12)",
+   "o": "GDS",
+   "c": "Shanghai",
+   "lat": 31.213462,
+   "lng": 121.617651,
+   "prec": "exact"
+  },
+  {
+   "n": "SH1 Pudong New Area Data Center",
+   "o": "Equinix",
+   "c": "Shanghai",
+   "lat": 31.20743,
+   "lng": 121.63409,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Zhangjiang Data Center",
+   "o": "Telehouse",
+   "c": "Shanghai",
+   "lat": 31.20743,
+   "lng": 121.63409,
+   "prec": "exact"
+  },
+  {
+   "n": "SHA14 Shanghai Data Center",
+   "o": "Zenlayer",
+   "c": "Shanghai",
+   "lat": 31.20743,
+   "lng": 121.63409,
+   "prec": "exact"
+  },
+  {
+   "n": "Foshan Guijiang IDC Data Center",
+   "o": "China Telecom",
+   "c": "Foshan",
+   "lat": 31.203991,
+   "lng": 121.583352,
+   "prec": "exact"
+  },
+  {
+   "n": "Dazhou Data Center",
+   "o": "China Telecom",
+   "c": "Dazhou",
+   "lat": 31.19964,
+   "lng": 107.505415,
+   "prec": "exact"
+  },
+  {
+   "n": "Huangshihua Lake IDC Data Center",
+   "o": "China Telecom",
+   "c": "Huangshi",
+   "lat": 31.191572,
+   "lng": 121.62716,
+   "prec": "exact"
+  },
+  {
+   "n": "GDS SH3, SH4 Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "lat": 31.190941,
+   "lng": 121.59849,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Zhangdong IDC Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "lat": 31.190941,
+   "lng": 121.59849,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Yunlian IDC Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "lat": 31.190941,
+   "lng": 121.59849,
+   "prec": "exact"
+  },
+  {
+   "n": "Nanhui IDC Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "lat": 31.190941,
+   "lng": 121.59849,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Beiai IDC Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "lat": 31.190941,
+   "lng": 121.59849,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Telecom Quiqiao Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "lat": 31.190941,
+   "lng": 121.59849,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Waigaoqiao Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "lat": 31.190941,
+   "lng": 121.59849,
+   "prec": "exact"
+  },
+  {
+   "n": "SHA11 Shanghai Data Center",
+   "o": "Zenlayer",
+   "c": "Shanghai",
+   "lat": 31.190094,
+   "lng": 121.431114,
+   "prec": "exact"
+  },
+  {
+   "n": "SHA7 Shanghai Data Center",
+   "o": "Zenlayer",
+   "c": "Shanghai",
+   "lat": 31.190094,
+   "lng": 121.431114,
+   "prec": "exact"
+  },
+  {
+   "n": "SHA18 Data Center",
+   "o": "Zenlayer",
+   "c": "Shanghai",
+   "lat": 31.190094,
+   "lng": 121.431114,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Data Center (SH1)",
+   "o": "GDS",
+   "c": "Shanghai",
+   "lat": 31.190094,
+   "lng": 121.431114,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Guilin IDC Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "lat": 31.190094,
+   "lng": 121.431114,
+   "prec": "exact"
+  },
+  {
+   "n": "Tencent Shanghai Qingpu Micro-modular Data Center",
+   "o": "Tencent Cloud",
+   "c": "Shanghai",
+   "zh": "腾讯上海青浦数据中心",
+   "lat": 31.185,
+   "lng": 121.095,
+   "prec": "district_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Micro-modular facility in Qingpu, part of Tencent's Yangtze River Delta hub.",
+   "prov": "Shanghai"
+  },
+  {
+   "n": "Shanghai Hotline Zhangjiang Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "lat": 31.18388126,
+   "lng": 121.6184711,
+   "prec": "exact",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "GDS Shanghai",
+   "o": "OneSource Cloud Corporation",
+   "c": "Shanghai",
+   "lat": 31.170415,
+   "lng": 121.271522,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Changxin Caobao Road Data Center",
+   "o": "China Telecom",
+   "c": "",
+   "lat": 31.158555,
+   "lng": 121.349688,
+   "prec": "exact"
+  },
+  {
+   "n": "Suzhou Wujiang IDC Data Center",
+   "o": "China Telecom",
+   "c": "Suzhou",
+   "lat": 31.156904,
+   "lng": 120.611833,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Data Center (SH17)",
+   "o": "GDS",
+   "c": "Shanghai",
+   "lat": 31.114767,
+   "lng": 121.376943,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Data Center",
+   "o": "Racks Central",
+   "c": "Shanghai",
+   "lat": 31.114767,
+   "lng": 121.376943,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Data Center (SH16)",
+   "o": "GDS",
+   "c": "Shanghai",
+   "lat": 31.114767,
+   "lng": 121.376943,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Data Center (SH18)",
+   "o": "GDS",
+   "c": "Shanghai",
+   "lat": 31.114767,
+   "lng": 121.376943,
+   "prec": "exact"
+  },
+  {
+   "n": "BCIDS Songjiang Cloud Base Data Center",
+   "o": "CIDS Data System China",
+   "c": "Shanghai",
+   "lat": 31.108065,
+   "lng": 121.286575,
+   "prec": "exact"
+  },
+  {
+   "n": "Tencent Songjiang AI Supercomputing Center",
+   "o": "Tencent Cloud",
+   "c": "Shanghai",
+   "zh": "腾讯松江人工智能计算中心",
+   "lat": 31.035,
+   "lng": 121.155,
+   "prec": "district_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Four buildings completed; 10,000+ servers running with full cooling plant installed.",
+   "prov": "Shanghai"
+  },
+  {
+   "n": "High-Tech Zone DC",
+   "o": "OneSource Cloud Corporation",
+   "c": "Shanghai",
+   "lat": 31.034405,
+   "lng": 121.223208,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Lingang Cloud Computing Data Center",
+   "o": "Yovole",
+   "c": "Shanghai",
+   "lat": 30.98448904,
+   "lng": 121.8485438,
+   "prec": "exact",
+   "note": "Street address — coords not found"
+  },
+  {
+   "n": "Wuhu Telecom IDC Data Center",
+   "o": "China Telecom",
+   "c": "Tongling",
+   "lat": 30.936674,
+   "lng": 117.810098,
+   "prec": "exact"
+  },
+  {
+   "n": "Princeton Digital SH1",
+   "o": "Princeton Digital Group",
+   "c": "Shanghai",
+   "lat": 30.92092,
+   "lng": 121.470551,
+   "prec": "exact"
+  },
+  {
+   "n": "SHA6 Shanghai Data Center",
+   "o": "Zenlayer",
+   "c": "Shanghai",
+   "lat": 30.901548,
+   "lng": 121.911211,
+   "prec": "exact"
+  },
+  {
+   "n": "Huzhou Phoenix IDC Data Center",
+   "o": "China Telecom",
+   "c": "Huzhou",
+   "lat": 30.858813,
+   "lng": 120.180928,
+   "prec": "exact"
+  },
+  {
+   "n": "Daily-Tech Xun-Net Data Center",
+   "o": "China Telecom",
+   "c": "Huzhou",
+   "lat": 30.858813,
+   "lng": 120.180928,
+   "prec": "exact",
+   "note": "inferred"
+  },
+  {
+   "n": "Chengdu Xixin West District Data Center",
+   "o": "China Telecom",
+   "c": "Chengdu",
+   "lat": 30.796032,
+   "lng": 103.872111,
+   "prec": "exact"
+  },
+  {
+   "n": "Chengdu Data Center CD2",
+   "o": "GDS",
+   "c": "Chengdu",
+   "lat": 30.767081,
+   "lng": 103.89985,
+   "prec": "exact"
+  },
+  {
+   "n": "Chengdu Data Center CD1",
+   "o": "GDS",
+   "c": "Chengdu",
+   "lat": 30.767081,
+   "lng": 103.89985,
+   "prec": "exact"
+  },
+  {
+   "n": "Chengdu Data Center",
+   "o": "GDS",
+   "c": "",
+   "lat": 30.767081,
+   "lng": 103.89985,
+   "prec": "exact"
+  },
+  {
+   "n": "GDS Chengdu Data Center",
+   "o": "China Telecom",
+   "c": "Shenzhen",
+   "lat": 30.761728,
+   "lng": 103.894904,
+   "prec": "exact",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Shanghai Jianan Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "lat": 30.744817,
+   "lng": 121.337257,
+   "prec": "exact"
+  },
+  {
+   "n": "Chengdu Guanghua IDC Data Center",
+   "o": "China Telecom",
+   "c": "Chengdu",
+   "lat": 30.705247,
+   "lng": 103.829469,
+   "prec": "exact"
+  },
+  {
+   "n": "CTU4 Chengdu Data Center",
+   "o": "Zenlayer",
+   "c": "Chengdu",
+   "lat": 30.705247,
+   "lng": 103.829469,
+   "prec": "exact"
+  },
+  {
+   "n": "Chengdu Taisheng IDC Data Center",
+   "o": "China Telecom",
+   "c": "Chengdu",
+   "lat": 30.676866,
+   "lng": 104.060091,
+   "prec": "exact"
+  },
+  {
+   "n": "Chengdu Data Center",
+   "o": "Efly Cloud Computing",
+   "c": "Chengdu",
+   "lat": 30.65101058,
+   "lng": 104.0781396,
+   "prec": "exact",
+   "note": "citycentroid"
+  },
+  {
+   "n": "Chengdu 6 Data Center",
+   "o": "China Telecom",
+   "c": "Chengdu",
+   "lat": 30.648301,
+   "lng": 103.808407,
+   "prec": "exact"
+  },
+  {
+   "n": "Chengdu Data Center",
+   "o": "VNET Group",
+   "c": "Chengdu",
+   "lat": 30.644213,
+   "lng": 104.040668,
+   "prec": "exact"
+  },
+  {
+   "n": "CTU1 Sichuan Sheng Data Center",
+   "o": "China Telecom",
+   "c": "Chengdu",
+   "lat": 30.644213,
+   "lng": 104.040668,
+   "prec": "exact"
+  },
+  {
+   "n": "Huzhou Data Center",
+   "o": "China Unicom",
+   "c": "Huzhou",
+   "lat": 30.638311,
+   "lng": 119.675501,
+   "prec": "exact"
+  },
+  {
+   "n": "Wuhan Jinyinhu Data Center",
+   "o": "China Telecom",
+   "c": "Wuhan",
+   "lat": 30.620833,
+   "lng": 114.130762,
+   "prec": "exact"
+  },
+  {
+   "n": "Chengdu Lotus IDC Data Center",
+   "o": "China Telecom",
+   "c": "Chengdu",
+   "lat": 30.601344,
+   "lng": 104.114381,
+   "prec": "exact"
+  },
+  {
+   "n": "Chengdu Shahebao IDC Data Center",
+   "o": "China Telecom",
+   "c": "Chengdu",
+   "lat": 30.601344,
+   "lng": 104.114381,
+   "prec": "exact"
+  },
+  {
+   "n": "GDS CD2 Data Center",
+   "o": "China Telecom",
+   "c": "Chengdu",
+   "lat": 30.563312,
+   "lng": 104.259789,
+   "prec": "exact"
+  },
+  {
+   "n": "Wuhan Hongshan District Data Center",
+   "o": "China Telecom",
+   "c": "Wuhan",
+   "lat": 30.502573,
+   "lng": 114.338262,
+   "prec": "exact"
+  },
+  {
+   "n": "Luxiang IDC Data Center",
+   "o": "China Telecom",
+   "c": "Luxiang",
+   "lat": 30.502573,
+   "lng": 114.338262,
+   "prec": "exact"
+  },
+  {
+   "n": "WUH4 Wuhan Data Center",
+   "o": "Zenlayer",
+   "c": "Wuhan",
+   "lat": 30.502573,
+   "lng": 114.338262,
+   "prec": "exact"
+  },
+  {
+   "n": "Huanggang Data Center",
+   "o": "China Telecom",
+   "c": "Huanggang",
+   "lat": 30.448435,
+   "lng": 114.869473,
+   "prec": "exact"
+  },
+  {
+   "n": "Alibaba Zhejiang Cloud Computing Data Center (Renhe, Hangzhou)",
+   "o": "Alibaba Cloud",
+   "c": "Hangzhou",
+   "zh": "阿里巴巴浙江云计算数据中心（仁和园区）",
+   "lat": 30.4,
+   "lng": 120.17,
+   "prec": "district_approx",
+   "src": "Street address from Chinese IDC trade press; coordinate is a Renhe/Yuhang centroid estimate",
+   "note": "One of Alibaba Cloud's five super data centers; brought online 2020. Street address published (Luoyang Rd 88) but not precisely geocoded here.",
+   "prov": "Zhejiang"
+  },
+  {
+   "n": "Ezhou Data Center",
+   "o": "China Telecom",
+   "c": "Ezhou",
+   "lat": 30.395544,
+   "lng": 114.882051,
+   "prec": "exact"
+  },
+  {
+   "n": "Hangzhou Dongxin IDC Data Center",
+   "o": "China Telecom",
+   "c": "Hangzhou",
+   "lat": 30.312937,
+   "lng": 120.159435,
+   "prec": "exact"
+  },
+  {
+   "n": "HGH2 Data Center",
+   "o": "Zenlayer",
+   "c": "Hangzhou",
+   "lat": 30.312937,
+   "lng": 120.159435,
+   "prec": "exact"
+  },
+  {
+   "n": "Hangzhou Second Hub Building IDC Data Center",
+   "o": "China Telecom",
+   "c": "Hangzhou",
+   "lat": 30.31269719,
+   "lng": 120.3067981,
+   "prec": "exact",
+   "note": "inferred"
+  },
+  {
+   "n": "Hangzhou Data Center",
+   "o": "VNET Group",
+   "c": "Hangzhou",
+   "lat": 30.2854179,
+   "lng": 120.1130186,
+   "prec": "exact",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Hangzhou Liu Xia IDC Data Center",
+   "o": "China Telecom",
+   "c": "Hangzhou",
+   "lat": 30.244838,
+   "lng": 120.049195,
+   "prec": "exact"
+  },
+  {
+   "n": "Hangzhou Binjiang IDC Data Center",
+   "o": "China Telecom",
+   "c": "Hangzhou",
+   "lat": 30.210982,
+   "lng": 120.20723,
+   "prec": "exact"
+  },
+  {
+   "n": "Hangzhou Data Center",
+   "o": "China Unicom",
+   "c": "Hangzhou",
+   "lat": 30.192525,
+   "lng": 120.163163,
+   "prec": "exact"
+  },
+  {
+   "n": "Hangzhou Xingli IDC Data Center",
+   "o": "China Telecom",
+   "c": "Hangzhou",
+   "lat": 30.186182,
+   "lng": 120.259753,
+   "prec": "exact"
+  },
+  {
+   "n": "Hangzhou Dongguan IDC Data Center",
+   "o": "China Telecom",
+   "c": "Hangzhou",
+   "lat": 30.18144767,
+   "lng": 120.1742179,
+   "prec": "exact",
+   "note": "inferred"
+  },
+  {
+   "n": "Ziyang Data Center",
+   "o": "China Telecom",
+   "c": "Ziyang",
+   "lat": 30.099991,
+   "lng": 104.766997,
+   "prec": "exact"
+  },
+  {
+   "n": "Shaoxing Chengdong IDC Data Center",
+   "o": "China Telecom",
+   "c": "Shaoxing",
+   "lat": 29.983304,
+   "lng": 120.612662,
+   "prec": "exact"
+  },
+  {
+   "n": "China Unicom Southwest (Chongqing) Shuitu Cloud Base",
+   "o": "China Unicom",
+   "c": "Chongqing",
+   "zh": "中国联通重庆水土云基地",
+   "lat": 29.9,
+   "lng": 106.51,
+   "prec": "district_approx",
+   "unver": 1,
+   "src": "China Unicom regional cloud-base listings; coordinate is a district centroid estimate",
+   "note": "One of China Unicom's regional cloud bases. EXACT SITE NOT CONFIRMED.",
+   "prov": "Chongqing"
+  },
+  {
+   "n": "Ningbo Jiebei Hub IDC Data Center",
+   "o": "China Telecom",
+   "c": "Ningbo",
+   "lat": 29.876541,
+   "lng": 121.546488,
+   "prec": "exact"
+  },
+  {
+   "n": "Chongqing Data Center",
+   "o": "GDS",
+   "c": "Chongqing",
+   "lat": 29.866919,
+   "lng": 106.522992,
+   "prec": "exact"
+  },
+  {
+   "n": "Ningbo Data Center",
+   "o": "VNET Group",
+   "c": "Ningbo",
+   "lat": 29.815571,
+   "lng": 121.54529,
+   "prec": "exact"
+  },
+  {
+   "n": "China Mobile (Chongqing) Jiangnan Data Center - Campus",
+   "o": "China Mobile",
+   "c": "Chongqing",
+   "zh": "中国移动（重庆）江南数据中心",
+   "lat": 29.795,
+   "lng": 106.505,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Chengdu-Chongqing regional hub under the \"4+3+X\" strategy. Broke ground 2014 in the Liangjiang International Cloud Computing Industrial Park.",
+   "prov": "Chongqing"
+  },
+  {
+   "n": "China Mobile: Chongqing 2",
+   "o": "China Mobile",
+   "c": "Chongqing",
+   "zh": "中国移动（重庆）江南数据中心 2号机楼",
+   "lat": 29.795,
+   "lng": 106.515,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Phase 1 building of China Mobile's Chengdu-Chongqing (Jiangnan) campus.",
+   "prov": "Chongqing"
+  },
+  {
+   "n": "China Mobile: Chongqing 3",
+   "o": "China Mobile",
+   "c": "Chongqing",
+   "zh": "中国移动（重庆）江南数据中心 3号机楼",
+   "lat": 29.795,
+   "lng": 106.505,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Phase 2 building of China Mobile's Chengdu-Chongqing (Jiangnan) campus.",
+   "prov": "Chongqing"
+  },
+  {
+   "n": "China Mobile: Chongqing 4",
+   "o": "China Mobile",
+   "c": "Chongqing",
+   "zh": "中国移动（重庆）江南数据中心 4号机楼",
+   "lat": 29.795,
+   "lng": 106.515,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Phase 2 building of China Mobile's Chengdu-Chongqing (Jiangnan) campus.",
+   "prov": "Chongqing"
+  },
+  {
+   "n": "China Mobile: Chongqing 5",
+   "o": "China Mobile",
+   "c": "Chongqing",
+   "zh": "中国移动（重庆）江南数据中心 5号机楼",
+   "lat": 29.795,
+   "lng": 106.515,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Phase 3, planned of China Mobile's Chengdu-Chongqing (Jiangnan) campus.",
+   "prov": "Chongqing"
+  },
+  {
+   "n": "China Mobile: Chongqing 6",
+   "o": "China Mobile",
+   "c": "Chongqing",
+   "zh": "中国移动（重庆）江南数据中心 6号机楼",
+   "lat": 29.795,
+   "lng": 106.515,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Phase 3, planned of China Mobile's Chengdu-Chongqing (Jiangnan) campus.",
+   "prov": "Chongqing"
+  },
+  {
+   "n": "China Mobile: Chongqing 7",
+   "o": "China Mobile",
+   "c": "Chongqing",
+   "zh": "中国移动（重庆）江南数据中心 7号机楼",
+   "lat": 29.795,
+   "lng": 106.515,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Phase 3, planned of China Mobile's Chengdu-Chongqing (Jiangnan) campus.",
+   "prov": "Chongqing"
+  },
+  {
+   "n": "Tencent Chongqing Cloud Computing Data Center (Phase 1)",
+   "o": "Tencent Cloud",
+   "c": "Chongqing",
+   "zh": "腾讯重庆云计算数据中心（一期）",
+   "lat": 29.795,
+   "lng": 106.515,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Phase 1 launched 2018 with capacity for up to 100,000 servers.",
+   "prov": "Chongqing"
+  },
+  {
+   "n": "Tencent Chongqing Data Center (Phase 2)",
+   "o": "Tencent Cloud",
+   "c": "Chongqing",
+   "zh": "腾讯重庆数据中心（二期）",
+   "lat": 29.795,
+   "lng": 106.525,
+   "prec": "campus_approx",
+   "src": "Baxtel (coords from site map metadata, 2dp truncated; +0.005 midpoint correction applied, ~+/-0.6km)",
+   "note": "Phase 2 covers 107 mu with 74,000 sqm of construction; began April 2020.",
+   "prov": "Chongqing"
+  },
+  {
+   "n": "Chongqing Data Center",
+   "o": "Telstra",
+   "c": "Chongqing",
+   "lat": 29.79403532,
+   "lng": 106.5154161,
+   "prec": "exact",
+   "note": "districtcentroid"
+  },
+  {
+   "n": "Jiujiang Hub Building Data Center",
+   "o": "China Telecom",
+   "c": "Jiujiang",
+   "lat": 29.68308963,
+   "lng": 115.980549,
+   "prec": "exact",
+   "note": "citycentroid"
+  },
+  {
+   "n": "Chongqing New Archway IDC Data Center",
+   "o": "China Telecom",
+   "c": "Chongqing",
+   "lat": 29.67660328,
+   "lng": 106.6656057,
+   "prec": "exact",
+   "note": "districtcentroid"
+  },
+  {
+   "n": "Neijiang IDC Data Center",
+   "o": "China Telecom",
+   "c": "Neijiang",
+   "lat": 29.659977,
+   "lng": 105.192181,
+   "prec": "exact"
+  },
+  {
+   "n": "Chongqing Wulidian IDC Data Center",
+   "o": "China Telecom",
+   "c": "Chongqing",
+   "lat": 29.618082,
+   "lng": 106.742846,
+   "prec": "exact"
+  },
+  {
+   "n": "Alibaba Qiandao Lake Data Center",
+   "o": "Alibaba Cloud",
+   "c": "Hangzhou",
+   "zh": "阿里巴巴千岛湖数据中心",
+   "lat": 29.6,
+   "lng": 119.04,
+   "prec": "city_approx",
+   "unver": 1,
+   "src": "Alibaba Cloud technical publications; coordinate is a county centroid",
+   "note": "Lake-water-cooled facility; frequently cited for low PUE (~1.17). EXACT SITE NOT CONFIRMED.",
+   "prov": "Zhejiang"
+  },
+  {
+   "n": "Jingdezhen City Data Center",
+   "o": "China Telecom",
+   "c": "Jingdezhen",
+   "lat": 29.271277,
+   "lng": 117.172782,
+   "prec": "exact"
+  },
+  {
+   "n": "Enshi Microwave Building Data Center",
+   "o": "China Telecom",
+   "c": "Enshi",
+   "lat": 29.147504,
+   "lng": 109.218666,
+   "prec": "exact"
+  },
+  {
+   "n": "Jinhua Telecom IDC Data Center",
+   "o": "China Telecom",
+   "c": "Jinhua",
+   "lat": 29.074344,
+   "lng": 119.650954,
+   "prec": "exact"
+  },
+  {
+   "n": "Yinzhou Telecom Hub Building IDC Data Center",
+   "o": "China Telecom",
+   "c": "Quzhou",
+   "lat": 28.976432,
+   "lng": 118.880561,
+   "prec": "exact"
+  },
+  {
+   "n": "Yinzhou Telecom IDC Data Center",
+   "o": "China Telecom",
+   "c": "Luzhou",
+   "lat": 28.854071,
+   "lng": 105.418453,
+   "prec": "exact"
+  },
+  {
+   "n": "Nanchang Honggutan Data Center",
+   "o": "China Telecom",
+   "c": "Nanchang",
+   "lat": 28.70148,
+   "lng": 115.898211,
+   "prec": "exact"
+  },
+  {
+   "n": "Taizhou Telecom Hub IDC Data Center",
+   "o": "China Telecom",
+   "c": "Taizhou",
+   "lat": 28.65297,
+   "lng": 121.446689,
+   "prec": "exact"
+  },
+  {
+   "n": "Zhejiang Lishui Shuige IDC Data Center",
+   "o": "China Telecom",
+   "c": "Lishui",
+   "lat": 28.470406,
+   "lng": 119.91843,
+   "prec": "exact"
+  },
+  {
+   "n": "Lishui Chengdong IDC Data Center",
+   "o": "China Telecom",
+   "c": "Lishui",
+   "lat": 28.45284003,
+   "lng": 119.9209285,
+   "prec": "exact",
+   "note": "citycentroid"
+  },
+  {
+   "n": "Yichun Data Center",
+   "o": "China Telecom",
+   "c": "Yichun",
+   "lat": 28.397363,
+   "lng": 114.798217,
+   "prec": "exact"
+  },
+  {
+   "n": "Hunan Changsha Dongtang IDC Data Center",
+   "o": "China Telecom",
+   "c": "Changsha",
+   "lat": 28.222517,
+   "lng": 112.880457,
+   "prec": "exact",
+   "note": "inferred"
+  },
+  {
+   "n": "Changsha Shigu IDC Data Center",
+   "o": "China Telecom",
+   "c": "Changsha",
+   "lat": 28.222517,
+   "lng": 112.880457,
+   "prec": "exact"
+  },
+  {
+   "n": "Changsha Second Hub Data Center",
+   "o": "China Telecom",
+   "c": "Changsha",
+   "lat": 28.222517,
+   "lng": 112.880457,
+   "prec": "exact",
+   "note": "inferred"
+  },
+  {
+   "n": "WNZ1 Wenzhou Data Center",
+   "o": "Zenlayer",
+   "c": "Wenzhou",
+   "lat": 28.109363,
+   "lng": 120.966772,
+   "prec": "exact"
+  },
+  {
+   "n": "Wenzhou Telecom IDC Data Center",
+   "o": "China Telecom",
+   "c": "Wenzhou",
+   "lat": 27.991977,
+   "lng": 120.735178,
+   "prec": "exact"
+  },
+  {
+   "n": "Zhuzhou Hexi Telecom Data Center",
+   "o": "China Telecom",
+   "c": "Zhuzhou",
+   "lat": 27.838836,
+   "lng": 113.151682,
+   "prec": "exact"
+  },
+  {
+   "n": "Zhuzhou Huanghe South Road Data Center",
+   "o": "China Telecom",
+   "c": "",
+   "lat": 27.823584,
+   "lng": 113.103692,
+   "prec": "exact"
+  },
+  {
+   "n": "Hengyang Data Center",
+   "o": "China Telecom",
+   "c": "Hengyang",
+   "lat": 27.000452,
+   "lng": 112.609593,
+   "prec": "exact"
+  },
+  {
+   "n": "Guizhou Telecom Second Hub Data Center",
+   "o": "China Telecom",
+   "c": "Gui'an",
+   "lat": 26.62392829,
+   "lng": 106.6022305,
+   "prec": "exact",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Guian Data Center",
+   "o": "China Unicom",
+   "c": "Gui'an",
+   "lat": 26.39549054,
+   "lng": 106.463644,
+   "prec": "exact",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Tencent Gui'an Qixing Data Center",
+   "o": "Tencent Cloud",
+   "c": "Gui'an",
+   "zh": "腾讯贵安七星数据中心",
+   "lat": 26.369489,
+   "lng": 106.500684,
+   "prec": "exact",
+   "src": "Baxtel Guizhou market page (full-precision map markers; identity solved by trilateration against published inter-site distances, RMS 0.002 mi)",
+   "note": "China's first cave-integrated data center. 470,000 sqm total, ~30,000 sqm of compute space inside five tunnel caves; capacity 300,000 servers. Built 2023; PUE 1.1; 126-acre site. Also serves as a hardened/bomb-shelter facility.",
+   "prov": "Guizhou"
+  },
+  {
+   "n": "Huawei Global Yun (Cloud) Data Center, Gui'an",
+   "o": "Huawei Cloud",
+   "c": "Gui'an",
+   "zh": "华为云全球数据中心（贵安）",
+   "lat": 26.36889,
+   "lng": 106.50726,
+   "prec": "exact",
+   "src": "Baxtel Guizhou market page (full-precision map markers; identity solved by trilateration against published inter-site distances, RMS 0.002 mi)",
+   "note": "Huawei's largest cloud data center and one of its three core national hubs. Phase 1 spans 480,000 sqm across three zones; ~200 MW; planned capacity ~1,000,000 servers at full build.",
+   "prov": "Guizhou"
+  },
+  {
+   "n": "Guizhou Data Center",
+   "o": "Apple Inc",
+   "c": "Gui'an",
+   "lat": 26.363911,
+   "lng": 106.466974,
+   "prec": "exact",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "China Mobile (Gui'an) Cloud Computing Park",
+   "o": "China Mobile",
+   "c": "Gui'an",
+   "zh": "中国移动（贵安）数据中心",
+   "lat": 26.357358,
+   "lng": 106.477402,
+   "prec": "exact",
+   "src": "Baxtel Guizhou market page (full-precision map markers; identity solved by trilateration against published inter-site distances, RMS 0.002 mi)",
+   "note": "One of China Mobile's three national nodes. Cloud computing park spanning 275 mu (18.3 ha); investment ~RMB 2bn.",
+   "prov": "Guizhou"
+  },
+  {
+   "n": "Guiyang Cloud Computing Park Data Center",
+   "o": "China Telecom",
+   "c": "Gui'an",
+   "lat": 26.35664772,
+   "lng": 106.476421,
+   "prec": "exact",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Fuzhou Dongmen IDC Data Center",
+   "o": "China Telecom",
+   "c": "Fuzhou",
+   "lat": 26.233071,
+   "lng": 119.29573,
+   "prec": "exact"
+  },
+  {
+   "n": "Fuzhou Data Center",
+   "o": "China Telecom",
+   "c": "Fuzhou",
+   "lat": 25.990727,
+   "lng": 119.456617,
+   "prec": "exact",
+   "note": "inferred"
+  },
+  {
+   "n": "Fuzhou Mawei IDC Data Center",
+   "o": "China Telecom",
+   "c": "Fuzhou",
+   "lat": 25.990727,
+   "lng": 119.456617,
+   "prec": "exact"
+  },
+  {
+   "n": "Guilin IDC Data Center",
+   "o": "China Telecom",
+   "c": "Guilin",
+   "lat": 25.262889,
+   "lng": 110.310805,
+   "prec": "exact"
+  },
+  {
+   "n": "Kunming 72 Bureau IDC Data Center",
+   "o": "China Telecom",
+   "c": "Kunming",
+   "lat": 25.038253,
+   "lng": 102.853463,
+   "prec": "exact"
+  },
+  {
+   "n": "Quanzhou Pre-IDC Data Center",
+   "o": "China Telecom",
+   "c": "Quanzhou",
+   "lat": 24.938368,
+   "lng": 118.585414,
+   "prec": "exact"
+  },
+  {
+   "n": "Fujian Pudong IDC Data Center",
+   "o": "China Telecom",
+   "c": "Quanzhou",
+   "lat": 24.892854,
+   "lng": 118.60846,
+   "prec": "exact"
+  },
+  {
+   "n": "China Unicom Greater Bay Area Hub - Shaoguan Data Center",
+   "o": "China Unicom",
+   "c": "Shaoguan",
+   "zh": "中国联通粤港澳大湾区枢纽韶关数据中心",
+   "lat": 24.81,
+   "lng": 113.62,
+   "prec": "district_approx",
+   "unver": 1,
+   "src": "Sina Finance (Aug 2024) / NDRC / Nanfang Daily; coordinate is a Zhenjiang District industrial-park centroid estimate",
+   "note": "China Unicom's Greater Bay Area national hub node, inside the Shaoguan national data center cluster. Total investment ~RMB 19bn; phase 1 ~RMB 4.8bn over ~100 mu with ~120,000 sqm across 9 planned buildings, targeting 28,800 2.5kW standard racks by end-2025. Reported compute output of 200+ TFLOPS-class in 2025. The wider Shaoguan cluster targets 500,000 standard racks by end-2025. Post-dates the original 2015 \"ten cloud data centers\" programme. EXACT SITE NOT CONFIRMED.",
+   "prov": "Guangdong"
+  },
+  {
+   "n": "Shaoguan Xinhua North IDC Data Center",
+   "o": "China Telecom",
+   "c": "Shaoguan",
+   "lat": 24.805477,
+   "lng": 113.575919,
+   "prec": "exact"
+  },
+  {
+   "n": "Fujian Zhangzhou Telecom Data Center",
+   "o": "China Telecom",
+   "c": "Zhangzhou",
+   "lat": 24.515647,
+   "lng": 117.650732,
+   "prec": "exact"
+  },
+  {
+   "n": "Fujian Xiamen Telecom Jiangtou Data Center",
+   "o": "China Telecom",
+   "c": "Xiamen",
+   "lat": 24.495091,
+   "lng": 118.131473,
+   "prec": "exact"
+  },
+  {
+   "n": "Alibaba Heyuan Super Data Center",
+   "o": "Alibaba Cloud",
+   "c": "Heyuan",
+   "zh": "阿里巴巴河源数据中心",
+   "lat": 23.74,
+   "lng": 114.7,
+   "prec": "city_approx",
+   "unver": 1,
+   "src": "Alibaba Cloud announcements / DCD; coordinate is a city centroid",
+   "note": "One of Alibaba Cloud's five super data centers (South China / Greater Bay). EXACT SITE NOT CONFIRMED.",
+   "prov": "Guangdong"
+  },
+  {
+   "n": "Tencent Qingyuan Cloud Computing Data Center",
+   "o": "Tencent Cloud",
+   "c": "Qingyuan",
+   "zh": "腾讯清远云计算数据中心",
+   "lat": 23.68,
+   "lng": 113.06,
+   "prec": "city_approx",
+   "unver": 1,
+   "src": "Kehua / Tencent project disclosures; coordinate is a city centroid",
+   "note": "Planned ~270,000 sqm across 8 plant buildings plus 1 comprehensive building; capacity for 1,000,000+ servers. EXACT SITE NOT CONFIRMED.",
+   "prov": "Guangdong"
+  },
+  {
+   "n": "Shun De Data Center",
+   "o": "OneSource Cloud Corporation",
+   "c": "Chaozhou",
+   "lat": 23.666089,
+   "lng": 116.999599,
+   "prec": "exact"
+  },
+  {
+   "n": "Chaozhou Hub Building Data Center",
+   "o": "China Telecom",
+   "c": "Chaozhou",
+   "lat": 23.661859,
+   "lng": 116.615296,
+   "prec": "exact"
+  },
+  {
+   "n": "Jieyang Jidong Data Center",
+   "o": "China Telecom",
+   "c": "Jieyang",
+   "lat": 23.56430128,
+   "lng": 116.3680049,
+   "prec": "exact",
+   "note": "citycentroid"
+  },
+  {
+   "n": "CKG1 Chongqing Shi Data Center",
+   "o": "China Telecom",
+   "c": "Jieyang",
+   "lat": 23.553156,
+   "lng": 116.368035,
+   "prec": "exact"
+  },
+  {
+   "n": "Shantou Yuedong IDC Data Center",
+   "o": "China Telecom",
+   "c": "Shantou",
+   "lat": 23.374008,
+   "lng": 116.7121,
+   "prec": "exact"
+  },
+  {
+   "n": "Shantou Zhuchi IDC Data Center",
+   "o": "China Telecom",
+   "c": "Shantou",
+   "lat": 23.374008,
+   "lng": 116.7121,
+   "prec": "exact"
+  },
+  {
+   "n": "Guangdong Keyun Data Center",
+   "o": "China Telecom",
+   "c": "Guangzhou",
+   "lat": 23.212294,
+   "lng": 113.534214,
+   "prec": "exact"
+  },
+  {
+   "n": "Guangzhou Data Center (GZ1)",
+   "o": "GDS",
+   "c": "Guangzhou",
+   "lat": 23.182998,
+   "lng": 113.474842,
+   "prec": "exact"
+  },
+  {
+   "n": "Qirui",
+   "o": "OneSource Cloud Corporation",
+   "c": "Guangzhou",
+   "lat": 23.182998,
+   "lng": 113.474842,
+   "prec": "exact"
+  },
+  {
+   "n": "Guangzhou Data Center",
+   "o": "IPTP Networks",
+   "c": "Guangzhou",
+   "lat": 23.182998,
+   "lng": 113.474842,
+   "prec": "exact"
+  },
+  {
+   "n": "CAN8 Guangzhou Data Center",
+   "o": "Zenlayer",
+   "c": "Huangpu",
+   "lat": 23.182998,
+   "lng": 113.474842,
+   "prec": "exact"
+  },
+  {
+   "n": "MingMei Data Center",
+   "o": "OneSource Cloud Corporation",
+   "c": "Huangpu",
+   "lat": 23.182998,
+   "lng": 113.474842,
+   "prec": "exact"
+  },
+  {
+   "n": "Guangzhou Accelerator Data Center",
+   "o": "China Telecom",
+   "c": "Guangzhou",
+   "lat": 23.17570565,
+   "lng": 113.4875637,
+   "prec": "exact",
+   "note": "districtcentroid"
+  },
+  {
+   "n": "CAN1 Guangzhou Data Center",
+   "o": "Zenlayer",
+   "c": "Guangzhou",
+   "lat": 23.174001,
+   "lng": 113.338215,
+   "prec": "exact"
+  },
+  {
+   "n": "CAN1 | Guangzhou",
+   "o": "BDx",
+   "c": "Guangzhou",
+   "lat": 23.174001,
+   "lng": 113.338215,
+   "prec": "exact",
+   "note": "inferred"
+  },
+  {
+   "n": "Guangzhou Data Center",
+   "o": "China Telecom",
+   "c": "Guangzhou",
+   "lat": 23.158779,
+   "lng": 113.49376,
+   "prec": "exact"
+  },
+  {
+   "n": "Guangdong Huizhou Dongping IDC Data Center",
+   "o": "China Telecom",
+   "c": "Huizhou",
+   "lat": 23.150976,
+   "lng": 114.489597,
+   "prec": "exact"
+  },
+  {
+   "n": "Huizhou Data Centre",
+   "o": "Keppel Data Centres",
+   "c": "Huizhou",
+   "lat": 23.150976,
+   "lng": 114.489597,
+   "prec": "exact",
+   "note": "inferred"
+  },
+  {
+   "n": "Guangzhou Data Center (GZ2)",
+   "o": "GDS",
+   "c": "Guangzhou",
+   "lat": 23.14143,
+   "lng": 113.451315,
+   "prec": "exact"
+  },
+  {
+   "n": "Guangzhou Data Center (GZ3)",
+   "o": "GDS",
+   "c": "Guangzhou",
+   "lat": 23.139777,
+   "lng": 113.450786,
+   "prec": "exact"
+  },
+  {
+   "n": "Changzhou West IDC Data Center",
+   "o": "China Telecom",
+   "c": "Guangzhou",
+   "lat": 23.13882587,
+   "lng": 113.2936632,
+   "prec": "exact",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Runxun Gaoxun",
+   "o": "Runxun",
+   "c": "Guangzhou",
+   "lat": 23.137764,
+   "lng": 113.286999,
+   "prec": "exact"
+  },
+  {
+   "n": "Guangzhou People's Middle Road IDC Data Center",
+   "o": "China Telecom",
+   "c": "Guangzhou",
+   "lat": 23.131278,
+   "lng": 113.261472,
+   "prec": "exact"
+  },
+  {
+   "n": "Guangzhou Data Center",
+   "o": "Datahouse",
+   "c": "Guangzhou",
+   "lat": 23.131278,
+   "lng": 113.261472,
+   "prec": "exact",
+   "note": "inferred"
+  },
+  {
+   "n": "China Mobile Greater Bay Area (Guangzhou) Data Center",
+   "o": "China Mobile",
+   "c": "Guangzhou",
+   "zh": "中国移动（粤港澳大湾区）数据中心",
+   "lat": 23.13,
+   "lng": 113.26,
+   "prec": "city_approx",
+   "unver": 1,
+   "src": "China Mobile \"4+3+X\" strategy statements; coordinate is a city centroid",
+   "note": "One of the four regional hubs in China Mobile's \"4+3+X\" layout (Greater Bay Area). EXACT SITE NOT CONFIRMED - placeholder city coordinate.",
+   "prov": "Guangdong"
+  },
+  {
+   "n": "Guangzhou Data Center",
+   "o": "VNET Group",
+   "c": "Guangzhou",
+   "lat": 23.127897,
+   "lng": 113.343556,
+   "prec": "exact"
+  },
+  {
+   "n": "Guangzhou Tianhe Aircraft Building IDC Data Center",
+   "o": "China Telecom",
+   "c": "Guangzhou",
+   "lat": 23.127333,
+   "lng": 113.358412,
+   "prec": "exact"
+  },
+  {
+   "n": "CAN1 Guandong Sheng Data Center",
+   "o": "China Telecom",
+   "c": "Guangzhou",
+   "lat": 23.113156,
+   "lng": 113.400313,
+   "prec": "exact"
+  },
+  {
+   "n": "Guangzhou Huadiwan IDC Data Center",
+   "o": "China Telecom",
+   "c": "Guangzhou",
+   "lat": 23.110038,
+   "lng": 113.213649,
+   "prec": "exact"
+  },
+  {
+   "n": "Guangzhou Cloud-computing Data Center",
+   "o": "China Telecom",
+   "c": "Guangzhou",
+   "lat": 23.085996,
+   "lng": 113.311994,
+   "prec": "exact"
+  },
+  {
+   "n": "Guangdong Huizhou Longhu Data Center",
+   "o": "China Telecom",
+   "c": "Huizhou",
+   "lat": 23.070659,
+   "lng": 114.430679,
+   "prec": "exact"
+  },
+  {
+   "n": "Foshan Qinren IDC Data Center",
+   "o": "China Telecom",
+   "c": "Foshan",
+   "lat": 23.06535,
+   "lng": 113.102357,
+   "prec": "exact"
+  },
+  {
+   "n": "Foshan Century Interconnect IDC Data Center",
+   "o": "China Telecom",
+   "c": "Foshan",
+   "lat": 23.038737,
+   "lng": 113.19005,
+   "prec": "exact"
+  },
+  {
+   "n": "Foshan Data Center",
+   "o": "Efly Cloud Computing",
+   "c": "Foshan",
+   "lat": 23.031648,
+   "lng": 113.107122,
+   "prec": "exact",
+   "note": "inferred"
+  },
+  {
+   "n": "FUO1 Foshan Data Center",
+   "o": "Zenlayer",
+   "c": "Foshan",
+   "lat": 23.031648,
+   "lng": 113.107122,
+   "prec": "exact",
+   "note": "inferred"
+  },
+  {
+   "n": "Foshan Data Center",
+   "o": "CenterServ",
+   "c": "Foshan",
+   "lat": 23.031648,
+   "lng": 113.107122,
+   "prec": "exact"
+  },
+  {
+   "n": "Guangzhou Data Center (GZ6)",
+   "o": "GDS",
+   "c": "Guangzhou",
+   "lat": 23.021942,
+   "lng": 113.320854,
+   "prec": "exact"
+  },
+  {
+   "n": "Princeton Digital FS1",
+   "o": "Princeton Digital Group",
+   "c": "Foshan",
+   "lat": 23.013675,
+   "lng": 113.050112,
+   "prec": "exact"
+  },
+  {
+   "n": "Foshan Information Building IDC Data Center",
+   "o": "China Telecom",
+   "c": "Foshan",
+   "lat": 22.999526,
+   "lng": 113.102438,
+   "prec": "exact"
+  },
+  {
+   "n": "FUO1 Guangdong Sheng Data Center",
+   "o": "China Telecom",
+   "c": "Foshan",
+   "lat": 22.999526,
+   "lng": 113.102438,
+   "prec": "exact",
+   "note": "inferred"
+  },
+  {
+   "n": "Shiji IDC Data Center",
+   "o": "China Telecom",
+   "c": "Guangzhou",
+   "lat": 22.968108,
+   "lng": 113.425908,
+   "prec": "exact"
+  },
+  {
+   "n": "Guangzhou Shiji Aircraft Building IDC Data Center",
+   "o": "China Telecom",
+   "c": "Guangzhou",
+   "lat": 22.968108,
+   "lng": 113.425908,
+   "prec": "exact"
+  },
+  {
+   "n": "Guangnei Data Center",
+   "o": "OneSource Cloud Corporation",
+   "c": "Nanning",
+   "lat": 22.945037,
+   "lng": 108.529128,
+   "prec": "exact"
+  },
+  {
+   "n": "Xuzhou Cultural Road IDC Data Center",
+   "o": "China Telecom",
+   "c": "Xuzhou",
+   "lat": 22.931974,
+   "lng": 113.868969,
+   "prec": "exact"
+  },
+  {
+   "n": "Dongguan Dalang IDC Data Center",
+   "o": "China Telecom",
+   "c": "Dongguan",
+   "lat": 22.922217,
+   "lng": 113.911904,
+   "prec": "exact"
+  },
+  {
+   "n": "China Unicom Dongguan Songshan Lake Data Center",
+   "o": "China Unicom",
+   "c": "Dongguan",
+   "zh": "中国联通东莞松山湖数据中心",
+   "lat": 22.91,
+   "lng": 113.89,
+   "prec": "district_approx",
+   "unver": 1,
+   "src": "idcbest / idcquan Chinese trade press; coordinate is a Songshan Lake centroid estimate",
+   "note": "One of China Unicom's ten national cloud data centers (2015 programme: Xi'an, Langfang, Hohhot, Harbin, Zhengzhou, Wuxi/Deqing, Chongqing/Chengdu, Dongguan, Gui'an, Hong Kong). Programme total: 250,000+ racks, 30T+ bandwidth, capacity for ~3m servers. Greater Bay Area node. Reported ~14,000 sqm with a design capacity of several thousand racks. EXACT SITE NOT CONFIRMED.",
+   "prov": "Guangdong"
+  },
+  {
+   "n": "Guangzhou Data Center (GZ4)",
+   "o": "GDS",
+   "c": "Guangzhou",
+   "lat": 22.804391,
+   "lng": 113.519819,
+   "prec": "exact"
+  },
+  {
+   "n": "Guangzhou Nansha Campus",
+   "o": "GDS",
+   "c": "Guangzhou",
+   "lat": 22.804391,
+   "lng": 113.519819,
+   "prec": "exact"
+  },
+  {
+   "n": "Guangzhou Data Center (GZ5)",
+   "o": "GDS",
+   "c": "Guangzhou",
+   "lat": 22.804391,
+   "lng": 113.519819,
+   "prec": "exact"
+  },
+  {
+   "n": "Guangdong Dongchong Data Center",
+   "o": "China Telecom",
+   "c": "Guangzhou",
+   "lat": 22.804391,
+   "lng": 113.519819,
+   "prec": "exact",
+   "note": "inferred"
+  },
+  {
+   "n": "Shenzhen Data Center",
+   "o": "Telstra",
+   "c": "Shenzhen",
+   "lat": 22.792149,
+   "lng": 113.832272,
+   "prec": "exact"
+  },
+  {
+   "n": "Guangdong Nanshayungu Data Center",
+   "o": "China Telecom",
+   "c": "Guangzhou",
+   "lat": 22.747309,
+   "lng": 113.589145,
+   "prec": "exact"
+  },
+  {
+   "n": "Huizhou Data Center (HZ1)",
+   "o": "GDS",
+   "c": "Huizhou",
+   "lat": 22.74048475,
+   "lng": 114.4701834,
+   "prec": "exact",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Shenzhen Data Center (SZ4)",
+   "o": "GDS",
+   "c": "Shenzhen",
+   "lat": 22.711383,
+   "lng": 114.346188,
+   "prec": "exact"
+  },
+  {
+   "n": "Shenzhen Fuyong IDC Data Center",
+   "o": "China Telecom",
+   "c": "Shenzhen",
+   "lat": 22.690674,
+   "lng": 113.795689,
+   "prec": "exact"
+  },
+  {
+   "n": "Nanchang Ruzi Road IDC Data Center",
+   "o": "China Telecom",
+   "c": "Nanchang",
+   "lat": 22.653797,
+   "lng": 113.999348,
+   "prec": "exact"
+  },
+  {
+   "n": "Nanning Huangmaoping IDC Data Center",
+   "o": "China Telecom",
+   "c": "Nanning",
+   "lat": 22.628075,
+   "lng": 108.158725,
+   "prec": "exact"
+  },
+  {
+   "n": "Runxun BanTian",
+   "o": "Runxun",
+   "c": "Shenzhen",
+   "lat": 22.604251,
+   "lng": 114.113165,
+   "prec": "exact"
+  },
+  {
+   "n": "Jiangmen Data Center",
+   "o": "China Telecom",
+   "c": "Jiangmen",
+   "lat": 22.594386,
+   "lng": 113.073164,
+   "prec": "exact"
+  },
+  {
+   "n": "Shenzhen Data Center (SZ8)",
+   "o": "GDS",
+   "c": "Shenzhen",
+   "lat": 22.584321,
+   "lng": 113.923784,
+   "prec": "exact"
+  },
+  {
+   "n": "Shenzhen Data Center (SZ5)",
+   "o": "GDS",
+   "c": "Shenzhen",
+   "lat": 22.57102,
+   "lng": 113.895546,
+   "prec": "exact"
+  },
+  {
+   "n": "Shenzhen Hongbo IDC Data Center",
+   "o": "China Telecom",
+   "c": "Shenzhen",
+   "lat": 22.560401,
+   "lng": 114.117907,
+   "prec": "exact"
+  },
+  {
+   "n": "Xiaogan Telecom Data Center",
+   "o": "China Telecom",
+   "c": "Xiaogan",
+   "lat": 22.555839,
+   "lng": 114.036668,
+   "prec": "exact"
+  },
+  {
+   "n": "Shenzhen Data Center",
+   "o": "China Telecom",
+   "c": "Shenzhen",
+   "lat": 22.555091,
+   "lng": 114.091148,
+   "prec": "exact",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Shenzhen Data Center",
+   "o": "Efly Cloud Computing",
+   "c": "Shenzhen",
+   "lat": 22.555091,
+   "lng": 114.091148,
+   "prec": "exact",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "SZX2 Shenzhen Data Center",
+   "o": "Zenlayer",
+   "c": "Shenzhen",
+   "lat": 22.552235,
+   "lng": 113.940489,
+   "prec": "exact"
+  },
+  {
+   "n": "Shenzhen Data Center (SZ3)",
+   "o": "GDS",
+   "c": "Shenzhen",
+   "lat": 22.5493,
+   "lng": 114.054467,
+   "prec": "exact"
+  },
+  {
+   "n": "Shenzhen Luohu East Gate IDC Data Center",
+   "o": "China Telecom",
+   "c": "Shenzhen",
+   "lat": 22.54886,
+   "lng": 114.131212,
+   "prec": "exact"
+  },
+  {
+   "n": "Yangjiang IDC Data Center",
+   "o": "China Telecom",
+   "c": "Yangjiang",
+   "lat": 22.545791,
+   "lng": 114.051046,
+   "prec": "exact"
+  },
+  {
+   "n": "Shenzhen High-Tech Zone IDC Data Center",
+   "o": "China Telecom",
+   "c": "Shenzhen",
+   "lat": 22.545362,
+   "lng": 113.930165,
+   "prec": "exact"
+  },
+  {
+   "n": "Beijing Data Center (BJ7)",
+   "o": "GDS",
+   "c": "Beijing",
+   "lat": 22.540993,
+   "lng": 113.966121,
+   "prec": "exact"
+  },
+  {
+   "n": "Zhangbei Data Center (ZB4)",
+   "o": "GDS",
+   "c": "Zhangjiakou",
+   "lat": 22.540993,
+   "lng": 113.966121,
+   "prec": "exact"
+  },
+  {
+   "n": "Guoxin Data Center",
+   "o": "OneSource Cloud Corporation",
+   "c": "Beijing",
+   "lat": 22.537959,
+   "lng": 114.111986,
+   "prec": "exact"
+  },
+  {
+   "n": "Nantong Yijiaqiao IDC Data Center",
+   "o": "China Telecom",
+   "c": "Nantong",
+   "lat": 22.537721,
+   "lng": 113.945093,
+   "prec": "exact"
+  },
+  {
+   "n": "Zhuhai Xiangzhou IDC Data Center",
+   "o": "China Telecom",
+   "c": "Zhuhai",
+   "lat": 22.537721,
+   "lng": 113.945093,
+   "prec": "exact"
+  },
+  {
+   "n": "Shenzhen Information Hub Data Center",
+   "o": "China Telecom",
+   "c": "Futian Qu",
+   "lat": 22.536642,
+   "lng": 114.051983,
+   "prec": "exact"
+  },
+  {
+   "n": "Guangdong Telecom Building IDC Data Center",
+   "o": "China Telecom",
+   "c": "Shenzhen",
+   "lat": 22.533376,
+   "lng": 113.98362,
+   "prec": "exact"
+  },
+  {
+   "n": "Shanghai Wusheng IDC Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "lat": 22.53285,
+   "lng": 113.945168,
+   "prec": "exact"
+  },
+  {
+   "n": "Shenzhen Data Center (SZ2)",
+   "o": "GDS",
+   "c": "Futian District",
+   "lat": 22.524363,
+   "lng": 114.049894,
+   "prec": "exact"
+  },
+  {
+   "n": "Shenzhen Futian Data Center",
+   "o": "GDS",
+   "c": "Shenzhen",
+   "lat": 22.524363,
+   "lng": 114.049894,
+   "prec": "exact"
+  },
+  {
+   "n": "ZHY1 Ningxia Data Center",
+   "o": "Zenlayer",
+   "c": "Zhongwei",
+   "lat": 22.515834,
+   "lng": 113.937157,
+   "prec": "exact"
+  },
+  {
+   "n": "IT Shiyan Data Center",
+   "o": "OneSource Cloud Corporation",
+   "c": "Shijiazhuang",
+   "lat": 22.512452,
+   "lng": 114.045225,
+   "prec": "exact"
+  },
+  {
+   "n": "Lvsen Data Center",
+   "o": "OneSource Cloud Corporation",
+   "c": "Yantai",
+   "lat": 22.512452,
+   "lng": 114.045225,
+   "prec": "exact"
+  },
+  {
+   "n": "Shenzhen Data Center (SZ1)",
+   "o": "GDS",
+   "c": "Shenzhen",
+   "lat": 22.508912,
+   "lng": 114.055711,
+   "prec": "exact"
+  },
+  {
+   "n": "GDS SZ3 Data Center",
+   "o": "China Telecom",
+   "c": "Shenzhen",
+   "lat": 22.507949,
+   "lng": 114.04563,
+   "prec": "exact"
+  },
+  {
+   "n": "SZX1 Shenzhen Data Center",
+   "o": "Zenlayer",
+   "c": "Shenzhen",
+   "lat": 22.50609,
+   "lng": 114.042554,
+   "prec": "exact"
+  },
+  {
+   "n": "China Unicom Hong Kong Cloud Data Center",
+   "o": "China Unicom",
+   "c": "Hong Kong",
+   "zh": "中国联通香港云数据中心",
+   "lat": 22.32,
+   "lng": 114.17,
+   "prec": "city_approx",
+   "unver": 1,
+   "src": "Caixin/idcquan listing of the ten cloud bases; coordinate is a Hong Kong centroid",
+   "note": "One of China Unicom's ten national cloud data centers (2015 programme: Xi'an, Langfang, Hohhot, Harbin, Zhengzhou, Wuxi/Deqing, Chongqing/Chengdu, Dongguan, Gui'an, Hong Kong). Programme total: 250,000+ racks, 30T+ bandwidth, capacity for ~3m servers. Serves as China Unicom's \"international development pole\" in the \"three belts, one pole\" (三带一极) cloud layout. EXACT SITE NOT CONFIRMED. Note: the source file appears to cover mainland China only, so this row may be out of scope for your analysis.",
+   "prov": "Hong Kong"
+  },
+  {
+   "n": "ZUH1 Zhuhai Data Center",
+   "o": "Zenlayer",
+   "c": "Zhuhai",
+   "lat": 22.246055,
+   "lng": 113.562036,
+   "prec": "exact"
+  },
+  {
+   "n": "Zhuhai Xinxiangzhou IDC Data Center",
+   "o": "China Telecom",
+   "c": "Zhuhai",
+   "lat": 22.223338,
+   "lng": 113.5442,
+   "prec": "exact"
+  },
+  {
+   "n": "Maoming Mountain IDC Data Center",
+   "o": "China Telecom",
+   "c": "Maoming",
+   "lat": 21.671434,
+   "lng": 110.914701,
+   "prec": "exact"
+  },
+  {
+   "n": "Zhanjiang Tunxi Data Center",
+   "o": "China Telecom",
+   "c": "Zhanjiang",
+   "lat": 21.268689,
+   "lng": 110.362114,
+   "prec": "exact"
+  },
+  {
+   "n": "Haikou IDC Data Center",
+   "o": "China Telecom",
+   "c": "Haikou",
+   "lat": 19.999571,
+   "lng": 110.324305,
+   "prec": "exact"
+  },
+  {
+   "n": "Haikou Data Center",
+   "o": "China Unicom",
+   "c": "Haikou",
+   "lat": 19.985878,
+   "lng": 110.380197,
+   "prec": "exact"
+  },
+  {
+   "n": "Bazhou Comprehensive Building Data Center",
+   "o": "China Telecom",
+   "c": "Bazhou",
+   "prec": "city_centroid",
+   "note": "Street address — coords not found"
+  },
+  {
+   "n": "Beijing Jiuxianqiao Data Center (BJDS1)",
+   "o": "Telstra",
+   "c": "Beijing",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Beijing 4 Data Center",
+   "o": "CDS Global",
+   "c": "Beijing",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Beijing 1 Data Center",
+   "o": "CDS Global",
+   "c": "Beijing",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Beijing 2 Data Center",
+   "o": "CDS Global",
+   "c": "Beijing",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Beijing 3 Data Center",
+   "o": "CDS Global",
+   "c": "Beijing",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "BJ15 Data Center",
+   "o": "VNET Group",
+   "c": "Beijing",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "BJ06 Data Center",
+   "o": "VNET Group",
+   "c": "Beijing",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Campus N-HB 02",
+   "o": "VNET Group",
+   "c": "Beijing",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "N-HB02 Data Center",
+   "o": "VNET Group",
+   "c": "Beijing",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "ChinaCache Atecsys Data Center",
+   "o": "China Telecom",
+   "c": "Beijing",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Beijing BDA Data Center",
+   "o": "Telehouse",
+   "c": "Beijing",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Beijing Desheng IDC Data Center",
+   "o": "China Telecom",
+   "c": "Beijing",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "PEK6 Beijing Data Center",
+   "o": "Zenlayer",
+   "c": "Beijing",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "CERNET Data Center",
+   "o": "China Telecom",
+   "c": "Beijing",
+   "prec": "city_centroid",
+   "note": "Street address — coords not found"
+  },
+  {
+   "n": "Daily-Tech Chaolai Data Center",
+   "o": "China Telecom",
+   "c": "Beijing",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Qingnianlu Data Center",
+   "o": "OneSource Cloud Corporation",
+   "c": "Beijing",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Beijing Yangqiao IDC Data Center",
+   "o": "China Telecom",
+   "c": "Beijing",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "PEK11 Beijing Data Center",
+   "o": "Zenlayer",
+   "c": "Beijing",
+   "prec": "city_centroid",
+   "note": "Street address — coords not found"
+  },
+  {
+   "n": "Jilin Telecom Hub Building IDC Center Data Center",
+   "o": "China Telecom",
+   "c": "Changchun",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Dongjiang Lake Big Data Center",
+   "o": "China Telecom",
+   "c": "Chenzhou",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Deyang Zhujiang Road Data Center",
+   "o": "China Telecom",
+   "c": "Deyang",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Dongguan City IDC Data Center",
+   "o": "China Telecom",
+   "c": "Dongguan",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Dongguan Data Center",
+   "o": "Towngas Telecom",
+   "c": "Dongguan",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Dongguan Zhangmutou IDC Data Center",
+   "o": "China Telecom",
+   "c": "Dongguan",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Foshan Shunde IDC Data Center",
+   "o": "China Telecom",
+   "c": "Foshan",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Foshan Sanshui IDC Data Center",
+   "o": "China Telecom",
+   "c": "Foshan",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Guangdong Zhongneng Data Center",
+   "o": "China Telecom",
+   "c": "Guangzhou",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "CAN5 Guangzhou Data Center",
+   "o": "Zenlayer",
+   "c": "Guangzhou",
+   "prec": "city_centroid",
+   "note": "Street address — coords not found"
+  },
+  {
+   "n": "Guangdong Data Centre 3",
+   "o": "Keppel Data Centres",
+   "c": "Jiangmen",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Guangdong Data Centre 2",
+   "o": "Keppel Data Centres",
+   "c": "Jiangmen",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Guangdong Data Centre 1",
+   "o": "Keppel Data Centres",
+   "c": "Jiangmen",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Wuxi International IDC Data Center",
+   "o": "China Telecom",
+   "c": "Jiangsu",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Nanjing Hexi International IDC Data Center",
+   "o": "China Telecom",
+   "c": "Jiangsu",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Jiaxing Qinghe IDC Data Center",
+   "o": "China Telecom",
+   "c": "Jiaxing",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Jinan Data Center 1",
+   "o": "Towngas Telecom",
+   "c": "Jinan",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Langfang IDC Data Center",
+   "o": "China Telecom",
+   "c": "Langfang",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "N-HB01 Data Center",
+   "o": "VNET Group",
+   "c": "Langfang",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Leshan Tianxing Road Data Center",
+   "o": "China Telecom",
+   "c": "Leshan",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Longyan Telecom Command Building Data Center",
+   "o": "China Telecom",
+   "c": "Longyan",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Guangdong Telecom Maoming Data Center",
+   "o": "China Telecom",
+   "c": "Maoming",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Meizhou Telecom Hub Building Data Center",
+   "o": "China Telecom",
+   "c": "Meizhou",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Jiangxi Second Hub Data Center",
+   "o": "China Telecom",
+   "c": "Nanchang",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Shangrao Telecom Second Exchange Bureau Data Center",
+   "o": "China Telecom",
+   "c": "Nanchang",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "NKG1 Nanjing Data Center",
+   "o": "Zenlayer",
+   "c": "Nanjing",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Nanjing Taishan New Village IDC Data Center",
+   "o": "China Telecom",
+   "c": "Nanjing",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Nanjing Longjiang IDC Data Center",
+   "o": "China Telecom",
+   "c": "Nanjing",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Nanning IDC Data Center",
+   "o": "China Telecom",
+   "c": "Nanning",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Jiangsu – NanTong Data Centre",
+   "o": "OneAs1a",
+   "c": "Nantong",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "NTG1 Data Center",
+   "o": "Zenlayer",
+   "c": "Nantong",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Ningbo Telecom Data Center",
+   "o": "China Telecom",
+   "c": "Ningbo",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Ningbo Zhuang City IDC Data Center",
+   "o": "China Telecom",
+   "c": "Ningbo",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Ningbo Data Center",
+   "o": "Efly Cloud Computing",
+   "c": "Ningbo",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Ningbo High-tech Zone IDC Data Center",
+   "o": "China Telecom",
+   "c": "Ningbo",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "SHA3 Shanghai Data Center",
+   "o": "Rackspace",
+   "c": "Pudong",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Shanghai Tongpu IDC Data Center",
+   "o": "China Telecom",
+   "c": "Putuo",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Qianjiang Telecom Data Center",
+   "o": "China Telecom",
+   "c": "Qianjiang",
+   "prec": "city_centroid",
+   "note": "Street address — coords not found"
+  },
+  {
+   "n": "Qingyuan Data Integration Data Center",
+   "o": "China Telecom",
+   "c": "Qingyuan",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Gui'an Data Centre",
+   "o": "RLB Rider Levett Bucknall",
+   "c": "Quanzhou",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "SHA2 Shanghai Data Center",
+   "o": "Zenlayer",
+   "c": "Shanghai",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "SH2 Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Shanghai Shenjia Lane IDC Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Shanghai Xingshun Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "SH05 Data Center",
+   "o": "VNET Group",
+   "c": "Shanghai",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Shanghai Jinqiao Data Center",
+   "o": "Telehouse",
+   "c": "Shanghai",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Data Centre, Zhuanqiao 01",
+   "o": "CapitaLand Data Centre",
+   "c": "Shanghai",
+   "prec": "city_centroid",
+   "note": "Street address — coords not found"
+  },
+  {
+   "n": "Shanghai Zhenru IDC Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Shanghai New Taopu IDC Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "SHA17 Shanghai Data Center",
+   "o": "Zenlayer",
+   "c": "Shanghai",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Baoshan Data Center",
+   "o": "Datahouse",
+   "c": "Shanghai",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Shanghai Qinzhou IDC Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Wenchuan Data Center",
+   "o": "China Telecom",
+   "c": "Shanghai",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Shanghai Data Centre 1",
+   "o": "Keppel Data Centres",
+   "c": "Shanghai",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Guangdong West District IDC Center",
+   "o": "China Telecom",
+   "c": "Shantou",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Shanwei Data Center",
+   "o": "China Telecom",
+   "c": "Shanwei",
+   "prec": "city_centroid",
+   "note": "inferred"
+  },
+  {
+   "n": "Shenzhen Runxun Qianhai Data Center",
+   "o": "China Telecom",
+   "c": "Shenzhen",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Shenzhen Longgang IDC Data Center",
+   "o": "China Telecom",
+   "c": "Shenzhen",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Shenzhen Data Center",
+   "o": "VNET Group",
+   "c": "Shenzhen",
+   "prec": "city_centroid",
+   "note": "Street address — coords not found"
+  },
+  {
+   "n": "Shahe IDC Data Center",
+   "o": "China Telecom",
+   "c": "Shenzhen",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Zhengding Linjiang",
+   "o": "OneSource Cloud Corporation",
+   "c": "Shijiazhuang",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Guangyuan IDC Data Center",
+   "o": "China Telecom",
+   "c": "Sichuan",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Changshu Road IDC Data Center",
+   "o": "China Telecom",
+   "c": "Suzhou",
+   "prec": "city_centroid",
+   "note": "Street address — coords not found"
+  },
+  {
+   "n": "Jiangsu Suzhou Telecom Technology City IDC Data Center",
+   "o": "China Telecom",
+   "c": "Suzhou",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Taicang Telecom Xinhua Road Data Center",
+   "o": "China Telecom",
+   "c": "Suzhou",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Suzhou Qianshan Road IDC Data Center",
+   "o": "China Telecom",
+   "c": "Suzhou",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Taizhou Yangzhou Road IDC Data Center",
+   "o": "China Telecom",
+   "c": "Taizhou",
+   "prec": "city_centroid",
+   "note": "Street address — coords not found"
+  },
+  {
+   "n": "Tianhe Data Center",
+   "o": "Asia Tone",
+   "c": "Tianhe",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "TSN2 Tianjin Data Center",
+   "o": "Zenlayer",
+   "c": "Tianjin",
+   "prec": "city_centroid",
+   "note": "Street address — coords not found"
+  },
+  {
+   "n": "Tianjing Data Center",
+   "o": "Telstra",
+   "c": "Tianjin",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Tianmen Telecom Data Center",
+   "o": "China Telecom",
+   "c": "Tianmen",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Tongling IDC Data Center",
+   "o": "China Telecom",
+   "c": "Tongling",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Ulanqab Data Center",
+   "o": "VNET Group",
+   "c": "Ulanqaab",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Shanghai Telecom Caoxi Data Center",
+   "o": "China Telecom",
+   "c": "Wan Ti Guan",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Weifang Data Center",
+   "o": "Efly Cloud Computing",
+   "c": "Weifang",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Princeton Digital XN1",
+   "o": "Princeton Digital Group",
+   "c": "Weiyang",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Wenzhou Cangnan Chengdong IDC Data Center",
+   "o": "China Telecom",
+   "c": "Wenzhou",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Wuhan Evergreen IDC Data Center",
+   "o": "China Telecom",
+   "c": "Wuhan",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Wuhan Nanxun IDC Data Center",
+   "o": "China Telecom",
+   "c": "Wuhan",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Wuxi Guomai IDC Data Center",
+   "o": "China Telecom",
+   "c": "Wuxi",
+   "prec": "city_centroid",
+   "note": "Street address — coords not found"
+  },
+  {
+   "n": "Wuxi Yixing Donghong IDC Data Center",
+   "o": "China Telecom",
+   "c": "Wuxi",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Wuxi Yixing East Temple IDC Data Center",
+   "o": "China Telecom",
+   "c": "Wuxi",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Xi'an Data Center",
+   "o": "VNET Group",
+   "c": "Xi'An",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Xianning Data Center",
+   "o": "China Telecom",
+   "c": "Xianning",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Xinyu Data Center",
+   "o": "China Telecom",
+   "c": "Xinyu",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Hubei Yichang Telecom Data Center",
+   "o": "China Telecom",
+   "c": "Yichang",
+   "prec": "city_centroid",
+   "note": "inferred"
+  },
+  {
+   "n": "Yingtan Data Center",
+   "o": "China Telecom",
+   "c": "Yingtan",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Ningbo Yizhong IDC Data Center",
+   "o": "China Telecom",
+   "c": "Yinzhou",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Huailai",
+   "o": "VNET Group",
+   "c": "Zhangjiakou",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Zhaoqing IDC Data Center",
+   "o": "China Telecom",
+   "c": "Zhaoqing",
+   "prec": "city_centroid",
+   "note": "inferred"
+  },
+  {
+   "n": "CGO3 Zhengzhou Data Center",
+   "o": "Zenlayer",
+   "c": "Zhengzhou",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Zhenjiang IDC Data Center",
+   "o": "China Telecom",
+   "c": "Zhenjiang",
+   "prec": "city_centroid",
+   "note": "Street address — coords not found"
+  },
+  {
+   "n": "Zhongshan Huoju Cloud Data Center",
+   "o": "China Telecom",
+   "c": "Zhongshan",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Zhongshan Data Center",
+   "o": "Efly Cloud Computing",
+   "c": "Zhongshan",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "AWS - Sikouzi",
+   "o": "Amazon AWS",
+   "c": "Zhongwei",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Zhuhai Data Center",
+   "o": "CenterServ",
+   "c": "Zhuhai",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Zibo Telecom Xingxue Street Data Center",
+   "o": "China Telecom",
+   "c": "Zibo",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Ke Chuang Data Center",
+   "o": "Datahouse",
+   "c": "",
+   "prec": "city_centroid",
+   "note": "Vague address (city/district only)"
+  },
+  {
+   "n": "Baoding Yun Calculation Da Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 38.87059,
+   "lng": 115.57757,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Miyun Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 40.3888565,
+   "lng": 116.8537952,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "国网亦庄数据中心",
+   "o": "State-owned enterprise",
+   "c": "",
+   "lat": 39.7818765,
+   "lng": 116.5663824,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "China E-Port Information Data Center Qingdao Branch",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 36.0648975,
+   "lng": 120.3931478,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "PetroChina Data Center",
+   "o": "State-owned enterprise",
+   "c": "",
+   "lat": 39.9955775,
+   "lng": 116.3559347,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Beijing National Road Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 39.98302,
+   "lng": 116.332771,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Green Apple Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 39.9951673,
+   "lng": 116.4245701,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Zhongyunji Data Jiuxianqiao Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 39.98259,
+   "lng": 116.50751,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Inspur Yun Calculation Rongzai Ctr.",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 31.84913,
+   "lng": 117.20346,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Iservice Da Data Yun Calculation Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 32.51119,
+   "lng": 117.7024,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Jiangsu Province Yun Calculation Engineering Research Institute",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 32.07185,
+   "lng": 118.7532,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "中兴全球云计算中心",
+   "o": "State-owned enterprise",
+   "c": "",
+   "lat": 31.974958,
+   "lng": 118.787859,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "China Cloud Calculation Base",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 32.0183,
+   "lng": 118.87477,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Huainan Tongfang Zhicheng Data Ctr.",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 32.55359,
+   "lng": 117.00538,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "China Nanjing Super Yun Calculation Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 31.69497,
+   "lng": 119.01043,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "云赛云计算中心",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 39.039339,
+   "lng": 117.729783,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Mudanjiang Cloud Computing Center",
+   "o": "Unattributed",
+   "c": "",
+   "lat": 44.51329,
+   "lng": 129.58303,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Wenzhou Ed. Cloud Computing Ctr.",
+   "o": "Unattributed",
+   "c": "",
+   "lat": 27.91664,
+   "lng": 120.70218,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Guiyang Yunjisuan Center",
+   "o": "Unattributed",
+   "c": "",
+   "lat": 26.758751,
+   "lng": 106.686553,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Yunnan Province Yunjisuan Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 25.07233,
+   "lng": 102.65744,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Shenzhen Yunjisuan Center",
+   "o": "Unattributed",
+   "c": "",
+   "lat": 22.596617,
+   "lng": 113.989946,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "地理信息中心数据部",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 34.239291,
+   "lng": 108.986221,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Anchangyun Calculation Research and Development Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 31.3412,
+   "lng": 121.43516,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Yun Sai Zhi Lian Yun Calculation Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 31.34578,
+   "lng": 121.47743,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Cloud Computing Research Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 39.904862,
+   "lng": 116.323322,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "National Green Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 26.75832,
+   "lng": 106.69123,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "京东云华东昆山数据中心",
+   "o": "JD.com",
+   "c": "",
+   "lat": 31.2266969,
+   "lng": 121.0196998,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Guanshanhu Big Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 26.63383,
+   "lng": 106.65139,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Guiyang Big Data Huanqiu Ctr. Bldg.",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 26.62173,
+   "lng": 106.64568,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Large Data Wisdom City Experience",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 26.34716,
+   "lng": 106.51221,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Chinese Academy of Sciences Shanghai Sheng Ke Yuan Gui Anxin Qu Biology Medical Da Data Center",
+   "o": "Chinese Academy of Sciences",
+   "c": "",
+   "lat": 26.38639,
+   "lng": 106.63095,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Guian-Langchaoda Data Application Innovation Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 26.38376,
+   "lng": 106.62504,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Pingba District Food Industry Big Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 26.46382,
+   "lng": 106.31317,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Yunshangyun Fanya Finance Big Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 24.99632,
+   "lng": 102.6996,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Yunnan Poverty Alleviation Development Big Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 24.84039,
+   "lng": 102.8508,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "郑州易科数据中心",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 34.796469,
+   "lng": 113.666632,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Saic Group Yun Calculation (Zhengzhou) Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 34.6900047,
+   "lng": 113.8426183,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Lianyungang Big Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 34.606,
+   "lng": 119.22984,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Suining Big Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 33.94281,
+   "lng": 117.96114,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Zhongjin Data System",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 31.28818,
+   "lng": 121.053,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "交行数据中心",
+   "o": "State bank",
+   "c": "",
+   "lat": 31.23848,
+   "lng": 121.66629,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "China Life Data Center",
+   "o": "State-owned enterprise",
+   "c": "",
+   "lat": 31.24841,
+   "lng": 121.67662,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "CMB Data Center North Gate 2",
+   "o": "Overseas operator",
+   "c": "",
+   "lat": 31.24797,
+   "lng": 121.67635,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Point 40",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 31.3045642,
+   "lng": 121.6137657,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "京东AI数据中心",
+   "o": "JD.com",
+   "c": "",
+   "lat": 34.0537252,
+   "lng": 118.2806762,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Agricultural Bank of China North Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 40.0800272,
+   "lng": 116.1839619,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "DCCI Internet Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 39.955005,
+   "lng": 116.433133,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Wisdom Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 39.90752,
+   "lng": 116.60507,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Yizhuang Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 39.81629,
+   "lng": 116.53623,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Neu Yun Calculation Science Park",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 41.65219,
+   "lng": 123.43227,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "振威展览数据中心",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 39.037538,
+   "lng": 117.727362,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "富士康云计算绿色节能数据中心",
+   "o": "Foxconn",
+   "c": "",
+   "lat": 39.037719,
+   "lng": 117.728127,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Zanpu Data Center Building",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 39.11116,
+   "lng": 117.51452,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Shanxi Province Big Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 37.7799,
+   "lng": 112.56024,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Qingke Heng'An",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 37.50706,
+   "lng": 112.54028,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Shanghai Big Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 31.29633,
+   "lng": 121.45956,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "华东网络数据中心",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 31.2448148,
+   "lng": 121.4092432,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Langzhong Big Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 31.5571907,
+   "lng": 105.9586511,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Wuhan IDC Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 30.5267777,
+   "lng": 114.3541751,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Lu'an Yunhe Big Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 31.74861,
+   "lng": 116.5054,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Zhong Jin Shu Gu Wuhan Big Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 30.6777,
+   "lng": 114.1389,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Hankou Bank Guanggu Data Center",
+   "o": "State bank",
+   "c": "",
+   "lat": 30.45384,
+   "lng": 114.42806,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Qianjiang Xiadao Big Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 30.38479,
+   "lng": 112.88744,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Lunan Big Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 34.82063,
+   "lng": 117.34577,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "CNPC Jilin Data Center",
+   "o": "State-owned enterprise",
+   "c": "",
+   "lat": 43.80871,
+   "lng": 126.61977,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Hi-tech Zone Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 43.812429,
+   "lng": 125.251438,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Chuanghang Employment (Artificial Intelligent) Big Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 41.7681,
+   "lng": 123.28685,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "North Data Center - Shenyang Tongzhi Technology Co.",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 41.762776,
+   "lng": 123.427665,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv",
+   "note": "Ltd."
+  },
+  {
+   "n": "Tailida Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 41.1184835,
+   "lng": 122.0825685,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "North Cloud Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 39.9280148,
+   "lng": 119.4778426,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "威海网通idc数据中心",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 37.510063,
+   "lng": 122.120411,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "奔腾数据中心",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 37.5085467,
+   "lng": 122.1172262,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "China Railway Zhu Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 39.62426,
+   "lng": 116.84466,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Southwest Shandong Big Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 35.19984,
+   "lng": 115.52428,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Pizhou Da Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 34.33571,
+   "lng": 118.01794,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Chongqing Internet Data Center （Northwest Gate）",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 29.524757,
+   "lng": 106.494688,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "品质网络数据中心",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 28.180661,
+   "lng": 112.971353,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "合肥城市云数据中心",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 31.802215,
+   "lng": 117.1236891,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "合肥数据中心",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 31.7089677,
+   "lng": 117.2776535,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "China Cinda (Hefei) Zai Bei Ji Hou Yuan Base Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 31.71811,
+   "lng": 117.28802,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Yonggang Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 31.85016,
+   "lng": 120.71618,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "中国(无锡XDC)国际数据中心",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 31.5272466,
+   "lng": 120.3868841,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "中粮集团数据中心",
+   "o": "State-owned enterprise",
+   "c": "",
+   "lat": 39.920393,
+   "lng": 116.4356882,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "数据信息中心",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 34.225999,
+   "lng": 108.875737,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "古城数据中心",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 34.227555,
+   "lng": 108.910452,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Wenjing Network Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 34.2311405,
+   "lng": 108.942242,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Xi'an Jingkai Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 34.3518537,
+   "lng": 108.924817,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Wumei Jituan Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 38.51763,
+   "lng": 106.12312,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Zhongxing Wisdom Yinchuan Da Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 38.35865,
+   "lng": 106.53701,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Otog Qianqi Big Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 38.17045,
+   "lng": 107.47149,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Luodian Da Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 25.42871,
+   "lng": 106.7707,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "百度阳泉数据中心",
+   "o": "Baidu AI Cloud",
+   "c": "",
+   "lat": 37.8605108,
+   "lng": 113.6231535,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "新能源大数据中心",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 34.5167862,
+   "lng": 109.4394944,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "陕数沣西大数据产业园",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 34.2866828,
+   "lng": 108.6967395,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Lvguyun Computer IDC Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 28.466002,
+   "lng": 119.935088,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Zhebao Media Fuchunyun Internet Data Center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 29.88837,
+   "lng": 119.85843,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "tibet Big data center",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 29.6373706,
+   "lng": 91.0314217,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Runxun (Xining) Data Center Industrial Park",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 36.68174,
+   "lng": 101.7498,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Gansu Zijin Yun Big Data Development Co.",
+   "o": "Government / public sector",
+   "c": "",
+   "lat": 38.548355,
+   "lng": 102.2413778,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv",
+   "note": "Ltd."
+  },
+  {
+   "n": "CNPC Data Center (Karamay)",
+   "o": "State-owned enterprise",
+   "c": "",
+   "lat": 45.57436,
+   "lng": 84.89581,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "Data Center of Easydone Hightech Co.",
+   "o": "Unattributed",
+   "c": "",
+   "lat": 43.878553,
+   "lng": 87.568214,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv",
+   "note": "Ltd."
+  },
+  {
+   "n": "河北易云远景大数据科技有限公司",
+   "o": "Unattributed",
+   "c": "",
+   "lat": 40.3228487,
+   "lng": 115.8377099,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "合盈数据(怀来)科技产业园",
+   "o": "Hoyinn",
+   "c": "",
+   "lat": 40.3303515,
+   "lng": 115.8594751,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "优刻得青浦数据中心",
+   "o": "U-Cloud",
+   "c": "",
+   "lat": 31.1805323,
+   "lng": 121.0774275,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "国家电投集团贵安数据中心",
+   "o": "State-owned enterprise",
+   "c": "",
+   "lat": 26.3493,
+   "lng": 106.491739,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "南方能源大数据中心",
+   "o": "State-owned enterprise",
+   "c": "",
+   "lat": 26.3455996,
+   "lng": 106.4922061,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "美的数据中心",
+   "o": "Midea",
+   "c": "",
+   "lat": 26.3526127,
+   "lng": 106.4908665,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "U-Cloud Data Center",
+   "o": "U-Cloud",
+   "c": "",
+   "lat": 40.9845194,
+   "lng": 113.2491293,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "国家超级计算成都中心",
+   "o": "National agency",
+   "c": "",
+   "lat": 30.3885647,
+   "lng": 104.1064514,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "成都云计算中心",
+   "o": "Unattributed",
+   "c": "",
+   "lat": 30.4656772,
+   "lng": 103.9918162,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "浩云长盛成都1号数据中心",
+   "o": "Unattributed",
+   "c": "",
+   "lat": 30.5345157,
+   "lng": 103.9711576,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "四川广电网络第二数据中心",
+   "o": "State-owned enterprise",
+   "c": "",
+   "lat": 30.5466106,
+   "lng": 104.1884696,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Other.csv"
+  },
+  {
+   "n": "上海青浦腾讯数据中心",
+   "o": "Tencent Cloud",
+   "c": "",
+   "lat": 31.1866779,
+   "lng": 121.0912859,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Tencent.csv"
+  },
+  {
+   "n": "Tencent Yun Tencent Qixing Data Center",
+   "o": "Tencent Cloud",
+   "c": "",
+   "lat": 26.36627,
+   "lng": 106.50264,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Tencent.csv"
+  },
+  {
+   "n": "腾讯天津数据中心",
+   "o": "Tencent Cloud",
+   "c": "",
+   "lat": 39.037709,
+   "lng": 117.726491,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Tencent.csv"
+  },
+  {
+   "n": "腾讯数据中心 怀来",
+   "o": "Tencent Cloud",
+   "c": "",
+   "lat": 40.4856226,
+   "lng": 115.562966,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Tencent.csv"
+  },
+  {
+   "n": "腾讯怀来东园云数据中心",
+   "o": "Tencent Cloud",
+   "c": "",
+   "lat": 40.3249276,
+   "lng": 115.8182964,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Tencent.csv"
+  },
+  {
+   "n": "Huawei Global Yun Data Center",
+   "o": "Huawei Cloud",
+   "c": "",
+   "lat": 26.36445,
+   "lng": 106.50736,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Huawei.csv"
+  },
+  {
+   "n": "Huawei Qixing Hu Data Cunchu Center",
+   "o": "Huawei Cloud",
+   "c": "",
+   "lat": 26.35825,
+   "lng": 106.49202,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Huawei.csv"
+  },
+  {
+   "n": "Ulanqab Huaweiyun Data Center",
+   "o": "Huawei Cloud",
+   "c": "",
+   "lat": 40.99474,
+   "lng": 113.23918,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Huawei.csv"
+  },
+  {
+   "n": "Cangzhou Huawei Yun Calculation Big Data Center",
+   "o": "Huawei Cloud",
+   "c": "",
+   "lat": 38.3577622,
+   "lng": 116.8042018,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Huawei.csv"
+  },
+  {
+   "n": "Yongzhou Huaweiyun Calculation Data Center",
+   "o": "Huawei Cloud",
+   "c": "",
+   "lat": 26.39345,
+   "lng": 111.58535,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Huawei.csv"
+  },
+  {
+   "n": "Lanzhou Xinqu Big Data Center",
+   "o": "Huawei Cloud",
+   "c": "",
+   "lat": 36.4821,
+   "lng": 103.69556,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Huawei.csv"
+  },
+  {
+   "n": "Huawei Changchun Yun Calculation Data Center",
+   "o": "Huawei Cloud",
+   "c": "",
+   "lat": 44.01842,
+   "lng": 125.41616,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Huawei.csv"
+  },
+  {
+   "n": "Huawei Shandong Da Data Center",
+   "o": "Huawei Cloud",
+   "c": "",
+   "lat": 35.41939,
+   "lng": 116.7087,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Huawei.csv"
+  },
+  {
+   "n": "Huawei Zhangzhou Yun Calculation Data Center",
+   "o": "Huawei Cloud",
+   "c": "",
+   "lat": 24.34591,
+   "lng": 118.03367,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Huawei.csv"
+  },
+  {
+   "n": "Qingyang Huawei Yun Computer Big Data Center",
+   "o": "Huawei Cloud",
+   "c": "",
+   "lat": 35.7127,
+   "lng": 107.64567,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Huawei.csv"
+  },
+  {
+   "n": "延安华为云计算数据中心",
+   "o": "Huawei Cloud",
+   "c": "",
+   "lat": 36.6548492,
+   "lng": 109.4771346,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Huawei.csv"
+  },
+  {
+   "n": "三峡东岳庙大数据中心",
+   "o": "Huawei Cloud",
+   "c": "",
+   "lat": 30.8194842,
+   "lng": 111.0397647,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Huawei.csv"
+  },
+  {
+   "n": "Huawei Shanxi Liuliang Big data ctr",
+   "o": "Huawei Cloud",
+   "c": "",
+   "lat": 37.531973,
+   "lng": 111.2210805,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Huawei.csv"
+  },
+  {
+   "n": "Huawei #2 Gui‘ān",
+   "o": "Huawei Cloud",
+   "c": "",
+   "lat": 26.3809307,
+   "lng": 106.4749635,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Huawei.csv"
+  },
+  {
+   "n": "China Mobile Data Center",
+   "o": "China Mobile",
+   "c": "",
+   "lat": 23.14928,
+   "lng": 113.45807,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Mobile.csv"
+  },
+  {
+   "n": "China Mobile Kaifeng Da Data Center",
+   "o": "China Mobile",
+   "c": "",
+   "lat": 34.80057,
+   "lng": 114.24137,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Mobile.csv"
+  },
+  {
+   "n": "China Mobile Plateau Da Data Center",
+   "o": "China Mobile",
+   "c": "",
+   "lat": 36.51263,
+   "lng": 102.00936,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Mobile.csv"
+  },
+  {
+   "n": "China Mobile (Guizhou) Big Data Center",
+   "o": "China Mobile",
+   "c": "",
+   "lat": 26.35124,
+   "lng": 106.48144,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Mobile.csv"
+  },
+  {
+   "n": "China Mobile (Chongqing) Data Ctr.",
+   "o": "China Mobile",
+   "c": "",
+   "lat": 29.7914,
+   "lng": 106.51423,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Mobile.csv"
+  },
+  {
+   "n": "China Mobile Ningxia Data Center",
+   "o": "China Mobile",
+   "c": "",
+   "lat": 37.63538,
+   "lng": 105.34363,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Mobile.csv"
+  },
+  {
+   "n": "China Mobile (Hebei Langfang) Data Center",
+   "o": "China Mobile",
+   "c": "",
+   "lat": 39.47349,
+   "lng": 116.66994,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Mobile.csv"
+  },
+  {
+   "n": "China Mobile (Shandong Ji'Nan) Data Center",
+   "o": "China Mobile",
+   "c": "",
+   "lat": 36.70498,
+   "lng": 117.29597,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Mobile.csv"
+  },
+  {
+   "n": "China Mobile (Hohhot) Data Center",
+   "o": "China Mobile",
+   "c": "",
+   "lat": 40.54226,
+   "lng": 111.82362,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Mobile.csv"
+  },
+  {
+   "n": "Shaanxi Province Big Data Industrial Base (China Mobile)",
+   "o": "China Mobile",
+   "c": "",
+   "lat": 34.2931,
+   "lng": 108.70233,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Mobile.csv"
+  },
+  {
+   "n": "China Mobile Global Network Center",
+   "o": "China Mobile",
+   "c": "",
+   "lat": 22.2892939,
+   "lng": 114.2720214,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Mobile.csv"
+  },
+  {
+   "n": "中国移动(连云港)大数据中心",
+   "o": "China Mobile",
+   "c": "",
+   "lat": 34.7567289,
+   "lng": 119.3139889,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Mobile.csv"
+  },
+  {
+   "n": "China Mobile Tianjin Airport Data Center",
+   "o": "China Mobile",
+   "c": "",
+   "lat": 39.1047,
+   "lng": 117.43408,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Mobile.csv"
+  },
+  {
+   "n": "China Mobile (Hebei Baoding) Data Center South Gate",
+   "o": "China Mobile",
+   "c": "",
+   "lat": 38.88851,
+   "lng": 115.55279,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Mobile.csv"
+  },
+  {
+   "n": "China Mobile Rizhao Yun Data Center",
+   "o": "China Mobile",
+   "c": "",
+   "lat": 35.37177,
+   "lng": 119.49218,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Mobile.csv"
+  },
+  {
+   "n": "Rizhao Cultural Creativity Industrial Park Pingguo Data Center",
+   "o": "China Mobile",
+   "c": "",
+   "lat": 35.45222,
+   "lng": 119.53162,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Mobile.csv"
+  },
+  {
+   "n": "白山移动公司数据中心",
+   "o": "China Mobile",
+   "c": "",
+   "lat": 41.952774,
+   "lng": 126.455035,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Mobile.csv"
+  },
+  {
+   "n": "中国移动数据中心",
+   "o": "China Mobile",
+   "c": "",
+   "lat": 41.823133,
+   "lng": 123.42034,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Mobile.csv"
+  },
+  {
+   "n": "Northeastern University Northeast Regional Da Data Center",
+   "o": "China Mobile",
+   "c": "",
+   "lat": 41.65616,
+   "lng": 123.43399,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Mobile.csv"
+  },
+  {
+   "n": "中国移动长三角(苏州)数据中心",
+   "o": "China Mobile",
+   "c": "",
+   "lat": 31.0360717,
+   "lng": 120.766742,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Mobile.csv",
+   "note": "苏州市吴江区新黎路890号二期"
+  },
+  {
+   "n": "中国移动京津冀(张家口)数据中心",
+   "o": "China Mobile",
+   "c": "",
+   "lat": 40.324412,
+   "lng": 115.8131692,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Mobile.csv"
+  },
+  {
+   "n": "China Mobile Sichuan Co.",
+   "o": "China Mobile",
+   "c": "",
+   "lat": 30.550711,
+   "lng": 104.058716,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Mobile.csv",
+   "note": "Ltd. （East Gate）"
+  },
+  {
+   "n": "中国移动西部云计算中心",
+   "o": "China Mobile",
+   "c": "",
+   "lat": 30.4684235,
+   "lng": 103.9919609,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Mobile.csv"
+  },
+  {
+   "n": "Harbin Unicome Data Center",
+   "o": "China Unicom",
+   "c": "",
+   "lat": 45.78568,
+   "lng": 126.65596,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Unicom.csv"
+  },
+  {
+   "n": "Beijing Unicom Data Center",
+   "o": "China Unicom",
+   "c": "",
+   "lat": 39.9738446,
+   "lng": 116.4951289,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Unicom.csv"
+  },
+  {
+   "n": "中国联通数科图文数据服务中心",
+   "o": "China Unicom",
+   "c": "",
+   "lat": 36.660108,
+   "lng": 117.038428,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Unicom.csv"
+  },
+  {
+   "n": "China Unicom Southwest Data Center",
+   "o": "China Unicom",
+   "c": "",
+   "lat": 29.79787,
+   "lng": 106.5188,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Unicom.csv"
+  },
+  {
+   "n": "China Unicom Hohhot Yun Data Center",
+   "o": "China Unicom",
+   "c": "",
+   "lat": 40.87099,
+   "lng": 111.75528,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Unicom.csv"
+  },
+  {
+   "n": "China Unicom Deqing Yun Data Center",
+   "o": "China Unicom",
+   "c": "",
+   "lat": 30.56105,
+   "lng": 120.01235,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Unicom.csv"
+  },
+  {
+   "n": "China Unicom Wuhan Future Science and Technology City Data Center",
+   "o": "China Unicom",
+   "c": "",
+   "lat": 30.49061,
+   "lng": 114.54621,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Unicom.csv"
+  },
+  {
+   "n": "China Unicom Huadongyun Data Center",
+   "o": "China Unicom",
+   "c": "",
+   "lat": 31.50039,
+   "lng": 120.36295,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Unicom.csv"
+  },
+  {
+   "n": "China Unicome South China (Dongguan) Data Center",
+   "o": "China Unicom",
+   "c": "",
+   "lat": 22.94578,
+   "lng": 113.87167,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Unicom.csv"
+  },
+  {
+   "n": "Liaoning China Unicom Shenfuyun Data Center",
+   "o": "China Unicom",
+   "c": "",
+   "lat": 41.82133,
+   "lng": 123.72135,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Unicom.csv"
+  },
+  {
+   "n": "Hebei Unicom Software Industrial Base Internet Data Center",
+   "o": "China Unicom",
+   "c": "",
+   "lat": 38.015926,
+   "lng": 114.441654,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Unicom.csv"
+  },
+  {
+   "n": "China Unicom Da Data Center",
+   "o": "China Unicom",
+   "c": "",
+   "lat": 27.39724,
+   "lng": 118.14074,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Unicom.csv"
+  },
+  {
+   "n": "中国联通(西北数据中心)(装修中)",
+   "o": "China Unicom",
+   "c": "",
+   "lat": 34.2957792,
+   "lng": 108.7022755,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Unicom.csv"
+  },
+  {
+   "n": "Huatong Yun Data Qingshanhu Yun Data Center",
+   "o": "China Unicom",
+   "c": "",
+   "lat": 30.26793,
+   "lng": 119.83063,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Unicom.csv"
+  },
+  {
+   "n": "中国联通(怀来)大数据创新产业",
+   "o": "China Unicom",
+   "c": "",
+   "lat": 40.3274548,
+   "lng": 115.8156595,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Unicom.csv"
+  },
+  {
+   "n": "China Unicom Sichuan Tian Fu Xin Xin Center",
+   "o": "China Unicom",
+   "c": "",
+   "lat": 30.46946,
+   "lng": 103.99272,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- China Unicom.csv"
+  },
+  {
+   "n": "Hebei Qinhuai Data Co.",
+   "o": "Chindata",
+   "c": "",
+   "lat": 40.31761,
+   "lng": 115.83366,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Chindata.csv",
+   "note": "Ltd."
+  },
+  {
+   "n": "秦淮数据 山西灵丘",
+   "o": "Chindata",
+   "c": "",
+   "lat": 39.46543,
+   "lng": 114.2826942,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Chindata.csv"
+  },
+  {
+   "n": "河北秦淮数据桑园基地",
+   "o": "Chindata",
+   "c": "",
+   "lat": 40.2683809,
+   "lng": 115.5395709,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Chindata.csv"
+  },
+  {
+   "n": "河北秦淮数据存瑞基地",
+   "o": "Chindata",
+   "c": "",
+   "lat": 40.4887216,
+   "lng": 115.5627543,
+   "prec": "point_from_wkt",
+   "src": "China_Existing Data Centers- Chindata.csv"
+  },
+  {
+   "n": "Shanxi Datong Chindata outline",
+   "o": "Chindata",
+   "c": "",
+   "lat": 39.46526113,
+   "lng": 114.28167322,
+   "prec": "polygon_centroid",
+   "src": "China_Existing Data Centers- Chindata.csv"
+  },
+  {
+   "n": "Polygon 8",
+   "o": "Chindata",
+   "c": "",
+   "lat": 40.26837415,
+   "lng": 115.53975173,
+   "prec": "polygon_centroid",
+   "src": "China_Existing Data Centers- Chindata.csv"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deep dive — China Innovation Atlas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="_ds/modernist-51bfe3c5-c112-4b7c-9382-e7738eac6714/styles.css">
+<style>
+  body { margin: 0; background: var(--color-bg); }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 40px 32px 80px; }
+  .back { display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-heading); font-weight: 800; font-size: 12px; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; color: var(--color-text); }
+  .back:hover { color: var(--color-accent); }
+  .kick { font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: var(--color-accent); margin-top: 34px; }
+  h1 { font-size: 54px; line-height: 1.02; margin: 6px 0 0; letter-spacing: -.02em; }
+  .rule { height: 2px; background: var(--color-divider); margin: 22px 0; }
+  p { font-size: 15px; line-height: 1.65; max-width: 68ch; text-wrap: pretty; }
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2px; background: var(--color-divider); margin-top: 28px; }
+  .cell { background: var(--color-bg); padding: 18px; }
+  .cell h6 { margin: 0 0 4px; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
+  .cell p { font-size: 12px; margin: 0; color: color-mix(in srgb, var(--color-text) 60%, transparent); }
+  a { color: var(--color-accent-700); }
+  a:hover { color: var(--color-accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">← China Innovation Atlas</a>
+  <div class="kick" id="kick">In preparation</div>
+  <h1 id="title">Deep dive</h1>
+  <div class="rule"></div>
+  <p id="lede">This page is a placeholder. The atlas links here from a sector overview so the navigation is complete before the underlying dataset is connected.</p>
+  <div class="grid">
+    <div class="cell"><h6>What will live here</h6><p id="what">A sourced table or map for this aspect of the sector, at prefecture resolution wherever the source allows.</p></div>
+    <div class="cell"><h6>Status</h6><p>No dataset connected. Nothing on this page is modelled or estimated — it is simply empty.</p></div>
+    <div class="cell"><h6>Provenance rule</h6><p>Every value published in the atlas carries its source and a confidence flag; unsourced prefectures stay blank rather than filled.</p></div>
+    <div class="cell"><h6>Next</h6><p>Ingest the source, register it as a data layer, then replace this page with the real view.</p></div>
+  </div>
+</div>
+<script>
+  const TOPIC = {
+    firms: ['Firm & site registry', 'A company-level register — name, role in the value chain, prefecture, and site coordinates where published.'],
+    policy: ['Policy timeline', 'Central and provincial measures with dates, issuing agency, instrument type and the geography each attaches to.'],
+    research: ['Research output', 'Publication and collaboration counts by prefecture, drawn from OpenAlex topic mappings for this sector.'],
+    supply: ['Supply chain & trade', 'Input dependencies, domestic substitution status and customs trade flows for the sector’s key goods.'],
+    sources: ['Sources & method', 'Every figure on the sector overview, with its publisher, vintage, coverage and known gaps.'],
+  };
+  const SECTOR = { ai:'Artificial intelligence', semis:'Semiconductors', biotech:'Biotech',
+    robotics:'Humanoid robotics', datacenter:'Data centres', drones:'Low-altitude economy' };
+  const q = new URLSearchParams(location.search).get('topic') || '';
+  const [secId, topId] = [q.slice(0, q.lastIndexOf('-')), q.slice(q.lastIndexOf('-') + 1)];
+  const t = TOPIC[topId];
+  if (t) {
+    document.getElementById('title').textContent = t[0];
+    document.getElementById('what').textContent = t[1];
+  }
+  if (SECTOR[secId]) document.getElementById('kick').textContent = SECTOR[secId] + ' · in preparation';
+</script>
+</body>
+</html>

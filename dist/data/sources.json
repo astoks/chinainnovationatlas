@@ -1,0 +1,126 @@
+[
+  {
+    "id": "nbs-economy-2023",
+    "label": "NBS City Statistical Yearbook 2023 — GDP & population",
+    "type": "static",
+    "url": "data/sources/economy.2023.json",
+    "scope": "econ",
+    "confidence": "official"
+  },
+  {
+    "id": "cac-genai-cumulative-2026-06",
+    "label": "CAC generative-AI filing register — cumulative 备案 to June 2026",
+    "type": "static",
+    "url": "data/sources/ai.cac_filings.json",
+    "scope": "ai",
+    "confidence": "official"
+  },
+  {
+    "id": "openalex-ai-2025",
+    "label": "OpenAlex AI research output 2025 (institution-credited works)",
+    "type": "static",
+    "url": "data/sources/research.ai.2025.json",
+    "sector": "ai",
+    "indicator": "pubs",
+    "confidence": "reported"
+  },
+  {
+    "id": "openalex-nev-2025",
+    "label": "OpenAlex NEV research output 2025 (institution-credited works)",
+    "type": "static",
+    "url": "data/sources/research.nev.2025.json",
+    "sector": "nev",
+    "indicator": "pubs",
+    "confidence": "reported"
+  },
+  {
+    "id": "openalex-biotech-2025",
+    "label": "OpenAlex biotech research output 2025 (institution-credited works)",
+    "type": "static",
+    "url": "data/sources/research.biotech.2025.json",
+    "sector": "biotech",
+    "indicator": "pubs",
+    "confidence": "reported"
+  },
+  {
+    "id": "openalex-robotics-2025",
+    "label": "OpenAlex humanoid robotics research output 2025 (institution-credited works)",
+    "type": "static",
+    "url": "data/sources/research.robotics.2025.json",
+    "sector": "robotics",
+    "indicator": "pubs",
+    "confidence": "reported"
+  },
+  {
+    "id": "openalex-semis-2025",
+    "label": "OpenAlex semiconductor research output 2025 (institution-credited works)",
+    "type": "static",
+    "url": "data/sources/research.semis.2025.json",
+    "sector": "semis",
+    "indicator": "pubs",
+    "confidence": "reported"
+  },
+  {
+    "id": "openalex-top-institutions-2025",
+    "label": "OpenAlex top-5 institutions per sector 2025",
+    "type": "static",
+    "url": "data/sources/research_top_institutions.json",
+    "sector": "all",
+    "indicator": "pubs",
+    "confidence": "reported"
+  },
+  {
+    "id": "gem-integrated-2025",
+    "label": "GEM Global Integrated Power Tracker — China stations absent from GPPD 2021",
+    "type": "static",
+    "url": "data/sources/power.gem.json",
+    "sector": "energy",
+    "indicator": "plants",
+    "confidence": "reported"
+  },
+  {
+    "id": "nev-firms-2026",
+    "label": "nev firm roster (curated)",
+    "type": "static",
+    "url": "data/sources/nev.firms.json",
+    "sector": "nev",
+    "indicator": "firms",
+    "confidence": "curated"
+  },
+  {
+    "id": "robotics-firms-2026",
+    "label": "robotics firm roster (curated)",
+    "type": "static",
+    "url": "data/sources/robotics.firms.json",
+    "sector": "robotics",
+    "indicator": "firms",
+    "confidence": "curated"
+  },
+  {
+    "id": "biotech-firms-2026",
+    "label": "biotech firm roster (curated)",
+    "type": "static",
+    "url": "data/sources/biotech.firms.json",
+    "sector": "biotech",
+    "indicator": "firms",
+    "confidence": "curated"
+  },
+  {
+    "id": "av-firms-2026",
+    "label": "Autonomous-driving firm roster (curated)",
+    "type": "static",
+    "url": "data/sources/av.firms.json",
+    "sector": "av",
+    "indicator": "firms",
+    "confidence": "curated"
+  },
+  {
+    "id": "av-pilot-zones-2026",
+    "label": "National vehicle-road-cloud integration pilot cities (车路云一体化应用试点)",
+    "type": "static",
+    "url": "data/sources/av.pilot_zones.json",
+    "sector": "av",
+    "indicator": "zones",
+    "confidence": "reported"
+  }
+]

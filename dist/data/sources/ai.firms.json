@@ -1,0 +1,315 @@
+{
+ "_comment": "Curated list of China's principal AI companies and laboratories — the named-entity layer behind the AI sector page. Scope: organisations whose primary identity is AI (frontier foundation-model developers, state and academic AI laboratories) plus the AI arms of the large platforms, where the model line is a flagship product. Deliberately NOT a market census: it is a hand-maintained roster of the organisations that define the field, so counts are indicative and additions are a judgement call. Chip designers sit in the semiconductors layer and humanoid-robot firms in robotics, even where the work is AI. No coordinates are held — each entry carries only its prefecture adcode, and the map places it at the prefecture centroid, drawn as one marker per prefecture rather than a fake street location. Fields: en/zh names, ad = prefecture adcode, tier, model = flagship model or product line, note = one-line description, founded where known. Each firm carries a `listing` field: the exchange and ticker where it is directly listed, `private`, `state` for a public-sector body, or `unit:<parent>` where the entity is a division of a listed group rather than a listed company itself. Listings are a stable, checkable fact and are given as of the roster date. Market capitalisation, valuation and funding-raised fields are deliberately NOT held: they move daily, this atlas has no market-data feed connected, and a number typed in by hand would be stale the day it was written. The section reports listed-versus-private composition instead, which is what the roster can actually support.",
+ "label": "China AI companies and laboratories (curated roster)",
+ "source": "Compiled from company disclosures and the CAC filing register; headquarters cross-checked against etl/firm_hq_overrides.json",
+ "confidence": "curated",
+ "asOf": "2026-07",
+ "tiers": {
+  "frontier": {
+   "en": "Frontier model developer",
+   "zh": "大模型创业公司",
+   "c": "#ec3013",
+   "note": "Company whose core product is a foundation model"
+  },
+  "institute": {
+   "en": "State or academic laboratory",
+   "zh": "国家级/学术实验室",
+   "c": "#0b6f68",
+   "note": "Public-sector research institute training its own models"
+  },
+  "platform": {
+   "en": "Platform AI arm",
+   "zh": "平台企业AI业务",
+   "c": "#4a4442",
+   "note": "Large technology group with a flagship model line"
+  },
+  "vision": {
+   "en": "Computer-vision generation",
+   "zh": "计算机视觉企业",
+   "c": "#8a6f00",
+   "note": "The 2014–2018 CV cohort, now diversified into foundation models"
+  }
+ },
+ "firms": [
+  {
+   "en": "DeepSeek",
+   "zh": "深度求索",
+   "ad": 330100,
+   "tier": "frontier",
+   "model": "DeepSeek-V3 / R1",
+   "founded": 2023,
+   "note": "Spun out of High-Flyer quantitative fund; open-weight reasoning models",
+   "listing": "private"
+  },
+  {
+   "en": "Moonshot AI",
+   "zh": "月之暗面",
+   "ad": 110000,
+   "tier": "frontier",
+   "model": "Kimi",
+   "founded": 2023,
+   "note": "Long-context assistant",
+   "listing": "private"
+  },
+  {
+   "en": "Zhipu AI",
+   "zh": "智谱",
+   "ad": 110000,
+   "tier": "frontier",
+   "model": "GLM / ChatGLM",
+   "founded": 2019,
+   "note": "Tsinghua KEG spin-out",
+   "listing": "private"
+  },
+  {
+   "en": "MiniMax",
+   "zh": "稀宇科技",
+   "ad": 310000,
+   "tier": "frontier",
+   "model": "abab / Hailuo",
+   "founded": 2021,
+   "note": "Text, speech and video generation",
+   "listing": "private"
+  },
+  {
+   "en": "StepFun",
+   "zh": "阶跃星辰",
+   "ad": 310000,
+   "tier": "frontier",
+   "model": "Step",
+   "founded": 2023,
+   "note": "Multimodal foundation models",
+   "listing": "private"
+  },
+  {
+   "en": "Baichuan AI",
+   "zh": "百川智能",
+   "ad": 110000,
+   "tier": "frontier",
+   "model": "Baichuan",
+   "founded": 2023,
+   "note": "Founded by Sogou's Wang Xiaochuan; medical focus",
+   "listing": "private"
+  },
+  {
+   "en": "01.AI",
+   "zh": "零一万物",
+   "ad": 110000,
+   "tier": "frontier",
+   "model": "Yi",
+   "founded": 2023,
+   "note": "Founded by Kai-Fu Lee",
+   "listing": "private"
+  },
+  {
+   "en": "ModelBest",
+   "zh": "面壁智能",
+   "ad": 110000,
+   "tier": "frontier",
+   "model": "MiniCPM",
+   "founded": 2022,
+   "note": "On-device small models",
+   "listing": "private"
+  },
+  {
+   "en": "Shanghai AI Laboratory",
+   "zh": "上海人工智能实验室",
+   "ad": 310000,
+   "tier": "institute",
+   "model": "InternLM / InternVL",
+   "founded": 2020,
+   "note": "State-backed laboratory, open-source InternLM line",
+   "listing": "state"
+  },
+  {
+   "en": "BAAI",
+   "zh": "北京智源人工智能研究院",
+   "ad": 110000,
+   "tier": "institute",
+   "model": "Wu Dao / Emu",
+   "founded": 2018,
+   "note": "Beijing Academy of AI; trained China's first trillion-parameter model",
+   "listing": "state"
+  },
+  {
+   "en": "Zhejiang Lab",
+   "zh": "之江实验室",
+   "ad": 330100,
+   "tier": "institute",
+   "model": "021 science foundation model",
+   "founded": 2017,
+   "note": "Provincial-state laboratory; scientific foundation models",
+   "listing": "state"
+  },
+  {
+   "en": "Pengcheng Laboratory",
+   "zh": "鹏城实验室",
+   "ad": 440300,
+   "tier": "institute",
+   "model": "PengCheng Mind 鹏城·脑海",
+   "founded": 2018,
+   "note": "Shenzhen state laboratory, domestic-silicon training stack",
+   "listing": "state"
+  },
+  {
+   "en": "Baidu",
+   "zh": "百度",
+   "ad": 110000,
+   "tier": "platform",
+   "model": "ERNIE 文心",
+   "founded": 2000,
+   "note": "Earliest large-model line among the platforms",
+   "listing": "HKEX 9888 · NASDAQ BIDU"
+  },
+  {
+   "en": "Alibaba Cloud",
+   "zh": "阿里云",
+   "ad": 330100,
+   "tier": "platform",
+   "model": "Qwen 通义千问",
+   "founded": 2009,
+   "note": "Most-forked open-weight family internationally",
+   "listing": "unit:Alibaba · HKEX 9988"
+  },
+  {
+   "en": "ByteDance Seed",
+   "zh": "字节跳动豆包大模型",
+   "ad": 110000,
+   "tier": "platform",
+   "model": "Doubao 豆包 / Seedance",
+   "founded": 2023,
+   "note": "Consumer assistant at platform scale",
+   "listing": "unit:ByteDance · private"
+  },
+  {
+   "en": "Tencent",
+   "zh": "腾讯",
+   "ad": 440300,
+   "tier": "platform",
+   "model": "Hunyuan 混元",
+   "founded": 1998,
+   "note": "Model line plus WeChat distribution",
+   "listing": "HKEX 0700"
+  },
+  {
+   "en": "Huawei",
+   "zh": "华为",
+   "ad": 440300,
+   "tier": "platform",
+   "model": "Pangu 盘古",
+   "founded": 1987,
+   "note": "Industry models on Ascend silicon",
+   "listing": "private"
+  },
+  {
+   "en": "iFlytek",
+   "zh": "科大讯飞",
+   "ad": 340100,
+   "tier": "platform",
+   "model": "Spark 星火",
+   "founded": 1999,
+   "note": "Speech and education; wholly domestic compute",
+   "listing": "SZSE 002230"
+  },
+  {
+   "en": "Ant Group",
+   "zh": "蚂蚁集团",
+   "ad": 330100,
+   "tier": "platform",
+   "model": "Bailing 百灵",
+   "founded": 2014,
+   "note": "Finance, healthcare and daily-life agents",
+   "listing": "private"
+  },
+  {
+   "en": "Kuaishou",
+   "zh": "快手",
+   "ad": 110000,
+   "tier": "platform",
+   "model": "Kling 可灵",
+   "founded": 2011,
+   "note": "Video generation",
+   "listing": "HKEX 1024"
+  },
+  {
+   "en": "Meituan",
+   "zh": "美团",
+   "ad": 110000,
+   "tier": "platform",
+   "model": "LongCat",
+   "founded": 2010,
+   "note": "Local-services agents",
+   "listing": "HKEX 3690"
+  },
+  {
+   "en": "Xiaomi",
+   "zh": "小米",
+   "ad": 110000,
+   "tier": "platform",
+   "model": "MiMo",
+   "founded": 2010,
+   "note": "Device-side assistant across its hardware estate",
+   "listing": "HKEX 1810"
+  },
+  {
+   "en": "SenseTime",
+   "zh": "商汤科技",
+   "ad": 310000,
+   "tier": "vision",
+   "model": "SenseNova 日日新",
+   "founded": 2014,
+   "note": "CV pioneer, now full-stack model and compute provider",
+   "listing": "HKEX 0020"
+  },
+  {
+   "en": "Megvii",
+   "zh": "旷视科技",
+   "ad": 110000,
+   "tier": "vision",
+   "model": "Brain++",
+   "founded": 2011,
+   "note": "Vision platform and devices",
+   "listing": "private"
+  },
+  {
+   "en": "CloudWalk",
+   "zh": "云从科技",
+   "ad": 440100,
+   "tier": "vision",
+   "model": "Congrong 从容",
+   "founded": 2015,
+   "note": "Government and finance deployments",
+   "listing": "SSE 688327"
+  },
+  {
+   "en": "Yitu",
+   "zh": "依图科技",
+   "ad": 310000,
+   "tier": "vision",
+   "model": "TianQian 天问",
+   "founded": 2012,
+   "note": "Medical imaging and city vision",
+   "listing": "private"
+  },
+  {
+   "en": "4Paradigm",
+   "zh": "第四范式",
+   "ad": 110000,
+   "tier": "vision",
+   "model": "Shishuo 式说",
+   "founded": 2014,
+   "note": "Enterprise decision AI",
+   "listing": "HKEX 6682"
+  }
+ ],
+ "counts": {
+  "firms": 27,
+  "prefectures": 6,
+  "byTier": {
+   "frontier": 8,
+   "institute": 4,
+   "platform": 10,
+   "vision": 5
+  }
+ }
+}

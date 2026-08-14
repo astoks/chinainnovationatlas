@@ -1,0 +1,3044 @@
+{
+ "_comment": "CAC generative-AI filing register (备案), CUMULATIVE — all 988 services filed nationally from 2023-08 to 2026-06, deduplicated on 备案号 and aggregated to the prefecture of the filing entity. This REPLACES the earlier two-month-window extract: it is the full standing register, so prefecture counts are the real cumulative totals rather than one attachment's additions. Sourced from the CAC's 生成式人工智能服务已备案信息 attachments (12 PDFs, 2024-04 through 2026-06). Rows carry a 属地 jurisdiction but no city, so prefecture attribution comes from the registered company name (Chinese firm names lead with their city), with etl/firm_hq_overrides.json consulted first for firms named without a place; every placement is checked against the 369-prefecture gazetteer, so a row can only be 'placed' onto a prefecture the atlas can actually draw. 826 of 988 rows (84%) resolve to a prefecture; the 162 that resolve only to a province stay in `provinces` and `provinceOnly` and are deliberately NOT assigned to a city. 14 rows carry a non-provincial 属地 (国资委 14 — central SOE supervision rather than a province): they are counted in the national totals and in `centralJurisdiction`, and their prefecture placement still comes from the entity name, but they cannot appear in the by-province table. 登记 (registered applications) are NOT in this file — the national cumulative count is carried in cumulativeNational.apps for reference only, with no city breakdown.",
+ "label": "CAC generative-AI filings, cumulative to 2026-06",
+ "source": "Cyberspace Administration of China — 生成式人工智能服务已备案信息 (附件, 2024-04 → 2026-06)",
+ "confidence": "official",
+ "asOf": "2026-06",
+ "window": "2023-08→2026-06",
+ "cumulative": true,
+ "cumulativeNational": {
+  "filings": 988,
+  "apps": 598
+ },
+ "generated": "2026-07-30",
+ "totals": {
+  "filings": 988,
+  "apps": 0,
+  "rows": 988,
+  "firms": 906,
+  "placed": 826,
+  "unplaced": 162,
+  "prefectures": 44,
+  "provinces": 28,
+  "attribution": {
+   "override": 177,
+   "municipality": 46,
+   "prefecture-prefix": 472,
+   "prefecture-inside": 125,
+   "province": 155,
+   "none": 7,
+   "county": 5,
+   "county-in-province": 1
+  },
+  "centralJurisdiction": 14,
+  "provinceSum": 981
+ },
+ "byYear": {
+  "2023": 61,
+  "2024": 224,
+  "2025": 393,
+  "2026": 310
+ },
+ "byMonth": {
+  "2023-08": 8,
+  "2023-09": 6,
+  "2023-11": 22,
+  "2023-12": 25,
+  "2024-01": 25,
+  "2024-02": 8,
+  "2024-03": 23,
+  "2024-04": 14,
+  "2024-05": 30,
+  "2024-06": 5,
+  "2024-07": 22,
+  "2024-08": 11,
+  "2024-09": 16,
+  "2024-10": 31,
+  "2024-11": 22,
+  "2025-09": 39,
+  "2024-12": 17,
+  "2025-10": 31,
+  "2025-06": 19,
+  "2025-08": 24,
+  "2025-01": 10,
+  "2025-11": 61,
+  "2025-12": 127,
+  "2025-02": 9,
+  "2025-03": 5,
+  "2025-04": 27,
+  "2025-05": 10,
+  "2025-07": 31,
+  "2026-01": 18,
+  "2026-02": 53,
+  "2026-03": 40,
+  "2026-04": 59,
+  "2026-05": 52,
+  "2026-06": 88
+ },
+ "centralJurisdiction": {
+  "国资委": {
+   "filings": 14,
+   "apps": 0
+  }
+ },
+ "provinces": {
+  "110000": {
+   "filings": 279,
+   "apps": 0
+  },
+  "120000": {
+   "filings": 11,
+   "apps": 0
+  },
+  "130000": {
+   "filings": 18,
+   "apps": 0
+  },
+  "140000": {
+   "filings": 3,
+   "apps": 0
+  },
+  "150000": {
+   "filings": 2,
+   "apps": 0
+  },
+  "210000": {
+   "filings": 3,
+   "apps": 0
+  },
+  "230000": {
+   "filings": 2,
+   "apps": 0
+  },
+  "310000": {
+   "filings": 185,
+   "apps": 0
+  },
+  "320000": {
+   "filings": 87,
+   "apps": 0
+  },
+  "330000": {
+   "filings": 86,
+   "apps": 0
+  },
+  "340000": {
+   "filings": 6,
+   "apps": 0
+  },
+  "350000": {
+   "filings": 13,
+   "apps": 0
+  },
+  "360000": {
+   "filings": 1,
+   "apps": 0
+  },
+  "370000": {
+   "filings": 34,
+   "apps": 0
+  },
+  "410000": {
+   "filings": 4,
+   "apps": 0
+  },
+  "420000": {
+   "filings": 6,
+   "apps": 0
+  },
+  "430000": {
+   "filings": 11,
+   "apps": 0
+  },
+  "440000": {
+   "filings": 156,
+   "apps": 0
+  },
+  "450000": {
+   "filings": 4,
+   "apps": 0
+  },
+  "500000": {
+   "filings": 9,
+   "apps": 0
+  },
+  "510000": {
+   "filings": 26,
+   "apps": 0
+  },
+  "520000": {
+   "filings": 5,
+   "apps": 0
+  },
+  "530000": {
+   "filings": 15,
+   "apps": 0
+  },
+  "540000": {
+   "filings": 2,
+   "apps": 0
+  },
+  "610000": {
+   "filings": 7,
+   "apps": 0
+  },
+  "630000": {
+   "filings": 3,
+   "apps": 0
+  },
+  "640000": {
+   "filings": 2,
+   "apps": 0
+  },
+  "650000": {
+   "filings": 1,
+   "apps": 0
+  }
+ },
+ "prefectures": {
+  "110000": {
+   "filings": 283,
+   "apps": 0,
+   "firms": 232,
+   "services": [
+    {
+     "service": "文心一言",
+     "provider": "北京百度网讯科技有限公司",
+     "no": "Beijing-WenXinYiYan-20230821",
+     "type": "备案",
+     "date": "2023/8/31"
+    },
+    {
+     "service": "智谱清言（ChatGLM）",
+     "provider": "北京智谱华章科技有限公司",
+     "no": "Beijing-ChatGLM-20230821",
+     "type": "备案",
+     "date": "2023/8/31"
+    },
+    {
+     "service": "云雀大模型",
+     "provider": "北京抖音信息服务有限公司",
+     "no": "Beijing-YunQue-20230821",
+     "type": "备案",
+     "date": "2023/8/31"
+    },
+    {
+     "service": "百应",
+     "provider": "北京百川智能科技有限公司",
+     "no": "Beijing-BaiYing-20230821",
+     "type": "备案",
+     "date": "2023/8/31"
+    },
+    {
+     "service": "紫东太初大模型开放平台",
+     "provider": "中国科学院自动化研究所",
+     "no": "Beijing-ZiDongTaiChu-20230821",
+     "type": "备案",
+     "date": "2023/8/31"
+    },
+    {
+     "service": "360智脑大模型",
+     "provider": "三六零科技集团有限公司",
+     "no": "Tianjin-360ZhiNaoDaMoXing-20230831",
+     "type": "备案",
+     "date": "2023/9/11"
+    },
+    {
+     "service": "序列猴子",
+     "provider": "出门问问信息科技有限公司",
+     "no": "Beijing-XuLieHouZi-20231016",
+     "type": "备案",
+     "date": "2023/11/3"
+    },
+    {
+     "service": "Moonshot",
+     "provider": "北京月之暗面科技有限公司",
+     "no": "Beijing-MoonShot-20231016",
+     "type": "备案",
+     "date": "2023/11/3"
+    },
+    {
+     "service": "“天工”大模型",
+     "provider": "昆仑万维科技股份有限公司",
+     "no": "Beijing-TianGong-20231016",
+     "type": "备案",
+     "date": "2023/11/3"
+    },
+    {
+     "service": "WPS AI",
+     "provider": "北京金山办公软件股份有限公司",
+     "no": "Beijing-WPSAI-20231016",
+     "type": "备案",
+     "date": "2023/11/3"
+    }
+   ],
+   "byYear": {
+    "2023": 25,
+    "2024": 82,
+    "2025": 111,
+    "2026": 65
+   }
+  },
+  "120000": {
+   "filings": 10,
+   "apps": 0,
+   "firms": 10,
+   "services": [
+    {
+     "service": "蜜度文修",
+     "provider": "天津蜜度文修智能科技有限公司",
+     "no": "Tianjin-MiDuWenXiuDaMoXing-20240218",
+     "type": "备案",
+     "date": "2024/3/1"
+    },
+    {
+     "service": "同道汇才",
+     "provider": "同道精英（天津）信息技术有限公司",
+     "no": "Tianjin-TongDaoHuiCaiDaMoXing-202406260001",
+     "type": "备案",
+     "date": "2024/7/18"
+    },
+    {
+     "service": "百应服务大模型",
+     "provider": "联想百应（天津）科技有限公司",
+     "no": "Tianjin-BaiYingFuWuDaMoXing-202411210001",
+     "type": "备案",
+     "date": "2024/12/10"
+    },
+    {
+     "service": "政融智能办公平台",
+     "provider": "天津政融科技有限公司",
+     "no": "Tianjin-ZhengRongZhiNengBanGongPingTai-20251011S0006",
+     "type": "备案",
+     "date": "2025/10/11"
+    },
+    {
+     "service": "滴滴AI旅行小助手",
+     "provider": "天津迎客松科技有限公司",
+     "no": "Tianjin-DiDiAILvXingXiaoZhuShou-20251011S0007",
+     "type": "备案",
+     "date": "2025/10/11"
+    },
+    {
+     "service": "朝瑶大模型",
+     "provider": "天津汇智星源信息技术有限公司",
+     "no": "Tianjin-ZhaoYaoDaMoXing-202506300003",
+     "type": "备案",
+     "date": "2025/7/25"
+    },
+    {
+     "service": "货运小牛",
+     "provider": "奔牛云链(天津)信息技术有限公司",
+     "no": "Tianjin-HuoYunXiaoNiuDaMoXing-202511200004",
+     "type": "备案",
+     "date": "2025/12/22"
+    },
+    {
+     "service": "晓知文博",
+     "provider": "天津恒达文博科技股份有限公司",
+     "no": "Tianjin-XiaoZhiWenBoDaMoXing-202512160005",
+     "type": "备案",
+     "date": "2026/2/9"
+    },
+    {
+     "service": "天铁制度查阅AI助手大模型",
+     "provider": "天津铁厂有限公司",
+     "no": "Hebei-TianTieZhiDuChaYueAIZhuShouDaMoXing-202604270020",
+     "type": "备案",
+     "date": "2026/6/22"
+    },
+    {
+     "service": "理数融合工业大模型",
+     "provider": "天津开发区精诺瀚海数据科技有限公司",
+     "no": "Tianjin-LiShuRongHeGongYeDaMoXing-202605080006",
+     "type": "备案",
+     "date": "2026/6/22"
+    }
+   ],
+   "byYear": {
+    "2024": 3,
+    "2025": 4,
+    "2026": 3
+   }
+  },
+  "130200": {
+   "filings": 2,
+   "apps": 0,
+   "firms": 2,
+   "services": [
+    {
+     "service": "安恒数字安全大模型",
+     "provider": "唐山安恒时代信息技术有限公司",
+     "no": "Hebei-AnHengShuZiAnQuanDaMoXing-202410160003",
+     "type": "备案",
+     "date": "2024/11/17"
+    },
+    {
+     "service": "非煤矿山",
+     "provider": "迁安数钢科技有限公司",
+     "no": "Hebei-FeiMeiKuangShanRenGongZhiNengDaMoXing-20251222S0007",
+     "type": "备案",
+     "date": "2025/12/23"
+    }
+   ],
+   "byYear": {
+    "2024": 1,
+    "2025": 1
+   }
+  },
+  "130300": {
+   "filings": 1,
+   "apps": 0,
+   "firms": 1,
+   "services": [
+    {
+     "service": "墨竹大模型",
+     "provider": "中优服（秦皇岛）科技有限公司",
+     "no": "Hebei-MoZhuDaMoXing-202601190014",
+     "type": "备案",
+     "date": "2026/4/9"
+    }
+   ],
+   "byYear": {
+    "2026": 1
+   }
+  },
+  "130400": {
+   "filings": 1,
+   "apps": 0,
+   "firms": 1,
+   "services": [
+    {
+     "service": "工业设备预测性维护模型",
+     "provider": "邯郸泓联智宇科技有限公司",
+     "no": "Hebei-GongYeSheBeiYuCeXingWeiHuMoXing-202601190015",
+     "type": "备案",
+     "date": "2026/4/9"
+    }
+   ],
+   "byYear": {
+    "2026": 1
+   }
+  },
+  "130600": {
+   "filings": 2,
+   "apps": 0,
+   "firms": 2,
+   "services": [
+    {
+     "service": "Coffee Agent",
+     "provider": "长城汽车股份有限公司",
+     "no": "Hebei-CoffeeAgent-202410160002",
+     "type": "备案",
+     "date": "2024/11/17"
+    },
+    {
+     "service": "华清架构师大语言模型",
+     "provider": "雄安华清智言科技有限公司",
+     "no": "Hebei-HuaQingJiaGouShiDaYuYanMoXing-202603160017",
+     "type": "备案",
+     "date": "2026/5/7"
+    }
+   ],
+   "byYear": {
+    "2024": 1,
+    "2026": 1
+   }
+  },
+  "130800": {
+   "filings": 1,
+   "apps": 0,
+   "firms": 1,
+   "services": [
+    {
+     "service": "承德智旅·热河大模型",
+     "provider": "承德市智慧旅游发展有限公司",
+     "no": "Hebei-ChengDeZhiLvReHeDaMoXing-202605240023",
+     "type": "备案",
+     "date": "2026/6/29"
+    }
+   ],
+   "byYear": {
+    "2026": 1
+   }
+  },
+  "210100": {
+   "filings": 1,
+   "apps": 0,
+   "firms": 1,
+   "services": [
+    {
+     "service": "领智",
+     "provider": "东软集团股份有限公司",
+     "no": "Liaoning-LingZhi-202407050001",
+     "type": "备案",
+     "date": "2024/7/23"
+    }
+   ],
+   "byYear": {
+    "2024": 1
+   }
+  },
+  "230100": {
+   "filings": 1,
+   "apps": 0,
+   "firms": 1,
+   "services": [
+    {
+     "service": "天工开悟",
+     "provider": "哈尔滨工业大学人工智能研究院有限公司",
+     "no": "Heilongjiang-Tiangongkaiwu-202409260001",
+     "type": "备案",
+     "date": "2024/10/23"
+    }
+   ],
+   "byYear": {
+    "2024": 1
+   }
+  },
+  "230800": {
+   "filings": 1,
+   "apps": 0,
+   "firms": 1,
+   "services": [
+    {
+     "service": "太极",
+     "provider": "东风汽车集团有限公司",
+     "no": "ZhongYangQiYe-TaiJi-202512110013",
+     "type": "备案",
+     "date": "2026/2/2"
+    }
+   ],
+   "byYear": {
+    "2026": 1
+   }
+  },
+  "310000": {
+   "filings": 176,
+   "apps": 0,
+   "firms": 161,
+   "services": [
+    {
+     "service": "abab",
+     "provider": "上海稀宇科技有限公司",
+     "no": "Shanghai-Abab-20230821",
+     "type": "备案",
+     "date": "2023/8/31"
+    },
+    {
+     "service": "日日新",
+     "provider": "上海商汤智能科技有限公司",
+     "no": "Shanghai-RiRiXin-20230821",
+     "type": "备案",
+     "date": "2023/8/31"
+    },
+    {
+     "service": "书生·浦语",
+     "provider": "上海人工智能创新中心（上海人工智能实验室）",
+     "no": "Shanghai-ShuShengPuYu-20230821",
+     "type": "备案",
+     "date": "2023/8/31"
+    },
+    {
+     "service": "TigerBot",
+     "provider": "虎博网络技术（上海）有限公司",
+     "no": "Shanghai-TigerBot-20231106",
+     "type": "备案",
+     "date": "2023/11/24"
+    },
+    {
+     "service": "无涯（Infinity）",
+     "provider": "星环信息科技（上海）股份有限公司",
+     "no": "Shanghai-WuYa-20231106",
+     "type": "备案",
+     "date": "2023/11/24"
+    },
+    {
+     "service": "SoulX",
+     "provider": "上海任意门科技有限公司",
+     "no": "Shanghai-SoulX-20231106",
+     "type": "备案",
+     "date": "2023/11/29"
+    },
+    {
+     "service": "MetaLLM",
+     "provider": "上海秘塔网络科技有限公司",
+     "no": "Shanghai-MetaLLM-20231106",
+     "type": "备案",
+     "date": "2023/11/29"
+    },
+    {
+     "service": "阶跃",
+     "provider": "上海阶跃星辰智能科技有限公司",
+     "no": "Shanghai-JieYue-20231106",
+     "type": "备案",
+     "date": "2023/11/24"
+    },
+    {
+     "service": "bilibili index",
+     "provider": "上海宽娱数码科技有限公司",
+     "no": "Shanghai-BilibiliIndex-20231207",
+     "type": "备案",
+     "date": "2023/12/27"
+    },
+    {
+     "service": "珠玑",
+     "provider": "行吟信息科技（上海）有限公司",
+     "no": "Shanghai-ZhuJi-20231207",
+     "type": "备案",
+     "date": "2023/12/27"
+    }
+   ],
+   "byYear": {
+    "2023": 16,
+    "2024": 39,
+    "2025": 74,
+    "2026": 47
+   }
+  },
+  "320100": {
+   "filings": 34,
+   "apps": 0,
+   "firms": 34,
+   "services": [
+    {
+     "service": "炎帝大模型",
+     "provider": "南京硅基智能有限公司",
+     "no": "Jiangsu-YanDi-20240318",
+     "type": "备案",
+     "date": "2024/4/3"
+    },
+    {
+     "service": "启真大模型",
+     "provider": "南京有零科技有限公司",
+     "no": "Jiangsu-QiZhen-20240318",
+     "type": "备案",
+     "date": "2024/4/3"
+    },
+    {
+     "service": "元乘象多模态大模型",
+     "provider": "南京智子引擎信息科技有限公司",
+     "no": "Jiangsu-YuanChengXiang-202408230006",
+     "type": "备案",
+     "date": "2024/9/12"
+    },
+    {
+     "service": "领行阡陌",
+     "provider": "南京领行科技股份有限公司",
+     "no": "Jiangsu-LingXingQianMo-202408230004",
+     "type": "备案",
+     "date": "2024/10/9"
+    },
+    {
+     "service": "曙光神玑大模型",
+     "provider": "中科曙光南京研究院有限公司",
+     "no": "Jiangsu-ShuGuangShenJi-202412070009",
+     "type": "备案",
+     "date": "2024/12/25"
+    },
+    {
+     "service": "四维向量智算云",
+     "provider": "南京四维向量科技有限公司",
+     "no": "Jiangsu-SiWeiXiangLiangZhiSuanYun",
+     "type": "备案",
+     "date": "2025/10/29"
+    },
+    {
+     "service": "阿拉丁企业经营管理大模型",
+     "provider": "南京一盏神灯网络信息科技股份有限公司",
+     "no": "Jiangsu-ALaDingQiYeJingYingGuanLi-202412070014",
+     "type": "备案",
+     "date": "2024/12/25"
+    },
+    {
+     "service": "长干大模型",
+     "provider": "南京市文化投资控股集团有限责任公司",
+     "no": "Jiangsu-ChangGan-202501070016",
+     "type": "备案",
+     "date": "2025/1/24"
+    },
+    {
+     "service": "讯飞星火代码大模型",
+     "provider": "讯飞星原（南京）科技有限公司",
+     "no": "Jiangsu-XunFeiXingHuoDaiMa-202504020023",
+     "type": "备案",
+     "date": "2025/4/29"
+    },
+    {
+     "service": "DeepRack大模型",
+     "provider": "南京云创大数据科技股份有限公司",
+     "no": "Jiangsu-DeepRack-202506170028",
+     "type": "备案",
+     "date": "2025/7/10"
+    }
+   ],
+   "byYear": {
+    "2024": 6,
+    "2025": 14,
+    "2026": 14
+   }
+  },
+  "320200": {
+   "filings": 8,
+   "apps": 0,
+   "firms": 8,
+   "services": [
+    {
+     "service": "金石大模型",
+     "provider": "无锡思响数智科技有限公司",
+     "no": "Jiangsu-JinShi-202412070010",
+     "type": "备案",
+     "date": "2024/12/25"
+    },
+    {
+     "service": "AIG Code锡月大模型",
+     "provider": "无锡蔻町智能科技有限公司",
+     "no": "Jiangsu-AIGCodeXiYue-202504020021",
+     "type": "备案",
+     "date": "2025/4/29"
+    },
+    {
+     "service": "无锡停车AI客服",
+     "provider": "无锡市城云智慧科技有限公司",
+     "no": "Jiangsu-WuXiTingCheAIKeFu-20260212S0038",
+     "type": "备案",
+     "date": "2026/2/12"
+    },
+    {
+     "service": "“阿拉莫斯”智能客服",
+     "provider": "暖哇科技（无锡）有限公司",
+     "no": "Jiangsu-ALaMoSiZhiNengKeFu-20260212S0046",
+     "type": "备案",
+     "date": "2026/2/12"
+    },
+    {
+     "service": "神威环知大模型",
+     "provider": "神威数智（无锡）科技有限公司",
+     "no": "Jiangsu-ShenWeiHuanZhi-202510310051",
+     "type": "备案",
+     "date": "2025/12/11"
+    },
+    {
+     "service": "锡望SeekWise大模型",
+     "provider": "无锡数字城市建设发展有限公司",
+     "no": "Jiangsu-XiWangSeekWise-202604130077",
+     "type": "备案",
+     "date": "2026/5/15"
+    },
+    {
+     "service": "深存·智板大模型",
+     "provider": "深存科技（无锡）有限公司",
+     "no": "Jiangsu-ShenCunZhiBan-202605270089",
+     "type": "备案",
+     "date": "2026/6/25"
+    },
+    {
+     "service": "信大安全大模型",
+     "provider": "信大科技无锡有限公司",
+     "no": "Jiangsu-XinDaAnQuan-202605270091",
+     "type": "备案",
+     "date": "2026/6/25"
+    }
+   ],
+   "byYear": {
+    "2024": 1,
+    "2025": 2,
+    "2026": 5
+   }
+  },
+  "320500": {
+   "filings": 18,
+   "apps": 0,
+   "firms": 18,
+   "services": [
+    {
+     "service": "东风（DFM）语言大模型",
+     "provider": "思必驰科技股份有限公司",
+     "no": "Jiangsu-DongFeng-20231107",
+     "type": "备案",
+     "date": "2023/11/30"
+    },
+    {
+     "service": "Aryn GPT",
+     "provider": "苏州清睿智能科技股份有限公司",
+     "no": "Jiangsu-ArynGPT-20240318",
+     "type": "备案",
+     "date": "2024/4/3"
+    },
+    {
+     "service": "程心大模型",
+     "provider": "同程网络科技股份有限公司",
+     "no": "Jiangsu-ChengXin-20240318",
+     "type": "备案",
+     "date": "2024/4/10"
+    },
+    {
+     "service": "芽仔大模型",
+     "provider": "智慧芽信息科技(苏州)有限公司",
+     "no": "Jiangsu-YaZai-202407030003",
+     "type": "备案",
+     "date": "2024/7/25"
+    },
+    {
+     "service": "智梦可健康助手",
+     "provider": "苏州九点半科技有限公司",
+     "no": "Jiangsu-ZhiMengKeJianKangZhuShou-20251029S0035",
+     "type": "备案",
+     "date": "2025/10/29"
+    },
+    {
+     "service": "觉卿大模型",
+     "provider": "苏州觉卿谛语智能科技有限公司",
+     "no": "Jiangsu-JueQing-202412070015",
+     "type": "备案",
+     "date": "2024/12/25"
+    },
+    {
+     "service": "海管家智链logicforce大模型",
+     "provider": "苏州海管家物流科技有限公司",
+     "no": "Jiangsu-HaiGuanJiaZhiLianlogicforce-202506170027",
+     "type": "备案",
+     "date": "2025/7/22"
+    },
+    {
+     "service": "周到大模型",
+     "provider": "苏州市广播电视总台",
+     "no": "Jiangsu-ZhouDao-202508130042",
+     "type": "备案",
+     "date": "2025/9/5"
+    },
+    {
+     "service": "Sailink",
+     "provider": "苏州亿帆瀛科技有限公司",
+     "no": "Jiangsu-Sailink-20260629S0057",
+     "type": "备案",
+     "date": "2026/6/29"
+    },
+    {
+     "service": "窝窝找房",
+     "provider": "窝窝有加（苏州）信息科技有限公司",
+     "no": "Jiangsu-WoWoZhaoFang-20260629S0058",
+     "type": "备案",
+     "date": "2026/6/29"
+    }
+   ],
+   "byYear": {
+    "2023": 1,
+    "2024": 4,
+    "2025": 4,
+    "2026": 9
+   }
+  },
+  "320600": {
+   "filings": 1,
+   "apps": 0,
+   "firms": 1,
+   "services": [
+    {
+     "service": "智伴大模型",
+     "provider": "南通智文人工智能科技有限公司",
+     "no": "Jiangsu-ZhiBan-202508130046",
+     "type": "备案",
+     "date": "2025/10/22"
+    }
+   ],
+   "byYear": {
+    "2025": 1
+   }
+  },
+  "321100": {
+   "filings": 1,
+   "apps": 0,
+   "firms": 1,
+   "services": [
+    {
+     "service": "天美智能体平台(TMAP)",
+     "provider": "镇江天美信息科技有限公司",
+     "no": "Jiangsu-TianMeiZhiNengTiPingTai-20260629S0054",
+     "type": "备案",
+     "date": "2026/6/29"
+    }
+   ],
+   "byYear": {
+    "2026": 1
+   }
+  },
+  "330100": {
+   "filings": 61,
+   "apps": 0,
+   "firms": 59,
+   "services": [
+    {
+     "service": "通义千问大模型",
+     "provider": "阿里巴巴达摩院（杭州）科技有限公司",
+     "no": "ZheJiang-TongYiQianWen-20230901",
+     "type": "备案",
+     "date": "2023/9/12"
+    },
+    {
+     "service": "AntGLM",
+     "provider": "蚂蚁金服（杭州）网络技术有限公司",
+     "no": "Zhejiang-AntGLM-20231019",
+     "type": "备案",
+     "date": "2023/11/3"
+    },
+    {
+     "service": "网易邮箱智能助手大模型",
+     "provider": "广州网易计算机系统有限公司",
+     "no": "Guangdong-NeteaseMail-20231024",
+     "type": "备案",
+     "date": "2023/11/10"
+    },
+    {
+     "service": "西湖大模型",
+     "provider": "西湖心辰（杭州）科技有限公司",
+     "no": "Zhejiang-XiHudaMoXing-20231122",
+     "type": "备案",
+     "date": "2023/12/5"
+    },
+    {
+     "service": "问财HithinkGPT大模型",
+     "provider": "浙江同花顺网络科技有限公司",
+     "no": "Zhejiang-WenCaiHithinkGPT-20231122",
+     "type": "备案",
+     "date": "2023/12/5"
+    },
+    {
+     "service": "易生诸相",
+     "provider": "网易（上海）网络游戏有限公司",
+     "no": "Shanghai-YiShengZhuXiang-20231207",
+     "type": "备案",
+     "date": "2023/12/27"
+    },
+    {
+     "service": "星辰大模型",
+     "provider": "淘宝（中国）软件有限公司",
+     "no": "ZheJiang-XingChenDaMoXing-20240116",
+     "type": "备案",
+     "date": "2024/2/7"
+    },
+    {
+     "service": "传播大模型",
+     "provider": "传播大脑科技（浙江）股份有限公司",
+     "no": "ZheJiang-ChuanBoDaMoXing-20240116",
+     "type": "备案",
+     "date": "2024/2/7"
+    },
+    {
+     "service": "百业灵犀大模型（LinSeer）",
+     "provider": "新华三技术有限公司",
+     "no": "ZheJiang-BaiYeLingXiDaMoXing-20240116",
+     "type": "备案",
+     "date": "2024/2/7"
+    },
+    {
+     "service": "菜鸟物流大模型",
+     "provider": "杭州菜鸟物流信息科技有限公司",
+     "no": "ZheJiang-CaiNiaoWuLiuDaMoXing-20240116",
+     "type": "备案",
+     "date": "2024/4/18"
+    }
+   ],
+   "byYear": {
+    "2023": 6,
+    "2024": 16,
+    "2025": 18,
+    "2026": 21
+   }
+  },
+  "330200": {
+   "filings": 3,
+   "apps": 0,
+   "firms": 3,
+   "services": [
+    {
+     "service": "DeepCogni",
+     "provider": "东华电子信息产业（宁波）有限公司",
+     "no": "ZheJiang-DeepCogni-202511130056",
+     "type": "备案",
+     "date": "2025/12/22"
+    },
+    {
+     "service": "方太HealthyCooking GPT大模型",
+     "provider": "宁波方太营销有限公司",
+     "no": "ZheJiang-FangTaiHealthyCooking-202601270070",
+     "type": "备案",
+     "date": "2026/3/5"
+    },
+    {
+     "service": "思弦大模型",
+     "provider": "宁波深擎信息科技有限公司",
+     "no": "ZheJiang-SiXianDaMoXing-202603100077",
+     "type": "备案",
+     "date": "2026/5/7"
+    }
+   ],
+   "byYear": {
+    "2025": 1,
+    "2026": 2
+   }
+  },
+  "330700": {
+   "filings": 1,
+   "apps": 0,
+   "firms": 1,
+   "services": [
+    {
+     "service": "世界义乌商贸大模型",
+     "provider": "义乌中国小商品城大数据有限公司",
+     "no": "ZheJiang-ShiJieYiWu-202511130051",
+     "type": "备案",
+     "date": "2025/12/22"
+    }
+   ],
+   "byYear": {
+    "2025": 1
+   }
+  },
+  "340100": {
+   "filings": 4,
+   "apps": 0,
+   "firms": 3,
+   "services": [
+    {
+     "service": "星火认知大模型",
+     "provider": "科大讯飞股份有限公司",
+     "no": "Anhui-XingHuoRenZhiDaMoXing-20230823",
+     "type": "备案",
+     "date": "2023/9/4"
+    },
+    {
+     "service": "讯飞星火教育大模型",
+     "provider": "科大讯飞股份有限公司",
+     "no": "Anhui-XunFeiXingHuoJiaoYuDaMoXing-202409190001",
+     "type": "备案",
+     "date": "2024/11/23"
+    },
+    {
+     "service": "科创星云大模型",
+     "provider": "科大国创软件股份有限公司",
+     "no": "Anhui-KeChuangXingYun-202412160002",
+     "type": "备案",
+     "date": "2025/2/18"
+    },
+    {
+     "service": "蔚来大模型",
+     "provider": "蔚来控股有限公司",
+     "no": "Anhui-WeiLai-202412160003",
+     "type": "备案",
+     "date": "2025/2/18"
+    }
+   ],
+   "byYear": {
+    "2023": 1,
+    "2024": 1,
+    "2025": 2
+   }
+  },
+  "340200": {
+   "filings": 1,
+   "apps": 0,
+   "firms": 1,
+   "services": [
+    {
+     "service": "AutoMind",
+     "provider": "奇瑞汽车股份有限公司",
+     "no": "Anhui-AutoMind-202602020007",
+     "type": "备案",
+     "date": "2026/4/3"
+    }
+   ],
+   "byYear": {
+    "2026": 1
+   }
+  },
+  "350100": {
+   "filings": 1,
+   "apps": 0,
+   "firms": 1,
+   "services": [
+    {
+     "service": "模特视觉",
+     "provider": "福州领克狐科技有限公司",
+     "no": "Fujian-MoTeShiJue-202511200009",
+     "type": "备案",
+     "date": "2026/3/16"
+    }
+   ],
+   "byYear": {
+    "2026": 1
+   }
+  },
+  "350200": {
+   "filings": 7,
+   "apps": 0,
+   "firms": 7,
+   "services": [
+    {
+     "service": "奇想智能（MiracleVision）",
+     "provider": "厦门美图网科技有限公司",
+     "no": "Fujian-MiracleVision-20231120",
+     "type": "备案",
+     "date": "2024/1/2"
+    },
+    {
+     "service": "柚聊大模型",
+     "provider": "厦门美柚股份有限公司",
+     "no": "Fujian-YouLiao-20251222S0004",
+     "type": "备案",
+     "date": "2026/1/16"
+    },
+    {
+     "service": "天擎公共安全大模型",
+     "provider": "国投智能（厦门）信息股份有限公司",
+     "no": "Fujian-TianQing-202507140007",
+     "type": "备案",
+     "date": "2025/8/12"
+    },
+    {
+     "service": "融洽工业大模型",
+     "provider": "厦门融洽数字科技有限公司",
+     "no": "Fujian-RongQiaGongYe-202601060010",
+     "type": "备案",
+     "date": "2026/2/9"
+    },
+    {
+     "service": "帧臻大模型",
+     "provider": "厦门云帧析科技有限公司",
+     "no": "Fujian-ZhenZhen-202602020011",
+     "type": "备案",
+     "date": "2026/4/3"
+    },
+    {
+     "service": "Touch心语大模型",
+     "provider": "厦门她趣信息技术有限公司",
+     "no": "Fujian-TouchXinYu-202603130013",
+     "type": "备案",
+     "date": "2026/4/20"
+    },
+    {
+     "service": "寻知",
+     "provider": "众数（厦门）信息科技有限公司",
+     "no": "Fujian-XunZhi-202511200008",
+     "type": "备案",
+     "date": "2026/6/2"
+    }
+   ],
+   "byYear": {
+    "2024": 1,
+    "2025": 1,
+    "2026": 5
+   }
+  },
+  "370100": {
+   "filings": 7,
+   "apps": 0,
+   "firms": 7,
+   "services": [
+    {
+     "service": "浪潮海若大模型",
+     "provider": "浪潮云信息技术股份公司",
+     "no": "Shandong-LangChaoHaiRuoDaMoXing-20231109",
+     "type": "备案",
+     "date": "2023/12/5"
+    },
+    {
+     "service": "浪潮知业大模型",
+     "provider": "浪潮云洲工业互联网有限公司",
+     "no": "Shandong-LangChaoZhiYeDaMoXing-202407190003",
+     "type": "备案",
+     "date": "2024/8/14"
+    },
+    {
+     "service": "浪潮海若·智能体",
+     "provider": "上海浪潮云计算服务有限公司",
+     "no": "Shanghai-LangChaoHaiRuoZhiNengTi-202408200008",
+     "type": "备案",
+     "date": "2024/9/6"
+    },
+    {
+     "service": "泉城通办政务大模型平台",
+     "provider": "大汉软件股份有限公司济南分公司",
+     "no": "Shandong-QuanChengTongBanZhengWuDaMoXingPingTai-20260115S0005",
+     "type": "备案",
+     "date": "2026/1/15"
+    },
+    {
+     "service": "浪潮卓数大模型",
+     "provider": "浪潮（山东）大数据科技有限公司",
+     "no": "Shandong-LangChaoZhuoShuDaMoXing-202505140015",
+     "type": "备案",
+     "date": "2025/7/10"
+    },
+    {
+     "service": "浪潮海川大模型",
+     "provider": "山东浪潮数字商业科技有限公司",
+     "no": "Shandong-LangChaoHaiChuanDaMoXing-202601150035",
+     "type": "备案",
+     "date": "2026/2/27"
+    },
+    {
+     "service": "元岳大模型",
+     "provider": "元岳信息科技（济南）有限公司",
+     "no": "Shandong-YuanYueDaMoXing-202603180038",
+     "type": "备案",
+     "date": "2026/4/30"
+    }
+   ],
+   "byYear": {
+    "2023": 1,
+    "2024": 2,
+    "2025": 1,
+    "2026": 3
+   }
+  },
+  "370200": {
+   "filings": 10,
+   "apps": 0,
+   "firms": 10,
+   "services": [
+    {
+     "service": "Haier HomeGPT",
+     "provider": "海尔优家智能科技（北京）有限公司",
+     "no": "Beijing-HomeGPT-202404280017",
+     "type": "备案",
+     "date": "2024/5/13"
+    },
+    {
+     "service": "海信星海大模型",
+     "provider": "海信电子科技（深圳）有限公司",
+     "no": "Guangdong-HisenseXinghai-202409050009",
+     "type": "备案",
+     "date": "2024/10/16"
+    },
+    {
+     "service": "天智工业大模型",
+     "provider": "卡奥斯工业智能研究院（青岛）有限公司",
+     "no": "Shandong-TianZhiGongYe-202410290008",
+     "type": "备案",
+     "date": "2024/11/29"
+    },
+    {
+     "service": "Euler大模型",
+     "provider": "自然语义（青岛）科技有限公司",
+     "no": "Shandong-Euler-202501100010",
+     "type": "备案",
+     "date": "2025/2/26"
+    },
+    {
+     "service": "音潮音乐",
+     "provider": "自由量级（上海）信息科技有限公司",
+     "no": "Shanghai-YinChaoYinYue-202507160059",
+     "type": "备案",
+     "date": "2025/8/25"
+    },
+    {
+     "service": "轻链LightChain服装大模型",
+     "provider": "青岛三态比特科技有限公司",
+     "no": "Shandong-QingLianLightChainFuZhuangDaMoXing-202508280023",
+     "type": "备案",
+     "date": "2025/9/26"
+    },
+    {
+     "service": "Tezign Creative Reasoning",
+     "provider": "特赞（上海）信息科技有限公司",
+     "no": "Shanghai-TezignCreativeReasoning-202510170089",
+     "type": "备案",
+     "date": "2025/11/12"
+    },
+    {
+     "service": "通城数治政务大模型",
+     "provider": "数字青岛建设有限公司",
+     "no": "Shandong-TongChengShuZhiZhengWuDaMoXing-202601150034",
+     "type": "备案",
+     "date": "2026/2/27"
+    },
+    {
+     "service": "雷神大模型",
+     "provider": "青岛雷神科技股份有限公司",
+     "no": "Shandong-LeiShenDaMoXing-202603180041",
+     "type": "备案",
+     "date": "2026/4/30"
+    },
+    {
+     "service": "萌邦PETAIVET",
+     "provider": "世纪萌邦（上海）信息技术有限公司",
+     "no": "Shanghai-MengBangPETAIVET-202512030107",
+     "type": "备案",
+     "date": "2026/5/29"
+    }
+   ],
+   "byYear": {
+    "2024": 3,
+    "2025": 4,
+    "2026": 3
+   }
+  },
+  "370600": {
+   "filings": 1,
+   "apps": 0,
+   "firms": 1,
+   "services": [
+    {
+     "service": "FoodSeek食问大模型",
+     "provider": "烟台富美特信息科技股份有限公司",
+     "no": "Shandong-FoodSeekShiWenDaMoXing-202508280024",
+     "type": "备案",
+     "date": "2025/10/17"
+    }
+   ],
+   "byYear": {
+    "2025": 1
+   }
+  },
+  "371300": {
+   "filings": 1,
+   "apps": 0,
+   "firms": 1,
+   "services": [
+    {
+     "service": "呆马大模型",
+     "provider": "临沂呆马区块链网络科技有限公司",
+     "no": "Shandong-DaiMaDaMoXing-202508280025",
+     "type": "备案",
+     "date": "2025/9/26"
+    }
+   ],
+   "byYear": {
+    "2025": 1
+   }
+  },
+  "410100": {
+   "filings": 3,
+   "apps": 0,
+   "firms": 3,
+   "services": [
+    {
+     "service": "阿帕斯大模型",
+     "provider": "郑州阿帕斯科技有限公司",
+     "no": "Henan-apasi-202404290001",
+     "type": "备案",
+     "date": "2024/5/24"
+    },
+    {
+     "service": "中原智企大模型",
+     "provider": "中原算力科技发展有限公司",
+     "no": "Henan-Zhongyuanzhiqi-202503070003",
+     "type": "备案",
+     "date": "2025/4/14"
+    },
+    {
+     "service": "云智数据安全",
+     "provider": "郑州云智信安安全技术有限公司",
+     "no": "Henan-YunZhiShuJuAnQuan-202512160005",
+     "type": "备案",
+     "date": "2026/1/26"
+    }
+   ],
+   "byYear": {
+    "2024": 1,
+    "2025": 1,
+    "2026": 1
+   }
+  },
+  "420100": {
+   "filings": 3,
+   "apps": 0,
+   "firms": 3,
+   "services": [
+    {
+     "service": "任度大模型",
+     "provider": "语联网（武汉）信息技术有限公司",
+     "no": "Hubei-RenDu-202407100001",
+     "type": "备案",
+     "date": "2024/7/25"
+    },
+    {
+     "service": "晏清大模型",
+     "provider": "武汉临空港网安基地运营管理有限公司",
+     "no": "Hubei-YanQing-202602060009",
+     "type": "备案",
+     "date": "2026/4/20"
+    },
+    {
+     "service": "教学有方大模型",
+     "provider": "武汉讯方信息技术有限公司",
+     "no": "Hubei-JiaoXueYouFang-202602060010",
+     "type": "备案",
+     "date": "2026/4/20"
+    }
+   ],
+   "byYear": {
+    "2024": 1,
+    "2026": 2
+   }
+  },
+  "430100": {
+   "filings": 7,
+   "apps": 0,
+   "firms": 6,
+   "services": [
+    {
+     "service": "万兴天幕多媒体大模型",
+     "provider": "万兴科技（湖南）有限公司",
+     "no": "Hunan-wsSkyMedia-20240207",
+     "type": "备案",
+     "date": "2024/3/14"
+    },
+    {
+     "service": "视旅VtripGPT大模型",
+     "provider": "湖南视旅科技有限公司",
+     "no": "Hunan-VtripGPT-20240207",
+     "type": "备案",
+     "date": "2024/3/18"
+    },
+    {
+     "service": "砭石大模型",
+     "provider": "智慧眼科技股份有限公司",
+     "no": "Hunan-BianShi-202405240001",
+     "type": "备案",
+     "date": "2024/7/11"
+    },
+    {
+     "service": "芒果大模型",
+     "provider": "湖南快乐阳光互动娱乐传媒有限公司",
+     "no": "Hunan-Mango-202407090002",
+     "type": "备案",
+     "date": "2024/7/23"
+    },
+    {
+     "service": "万兴超媒Agent",
+     "provider": "万兴科技（湖南）有限公司",
+     "no": "Hunan-wsSuperMedia-20250905S0005",
+     "type": "备案",
+     "date": "2025/9/5"
+    },
+    {
+     "service": "灵雨智策大模型",
+     "provider": "长沙智能制造研究总院有限公司",
+     "no": "Hunan-LingYuZhiCe-202601290010",
+     "type": "备案",
+     "date": "2026/4/3"
+    },
+    {
+     "service": "山海璇玑大模型",
+     "provider": "湖南芒果数智艺术科技有限责任公司",
+     "no": "Hunan-ShanHaiXuanJi-202605090012",
+     "type": "备案",
+     "date": "2026/6/22"
+    }
+   ],
+   "byYear": {
+    "2024": 4,
+    "2025": 1,
+    "2026": 2
+   }
+  },
+  "440100": {
+   "filings": 64,
+   "apps": 0,
+   "firms": 63,
+   "services": [
+    {
+     "service": "银河大模型（Galaxy bot）",
+     "provider": "广州极目未来文化科技有限公司",
+     "no": "Guangdong-Galaxybot-20231024",
+     "type": "备案",
+     "date": "2023/11/10"
+    },
+    {
+     "service": "夸克曼大模型",
+     "provider": "广州市动悦信息技术有限公司",
+     "no": "Guangdong-quarkman-20231116",
+     "type": "备案",
+     "date": "2023/12/1"
+    },
+    {
+     "service": "CVTE大模型",
+     "provider": "广州视源电子科技股份有限公司",
+     "no": "Guangdong-CVTE-20231116",
+     "type": "备案",
+     "date": "2023/12/1"
+    },
+    {
+     "service": "朝彻大模型",
+     "provider": "广州唯品会数据科技有限公司",
+     "no": "Guangdong-vipzhaoche-20231214",
+     "type": "备案",
+     "date": "2024/1/2"
+    },
+    {
+     "service": "云从从容大模型",
+     "provider": "云从科技集团股份有限公司",
+     "no": "Guangdong-cloudwalkcongrong-20231214",
+     "type": "备案",
+     "date": "2024/1/2"
+    },
+    {
+     "service": "佳都知行大模型",
+     "provider": "佳都科技集团股份有限公司",
+     "no": "Guangdong-PCITransGPT-20240124",
+     "type": "备案",
+     "date": "2024/2/7"
+    },
+    {
+     "service": "翼绘AI",
+     "provider": "广州冠岳网络科技有限公司",
+     "no": "Guangdong-YihuiAI-20240314",
+     "type": "备案",
+     "date": "2024/3/28"
+    },
+    {
+     "service": "CVTE大模型（自研）",
+     "provider": "广州视源电子科技股份有限公司",
+     "no": "Guangdong-shiyuan-20240314",
+     "type": "备案",
+     "date": "2024/3/28"
+    },
+    {
+     "service": "云蝶教研辅助大模型",
+     "provider": "广州云蝶科技有限公司",
+     "no": "Guangdong-CloudButterfly-202406210003",
+     "type": "备案",
+     "date": "2024/7/16"
+    },
+    {
+     "service": "大瓦特大模型",
+     "provider": "南方电网数字电网研究院股份有限公司",
+     "no": "Guangdong-DaWaTe-202406210005",
+     "type": "备案",
+     "date": "2024/7/16"
+    }
+   ],
+   "byYear": {
+    "2023": 3,
+    "2024": 10,
+    "2025": 30,
+    "2026": 21
+   }
+  },
+  "440300": {
+   "filings": 59,
+   "apps": 0,
+   "firms": 53,
+   "services": [
+    {
+     "service": "腾讯混元助手大模型",
+     "provider": "深圳市腾讯计算机系统有限公司",
+     "no": "Guangdong-TencentHunyuan-20230901",
+     "type": "备案",
+     "date": "2023/9/14"
+    },
+    {
+     "service": "华为云盘古NLP大模型",
+     "provider": "华为云计算技术有限公司",
+     "no": "Guizhou-HuaWeiYunNLPDaMoXing-20230908",
+     "type": "备案",
+     "date": "2023/9/19"
+    },
+    {
+     "service": "智慧助手（小艺）大模型",
+     "provider": "华为软件技术有限公司",
+     "no": "Jiangsu-ZhiHuiZhuShou-20230911",
+     "type": "备案",
+     "date": "2023/9/27"
+    },
+    {
+     "service": "元象XVERSE大模型",
+     "provider": "深圳元象信息科技有限公司",
+     "no": "Guangdong-XVERSEXChat-20231024",
+     "type": "备案",
+     "date": "2023/11/10"
+    },
+    {
+     "service": "云天天书大模型",
+     "provider": "深圳云天励飞技术股份有限公司",
+     "no": "Guangdong-yuntiantianshu-20231116",
+     "type": "备案",
+     "date": "2023/12/1"
+    },
+    {
+     "service": "鹏城脑海",
+     "provider": "鹏城国家实验室",
+     "no": "Guangdong-pengchengmind-20240124",
+     "type": "备案",
+     "date": "2024/2/7"
+    },
+    {
+     "service": "魔法大模型",
+     "provider": "深圳荣耀软件技术有限公司",
+     "no": "Guangdong-HonorMagicLM-20240124",
+     "type": "备案",
+     "date": "2024/2/7"
+    },
+    {
+     "service": "YOYO助理（PC版）",
+     "provider": "深圳荣耀软件技术有限公司",
+     "no": "Guangdong-YOYOPC-20240314",
+     "type": "备案",
+     "date": "2024/3/28"
+    },
+    {
+     "service": "YOYO助理（移动版）",
+     "provider": "深圳荣耀软件技术有限公司",
+     "no": "Guangdong-YOYOM-20240314",
+     "type": "备案",
+     "date": "2024/3/28"
+    },
+    {
+     "service": "深信服安全大模型",
+     "provider": "深信服科技股份有限公司",
+     "no": "Guangdong-Sangfor-20240411",
+     "type": "备案",
+     "date": "2024/4/25"
+    }
+   ],
+   "byYear": {
+    "2023": 5,
+    "2024": 12,
+    "2025": 20,
+    "2026": 22
+   }
+  },
+  "440400": {
+   "filings": 8,
+   "apps": 0,
+   "firms": 8,
+   "services": [
+    {
+     "service": "方舟大模型",
+     "provider": "珠海无界方舟智能技术有限公司",
+     "no": "Guangdong-AutoArk-20240411",
+     "type": "备案",
+     "date": "2024/4/25"
+    },
+    {
+     "service": "Q助理",
+     "provider": "射手科技（珠海）有限公司",
+     "no": "Guangdong-QZhuLi-20251229S0028",
+     "type": "备案",
+     "date": "2025/12/29"
+    },
+    {
+     "service": "格力智能大模型",
+     "provider": "珠海格力电器股份有限公司",
+     "no": "Guangdong-GeLiZhiNeng-20260511S0049",
+     "type": "备案",
+     "date": "2026/5/11"
+    },
+    {
+     "service": "智慧商业ChatMall",
+     "provider": "珠海万达智慧商业科技有限公司",
+     "no": "Guangdong-ZhiHuiShangYeChatMall-202509120086",
+     "type": "备案",
+     "date": "2025/10/17"
+    },
+    {
+     "service": "营赛生图",
+     "provider": "珠海市东信云科技有限公司",
+     "no": "Guangdong-YingSaiShengTuDaMoXing-202511280102",
+     "type": "备案",
+     "date": "2025/12/25"
+    },
+    {
+     "service": "企数星图",
+     "provider": "珠海企数星图科技有限公司",
+     "no": "Guangdong-QiShuXingTuDaMoXing-202511280103",
+     "type": "备案",
+     "date": "2025/12/25"
+    },
+    {
+     "service": "智擎九章大模型",
+     "provider": "珠海传媒融创科技有限公司",
+     "no": "Guangdong-ZhiQingJiuZhang-202603170126",
+     "type": "备案",
+     "date": "2026/4/20"
+    },
+    {
+     "service": "图笏大模型",
+     "provider": "珠海必优科技有限公司",
+     "no": "Guangdong-TuHu-202604200153",
+     "type": "备案",
+     "date": "2026/6/22"
+    }
+   ],
+   "byYear": {
+    "2024": 1,
+    "2025": 4,
+    "2026": 3
+   }
+  },
+  "441900": {
+   "filings": 6,
+   "apps": 0,
+   "firms": 5,
+   "services": [
+    {
+     "service": "vivo蓝心大模型",
+     "provider": "维沃移动通信有限公司",
+     "no": "Guangdong-VivoBlueLM-20231024",
+     "type": "备案",
+     "date": "2023/11/10"
+    },
+    {
+     "service": "安第斯大模型注：英文名为AndesGPT",
+     "provider": "OPPO（重庆）智能科技有限公司",
+     "no": "ChongQing-andisiDaMoXing-20231222",
+     "type": "备案",
+     "date": "2024/1/9"
+    },
+    {
+     "service": "TCL大模型助手",
+     "provider": "深圳TCL新技术有限公司",
+     "no": "Guangdong-TCLASST-20240124",
+     "type": "备案",
+     "date": "2024/2/7"
+    },
+    {
+     "service": "AndesGPT-LVM",
+     "provider": "OPPO广东移动通信有限公司",
+     "no": "Guangdong-AndesGPTLVM-20240314",
+     "type": "备案",
+     "date": "2024/3/28"
+    },
+    {
+     "service": "TCL智能交互大模型",
+     "provider": "深圳TCL新技术有限公司",
+     "no": "Guangdong-TCLZhiNengJiaoHuDaMoXing-20250306S0010",
+     "type": "备案",
+     "date": "2025/3/6（补登）"
+    },
+    {
+     "service": "星智X-intelligence大模型",
+     "provider": "武汉TCL集团工业研究院有限公司",
+     "no": "Hubei-XingZhiXlntelligence-202508270008",
+     "type": "备案",
+     "date": "2025/9/26"
+    }
+   ],
+   "byYear": {
+    "2023": 1,
+    "2024": 3,
+    "2025": 2
+   }
+  },
+  "445300": {
+   "filings": 1,
+   "apps": 0,
+   "firms": 1,
+   "services": [
+    {
+     "service": "高新兴GoMo大模型",
+     "provider": "高新兴科技集团股份有限公司",
+     "no": "Guangdong-GaoXinXingGoMo-202602020121",
+     "type": "备案",
+     "date": "2026/3/16"
+    }
+   ],
+   "byYear": {
+    "2026": 1
+   }
+  },
+  "500000": {
+   "filings": 7,
+   "apps": 0,
+   "firms": 7,
+   "services": [
+    {
+     "service": "度小满轩辕大模型",
+     "provider": "重庆度小满信息技术有限公司",
+     "no": "ChongQing-DuXiaoManXuanYuanDaMoXing-20231201",
+     "type": "备案",
+     "date": "2023/12/22"
+    },
+    {
+     "service": "凤凰大模型",
+     "provider": "智鑫数创（重庆）科技有限公司",
+     "no": "ChongQing-FengHuang-20240408",
+     "type": "备案",
+     "date": "2024/4/23"
+    },
+    {
+     "service": "敏宝无忧智能服务",
+     "provider": "链多多信息技术（重庆）有限公司",
+     "no": "ChongQing-MinBaoWuYouZhiNengFuWu-20260318S0006",
+     "type": "备案",
+     "date": "2026/3/18"
+    },
+    {
+     "service": "灵言妙语",
+     "provider": "华智未来（重庆）科技有限公司",
+     "no": "ChongQing-LingYanMiaoYu-202510290005",
+     "type": "备案",
+     "date": "2025/11/21"
+    },
+    {
+     "service": "大牛法律大模型",
+     "provider": "重庆大牛认知科技有限公司",
+     "no": "ChongQing-DaNiuFaLvDaMoXing-202510290007",
+     "type": "备案",
+     "date": "2025/11/21"
+    },
+    {
+     "service": "懂车帝大模型",
+     "provider": "重庆懂车帝科技有限公司",
+     "no": "ChongQing-DongCheDiDaMoXing-202603180009",
+     "type": "备案",
+     "date": "2026/4/20"
+    },
+    {
+     "service": "长安天枢大模型",
+     "provider": "重庆长安科技有限责任公司",
+     "no": "ChongQing-ChangAnTianShuDaMoXing-202603180008",
+     "type": "备案",
+     "date": "2026/6/2"
+    }
+   ],
+   "byYear": {
+    "2023": 1,
+    "2024": 1,
+    "2025": 2,
+    "2026": 3
+   }
+  },
+  "510100": {
+   "filings": 14,
+   "apps": 0,
+   "firms": 13,
+   "services": [
+    {
+     "service": "晓模型XPT",
+     "provider": "成都晓多科技有限公司",
+     "no": "Sichuan-XiaoMoXingXPT-20240424",
+     "type": "备案",
+     "date": "2024/5/9"
+    },
+    {
+     "service": "海艺绘画大模型",
+     "provider": "成都海艺互娱科技有限公司",
+     "no": "Sichuan-HaiYiHuiHuaDaMoXing-20240424",
+     "type": "备案",
+     "date": "2024/5/9"
+    },
+    {
+     "service": "MT-WorkGpt",
+     "provider": "成都明途科技有限公司",
+     "no": "Sichuan-MT-WorkGpt-20240424",
+     "type": "备案",
+     "date": "2024/5/9"
+    },
+    {
+     "service": "明眸大模型",
+     "provider": "成都索贝数码科技股份有限公司",
+     "no": "Sichuan-MingMouDaMoXing-202407180001",
+     "type": "备案",
+     "date": "2024/8/8"
+    },
+    {
+     "service": "银海闻语大模型",
+     "provider": "四川久远银海软件股份有限公司",
+     "no": "Sichuan-YinHaiWenYuDaMoXing-202407180002",
+     "type": "备案",
+     "date": "2024/8/8"
+    },
+    {
+     "service": "行者AI多模态大模型",
+     "provider": "成都潜在人工智能科技有限公司",
+     "no": "Sichuan-XingZheAIDuoMoTaiDaMoXing-202501170003",
+     "type": "备案",
+     "date": "2025/2/18"
+    },
+    {
+     "service": "TasiChat大模型",
+     "provider": "成都它思科技有限公司",
+     "no": "Sichuan-TasiChatDaMoXing-202501170004",
+     "type": "备案",
+     "date": "2025/2/18"
+    },
+    {
+     "service": "“DeepSurf”大模型",
+     "provider": "成都多嘉裕网络科技有限公司",
+     "no": "Sichuan-DeepSurf-20260210S0004",
+     "type": "备案",
+     "date": "2026/3/16"
+    },
+    {
+     "service": "华栖云华生智媒大模型",
+     "provider": "成都华栖云科技有限公司",
+     "no": "Sichuan-HuaQiYunHuaShengZhiMeiDaMoXing-202508070010",
+     "type": "备案",
+     "date": "2025/9/11"
+    },
+    {
+     "service": "边界元",
+     "provider": "成都边界元科技有限公司",
+     "no": "Sichuan-BianJieYuanDaMoXing-202512020014",
+     "type": "备案",
+     "date": "2026/2/13"
+    }
+   ],
+   "byYear": {
+    "2024": 5,
+    "2025": 3,
+    "2026": 6
+   }
+  },
+  "510300": {
+   "filings": 1,
+   "apps": 0,
+   "firms": 1,
+   "services": [
+    {
+     "service": "彩灯大模型",
+     "provider": "自贡数据有限公司",
+     "no": "Sichuan-CaiDengDaMoXing-202512020015",
+     "type": "备案",
+     "date": "2026/6/25"
+    }
+   ],
+   "byYear": {
+    "2026": 1
+   }
+  },
+  "510700": {
+   "filings": 1,
+   "apps": 0,
+   "firms": 1,
+   "services": [
+    {
+     "service": "长虹云帆",
+     "provider": "四川长虹电器股份有限公司",
+     "no": "Sichuan-ChangHongYunFan-20240305",
+     "type": "备案",
+     "date": "2024/3/27"
+    }
+   ],
+   "byYear": {
+    "2024": 1
+   }
+  },
+  "520100": {
+   "filings": 1,
+   "apps": 0,
+   "firms": 1,
+   "services": [
+    {
+     "service": "39AI全科医生",
+     "provider": "贵阳朗玛信息技术股份有限公司",
+     "no": "Guizhou-39AIQuanKeYiSheng-20231026",
+     "type": "备案",
+     "date": "2023/11/16"
+    }
+   ],
+   "byYear": {
+    "2023": 1
+   }
+  },
+  "530100": {
+   "filings": 6,
+   "apps": 0,
+   "firms": 5,
+   "services": [
+    {
+     "service": "小舢大模型",
+     "provider": "昆明远舢智能科技有限公司",
+     "no": "Yunnan-XiaoShanDaMoXing-20241120",
+     "type": "备案",
+     "date": "2025/1/7"
+    },
+    {
+     "service": "政务服务虚拟数字人智能问答应用",
+     "provider": "昆明市政务服务管理局",
+     "no": "Yunnan-ZhengWuFuWuXuNiShuZiRenZhiNengWenDa-20251126S0021",
+     "type": "备案",
+     "date": "2025/11/26"
+    },
+    {
+     "service": "AI问答王",
+     "provider": "盘龙区一鸣网络科技工作室",
+     "no": "Yunnan-AIWenDaWang-20250107S0002",
+     "type": "备案",
+     "date": "2025/1/7（补登）"
+    },
+    {
+     "service": "一键文章生成器",
+     "provider": "昆明音妙科技有限公司",
+     "no": "Yunnan-YiJianWenZhangShengChengQi-20250729S0009",
+     "type": "备案",
+     "date": "2025/7/29（补登）"
+    },
+    {
+     "service": "ManueAI",
+     "provider": "昆明音妙科技有限公司",
+     "no": "Yunnan-ManueAI-20250729S0011",
+     "type": "备案",
+     "date": "2025/7/29（补登）"
+    },
+    {
+     "service": "AI写作豆",
+     "provider": "昆明一键信息技术有限公司",
+     "no": "Yunnan-AIXieZuoDou-20250729S0013",
+     "type": "备案",
+     "date": "2025/7/29（补登）"
+    }
+   ],
+   "byYear": {
+    "2025": 6
+   }
+  },
+  "530400": {
+   "filings": 1,
+   "apps": 0,
+   "firms": 1,
+   "services": [
+    {
+     "service": "融建智能助手",
+     "provider": "玉溪融建信息技术有限公司",
+     "no": "Yunnan-RongJianZhiNengZhuShou-20241120",
+     "type": "备案",
+     "date": "2025/1/7"
+    }
+   ],
+   "byYear": {
+    "2025": 1
+   }
+  },
+  "610100": {
+   "filings": 4,
+   "apps": 0,
+   "firms": 4,
+   "services": [
+    {
+     "service": "影谱",
+     "provider": "西安电影制片厂有限公司",
+     "no": "Shaanxi-YingPu-202409130001",
+     "type": "备案",
+     "date": "2024/9/24"
+    },
+    {
+     "service": "西安指尖工会智能助手",
+     "provider": "西安市总工会网络中心",
+     "no": "Shaanxi-Xi’anZhiJianGongHuiZhiNengZhuShou-20260106S0004",
+     "type": "备案",
+     "date": "2026/1/12"
+    },
+    {
+     "service": "电瞳",
+     "provider": "西安交通大学",
+     "no": "ShaanXi-DianTong-202601070004",
+     "type": "备案",
+     "date": "2026/2/9"
+    },
+    {
+     "service": "成均・雅望",
+     "provider": "西安博达软件股份有限公司",
+     "no": "Shaanxi-ChengJunYaWang-202602090005",
+     "type": "备案",
+     "date": "2026/3/16"
+    }
+   ],
+   "byYear": {
+    "2024": 1,
+    "2026": 3
+   }
+  },
+  "632500": {
+   "filings": 2,
+   "apps": 0,
+   "firms": 2,
+   "services": [
+    {
+     "service": "璇玑玉衡",
+     "provider": "卓世科技（海南）有限公司",
+     "no": "Hainan-XuanJiYuHeng-20240201",
+     "type": "备案",
+     "date": "2024/3/20"
+    },
+    {
+     "service": "方舟智言",
+     "provider": "昇腾方舟（海南）科技有限公司",
+     "no": "Hainan-fangzhouzhiyan-202408220001",
+     "type": "备案",
+     "date": "2024/9/24"
+    }
+   ],
+   "byYear": {
+    "2024": 2
+   }
+  }
+ },
+ "provinceOnly": [
+  {
+   "service": "小语问答",
+   "provider": "小语智能信息科技（云南）有限公司",
+   "province": "云南省",
+   "how": "province"
+  },
+  {
+   "service": "CarrotAI大模型",
+   "provider": "江苏汇智智能数字科技有限公司",
+   "province": "江苏省",
+   "how": "province"
+  },
+  {
+   "service": "壹点天玑大模型",
+   "provider": "山东齐鲁壹点传媒有限公司",
+   "province": "山东省",
+   "how": "province"
+  },
+  {
+   "service": "希言大模型",
+   "provider": "宁夏希望信息产业股份有限公司",
+   "province": "宁夏回族自治区",
+   "how": "province"
+  },
+  {
+   "service": "元法大模型",
+   "provider": "山东元法智能科技有限公司",
+   "province": "山东省",
+   "how": "province"
+  },
+  {
+   "service": "星汉Galaxy大模型",
+   "provider": "大汉软件股份有限公司",
+   "province": "江苏省",
+   "how": "province"
+  },
+  {
+   "service": "威赛博钢铁大模型",
+   "provider": "河钢数字技术股份有限公司",
+   "province": "河北省",
+   "how": "province"
+  },
+  {
+   "service": "满运",
+   "provider": "江苏满运软件科技有限公司",
+   "province": "江苏省",
+   "how": "province"
+  },
+  {
+   "service": "智云文化大模型",
+   "provider": "新华智云科技有限公司",
+   "province": "浙江省",
+   "how": "province"
+  },
+  {
+   "service": "管网",
+   "provider": "国家石油天然气管网集团有限公司",
+   "province": "国资委",
+   "how": "none"
+  },
+  {
+   "service": "恒脑安全垂域大模型",
+   "provider": "安恒信息技术股份有限公司",
+   "province": "浙江省",
+   "how": "province"
+  },
+  {
+   "service": "洛书基础大模型",
+   "provider": "土豆数据时空智能有限公司",
+   "province": "浙江省",
+   "how": "province"
+  },
+  {
+   "service": "火石产业经济大模型",
+   "provider": "火石创造科技有限公司",
+   "province": "浙江省",
+   "how": "province"
+  },
+  {
+   "service": "光明大模型",
+   "provider": "中国电力科学研究院",
+   "province": "国资委",
+   "how": "none"
+  },
+  {
+   "service": "法管家大模型",
+   "provider": "律皓科技有限公司",
+   "province": "贵州省",
+   "how": "province"
+  },
+  {
+   "service": "工匠AI大模型",
+   "provider": "贵州工匠行科技有限公司",
+   "province": "贵州省",
+   "how": "province"
+  },
+  {
+   "service": "新华云领思大模型",
+   "provider": "江西新华云教育科技有限公司",
+   "province": "江西省",
+   "how": "province"
+  },
+  {
+   "service": "奇智孔明AInnoGC",
+   "provider": "创新奇智科技集团股份有限公司",
+   "province": "山东省",
+   "how": "province"
+  },
+  {
+   "service": "AI会展",
+   "provider": "广西国际博览事务局",
+   "province": "广西壮族自治区",
+   "how": "province"
+  },
+  {
+   "service": "BlackEye多模态视听大模型",
+   "provider": "当虹科技",
+   "province": "浙江省",
+   "how": "province"
+  },
+  {
+   "service": "冀泽政务大模型",
+   "provider": "河北南威科技有限公司",
+   "province": "河北省",
+   "how": "province"
+  },
+  {
+   "service": "白泽大模型",
+   "provider": "南威软件股份有限公司",
+   "province": "福建省",
+   "how": "province"
+  },
+  {
+   "service": "小特AI",
+   "provider": "特来电新能源股份有限公司",
+   "province": "山东省",
+   "how": "province"
+  },
+  {
+   "service": "小卓",
+   "provider": "山东卓创资讯股份有限公司",
+   "province": "山东省",
+   "how": "province"
+  },
+  {
+   "service": "安踏灵龙大模型",
+   "provider": "安踏体育用品集团有限公司",
+   "province": "福建省",
+   "how": "province"
+  },
+  {
+   "service": "根灵工业大模型",
+   "provider": "树根互联股份有限公司",
+   "province": "广东省",
+   "how": "province"
+  },
+  {
+   "service": "星辰·见微安全大模型",
+   "provider": "天翼安全科技有限公司",
+   "province": "江苏省",
+   "how": "province"
+  },
+  {
+   "service": "“白泽畅智”云学助手",
+   "provider": "宁夏畅度教育科技有限公司",
+   "province": "宁夏回族自治区",
+   "how": "province"
+  },
+  {
+   "service": "西影视频AI助手",
+   "provider": "陕西西影数码传媒科技有限责任公司",
+   "province": "陕西省",
+   "how": "province"
+  },
+  {
+   "service": "智能路网交通大模型",
+   "provider": "智慧互通科技股份有限公司",
+   "province": "河北省",
+   "how": "province"
+  },
+  {
+   "service": "智慧广告大模型",
+   "provider": "山西鹏景科技有限公司",
+   "province": "山西省",
+   "how": "province"
+  },
+  {
+   "service": "广州希姆半导体科技有限公司",
+   "provider": "希姆九州大模型",
+   "province": "广东省",
+   "how": "province"
+  },
+  {
+   "service": "广州灵聚信息科技有限公司",
+   "provider": "灵聚灵脑大模型",
+   "province": "广东省",
+   "how": "province"
+  },
+  {
+   "service": "广州零零汽科技有限公司",
+   "provider": "零零汽大模型",
+   "province": "广东省",
+   "how": "province"
+  },
+  {
+   "service": "丰语大模型",
+   "provider": "顺丰科技有限公司",
+   "province": "广东省",
+   "how": "province"
+  },
+  {
+   "service": "数业智能大模型",
+   "provider": "广东数业智能科技有限公司",
+   "province": "广东省",
+   "how": "province"
+  },
+  {
+   "service": "口译测评模型",
+   "provider": "广东外语外贸大学",
+   "province": "广东省",
+   "how": "province"
+  },
+  {
+   "service": "启航大模型",
+   "provider": "中国民航信息网络股份有限公司",
+   "province": "国资委",
+   "how": "none"
+  },
+  {
+   "service": "智能座舱大模型",
+   "provider": "中邮科通信技术股份有限公司",
+   "province": "福建省",
+   "how": "province"
+  },
+  {
+   "service": "CentaAI",
+   "provider": "中原（中国）房地产代理有限公司",
+   "province": "广东省",
+   "how": "province"
+  },
+  {
+   "service": "星智大模型",
+   "provider": "中电云计算技术有限公司",
+   "province": "湖北省",
+   "how": "province"
+  },
+  {
+   "service": "星纪魅族Flyme-02大模型",
+   "provider": "湖北星纪魅族网络技术有限公司",
+   "province": "湖北省",
+   "how": "province"
+  },
+  {
+   "service": "钢铁极致能效大模型",
+   "provider": "金谷物联科技（河北）有限公司",
+   "province": "河北省",
+   "how": "province"
+  },
+  {
+   "service": "长城大模型",
+   "provider": "长城新媒体（河北）股份有限公司",
+   "province": "河北省",
+   "how": "province"
+  },
+  {
+   "service": "曲尺通信运维大模型",
+   "provider": "润建股份有限公司",
+   "province": "广西壮族自治区",
+   "how": "province"
+  },
+  {
+   "service": "超脑工业垂类大模型",
+   "provider": "凹凸时空智能科技",
+   "province": "山西省",
+   "how": "province"
+  },
+  {
+   "service": "望道",
+   "provider": "广电运通集团股份有限公司",
+   "province": "广东省",
+   "how": "province"
+  },
+  {
+   "service": "云南广播电视台人工智能应用平台",
+   "provider": "云南广播电视台",
+   "province": "云南省",
+   "how": "province"
+  },
+  {
+   "service": "南博会数字化平台智能客户系统",
+   "provider": "云南新锐和达信息产业有限公司",
+   "province": "云南省",
+   "how": "province"
+  },
+  {
+   "service": "知纬解语",
+   "provider": "广东德生科技股份有限公司",
+   "province": "广东省",
+   "how": "province"
+  },
+  {
+   "service": "天立启鸣AI学伴大模型",
+   "provider": "四川启鸣达人科技有限公司",
+   "province": "四川省",
+   "how": "province"
+  },
+  {
+   "service": "i政企通政策服务助手",
+   "provider": "云南云创数据技术有限公司",
+   "province": "云南省",
+   "how": "province"
+  },
+  {
+   "service": "高效办成“一件事”智能客服",
+   "provider": "云南省政务服务中心",
+   "province": "云南省",
+   "how": "province"
+  },
+  {
+   "service": "云南地矿AI智能助手",
+   "provider": "云南省地矿测绘院有限公司",
+   "province": "云南省",
+   "how": "province"
+  },
+  {
+   "service": "博观",
+   "provider": "陕西云创网络科技股份有限公司",
+   "province": "陕西省",
+   "how": "province"
+  },
+  {
+   "service": "阳光公采大模型",
+   "provider": "博思数采科技股份有限公司",
+   "province": "福建省",
+   "how": "province"
+  },
+  {
+   "service": "元泉大模型",
+   "provider": "山东舜网传媒股份有限公司",
+   "province": "山东省",
+   "how": "province"
+  },
+  {
+   "service": "明思灵境大模型",
+   "provider": "明思（江苏）智能科技有限公司",
+   "province": "江苏省",
+   "how": "province"
+  },
+  {
+   "service": "南航智慧出行大模型",
+   "provider": "南航数智科技（广东）有限公司",
+   "province": "广东省",
+   "how": "province"
+  },
+  {
+   "service": "华数诗画文旅大模型",
+   "provider": "华数传媒网络有限公司",
+   "province": "浙江省",
+   "how": "province"
+  },
+  {
+   "service": "擎源大模型",
+   "provider": "国家能源集团",
+   "province": "国资委",
+   "how": "none"
+  },
+  {
+   "service": "SecsmartX智能数据安全大模型",
+   "provider": "闪捷信息科技有限公司",
+   "province": "浙江省",
+   "how": "province"
+  },
+  {
+   "service": "因赛AIGC大模型",
+   "provider": "广东创意热店互联网科技有限公司",
+   "province": "广东省",
+   "how": "province"
+  },
+  {
+   "service": "马力AI智能助手",
+   "provider": "内蒙古腾蒙科技有限公司",
+   "province": "内蒙古自治区",
+   "how": "province"
+  },
+  {
+   "service": "星普大模型",
+   "provider": "新开普电子股份有限公司",
+   "province": "河南省",
+   "how": "province"
+  },
+  {
+   "service": "智眸大模型",
+   "provider": "湖南日报报业集团",
+   "province": "湖南省",
+   "how": "province"
+  },
+  {
+   "service": "EFundGPT",
+   "provider": "易方达基金管理有限公司",
+   "province": "广东省",
+   "how": "province"
+  },
+  {
+   "service": "数愈大模型",
+   "provider": "四川数愈医疗科技有限公司",
+   "province": "四川省",
+   "how": "province"
+  },
+  {
+   "service": "南方基金理财助手大模型",
+   "provider": "南方基金管理股份有限公司",
+   "province": "广东省",
+   "how": "province"
+  },
+  {
+   "service": "小宁",
+   "provider": "辽宁民心出版传媒有限公司",
+   "province": "辽宁省",
+   "how": "province"
+  },
+  {
+   "service": "塔斯TARS大模型",
+   "provider": "浙江实在智能科技有限公司",
+   "province": "浙江省",
+   "how": "province"
+  },
+  {
+   "service": "法衡法律大语言模型",
+   "provider": "东南大学",
+   "province": "江苏省",
+   "how": "province"
+  },
+  {
+   "service": "天绛·诸葛大模型",
+   "provider": "天府绛溪实验室",
+   "province": "四川省",
+   "how": "province"
+  },
+  {
+   "service": "观观智媒体大模型",
+   "provider": "四川观察合创新媒体发展有限公司",
+   "province": "四川省",
+   "how": "province"
+  },
+  {
+   "service": "智海星河客服大模型",
+   "provider": "智海星河（浙江）科技有限公司",
+   "province": "浙江省",
+   "how": "province"
+  },
+  {
+   "service": "华东院工程大模型",
+   "provider": "中国电建集团华东勘测设计研究院有限公司",
+   "province": "浙江省",
+   "how": "province"
+  },
+  {
+   "service": "灵儿智能助手大模型",
+   "provider": "江苏灵匠信息科技有限公司",
+   "province": "江苏省",
+   "how": "province"
+  },
+  {
+   "service": "数广政通大模型",
+   "provider": "数字广西集团有限公司",
+   "province": "广西壮族自治区",
+   "how": "province"
+  },
+  {
+   "service": "瑞丰耘农业生产",
+   "provider": "江苏瑞丰信息技术股份有限公司",
+   "province": "江苏省",
+   "how": "province"
+  },
+  {
+   "service": "墨客大模型",
+   "provider": "浙江博采传媒有限公司",
+   "province": "浙江省",
+   "how": "province"
+  },
+  {
+   "service": "神思祝融大模型",
+   "provider": "神思电子技术股份有限公司",
+   "province": "山东省",
+   "how": "province"
+  },
+  {
+   "service": "清云大模型",
+   "provider": "中共云南省纪律检查委员会办公厅",
+   "province": "云南省",
+   "how": "province"
+  },
+  {
+   "service": "智宇大模型",
+   "provider": "创智和宇信息技术有限公司",
+   "province": "湖南省",
+   "how": "province"
+  },
+  {
+   "service": "今日钢铁大模型",
+   "provider": "今日钢铁电子商务（河北）有限公司",
+   "province": "河北省",
+   "how": "province"
+  },
+  {
+   "service": "创影营销垂直大模型",
+   "provider": "湖南创研科技股份有限公司",
+   "province": "湖南省",
+   "how": "province"
+  },
+  {
+   "service": "安利AI助手",
+   "provider": "安利（中国）日用品有限公司",
+   "province": "广东省",
+   "how": "province"
+  },
+  {
+   "service": "丰收萝卜大模型",
+   "provider": "浙江农商数字科技有限责任公司",
+   "province": "浙江省",
+   "how": "province"
+  },
+  {
+   "service": "纵目百川大模型",
+   "provider": "浙江澎城智能科技有限公司",
+   "province": "浙江省",
+   "how": "province"
+  },
+  {
+   "service": "黄山文旅大模型",
+   "provider": "安徽途马科技有限公司",
+   "province": "安徽省",
+   "how": "province"
+  },
+  {
+   "service": "地纬DareWen大模型",
+   "provider": "山大地纬软件股份有限公司",
+   "province": "山东省",
+   "how": "province"
+  },
+  {
+   "service": "师幼灵犀大模型",
+   "provider": "兑达（山东）教育科技有限公司",
+   "province": "山东省",
+   "how": "province"
+  },
+  {
+   "service": "翊海大模型",
+   "provider": "海纳云物联科技有限公司",
+   "province": "山东省",
+   "how": "province"
+  },
+  {
+   "service": "“贵人智办”AI助手",
+   "provider": "贵州大数据产业集团有限公司",
+   "province": "贵州省",
+   "how": "province"
+  },
+  {
+   "service": "小灵陪伴大模型",
+   "provider": "江苏心涧康科技有限公司",
+   "province": "江苏省",
+   "how": "province"
+  },
+  {
+   "service": "苏豪云大模型",
+   "provider": "江苏苏豪云商有限公司",
+   "province": "江苏省",
+   "how": "province"
+  },
+  {
+   "service": "新华大模型",
+   "provider": "江苏新华报业传媒集团有限公司",
+   "province": "江苏省",
+   "how": "province"
+  },
+  {
+   "service": "鹰眼大模型",
+   "provider": "中电鸿信信息科技有限公司",
+   "province": "江苏省",
+   "how": "province"
+  },
+  {
+   "service": "星火软件质量大模型",
+   "provider": "江苏讯智未来信息科技有限公司",
+   "province": "江苏省",
+   "how": "province"
+  },
+  {
+   "service": "汇智大模型",
+   "provider": "企查查科技股份有限公司",
+   "province": "江苏省",
+   "how": "province"
+  },
+  {
+   "service": "云圣低空大模型",
+   "provider": "江苏云圣智能科技有限责任公司",
+   "province": "江苏省",
+   "how": "province"
+  },
+  {
+   "service": "小微百事通",
+   "provider": "河北数微信息技术有限公司",
+   "province": "河北省",
+   "how": "province"
+  },
+  {
+   "service": "飞符大模型",
+   "provider": "浙江中之杰智能系统有限公司",
+   "province": "浙江省",
+   "how": "province"
+  },
+  {
+   "service": "MatInsight",
+   "provider": "浙江省白马湖实验室有限公司",
+   "province": "浙江省",
+   "how": "province"
+  },
+  {
+   "service": "亨通智缆",
+   "provider": "江苏亨通数字智能科技有限公司",
+   "province": "江苏省",
+   "how": "province"
+  },
+  {
+   "service": "制器论道",
+   "provider": "科德数控股份有限公司",
+   "province": "辽宁省",
+   "how": "province"
+  },
+  {
+   "service": "灵知AI",
+   "provider": "广东蘑菇物联科技有限公司",
+   "province": "广东省",
+   "how": "province"
+  },
+  {
+   "service": "乌龙大模型",
+   "provider": "广东爱简艺人工智能科技有限公司",
+   "province": "广东省",
+   "how": "province"
+  },
+  {
+   "service": "法拉魔方AI",
+   "provider": "广东魔方电竞文化科技有限公司",
+   "province": "广东省",
+   "how": "province"
+  },
+  {
+   "service": "矿灵",
+   "provider": "中国矿产资源集团大数据有限公司",
+   "province": "河北省",
+   "how": "province"
+  },
+  {
+   "service": "岭南文化",
+   "provider": "广东岭创数字科技有限公司",
+   "province": "广东省",
+   "how": "province"
+  },
+  {
+   "service": "太阳石大模型",
+   "provider": "中国煤炭科工集团有限公司",
+   "province": "国资委",
+   "how": "none"
+  },
+  {
+   "service": "元道智维启元",
+   "provider": "元道通信股份有限公司",
+   "province": "新疆维吾尔自治区",
+   "how": "province"
+  },
+  {
+   "service": "园企联政策问答助手",
+   "provider": "盛世智云（云南）软件有限公司",
+   "province": "云南省",
+   "how": "province"
+  },
+  {
+   "service": "瀚沫",
+   "provider": "国能大渡河大数据服务有限公司",
+   "province": "四川省",
+   "how": "province"
+  },
+  {
+   "service": "智旅",
+   "provider": "四川川投智胜数字科技有限公司",
+   "province": "四川省",
+   "how": "province"
+  },
+  {
+   "service": "DeepZang",
+   "provider": "西藏觉罗数字产业管理有限公司",
+   "province": "西藏自治区",
+   "how": "province"
+  },
+  {
+   "service": "智达",
+   "provider": "青海师范大学",
+   "province": "青海省",
+   "how": "province"
+  },
+  {
+   "service": "智像万千多模态大模型",
+   "provider": "浙江华智万像科技有限公司",
+   "province": "浙江省",
+   "how": "province"
+  },
+  {
+   "service": "博观文旅",
+   "provider": "陕西云创网络科技股份有限公司",
+   "province": "陕西省",
+   "how": "province"
+  },
+  {
+   "service": "闪电魔方",
+   "provider": "山东广播电视台",
+   "province": "山东省",
+   "how": "province"
+  },
+  {
+   "service": "“AI”教育教学专有大模型",
+   "provider": "山东财经大学",
+   "province": "山东省",
+   "how": "province"
+  },
+  {
+   "service": "知晓大模型",
+   "provider": "山东鲁商科技集团有限公司",
+   "province": "山东省",
+   "how": "province"
+  },
+  {
+   "service": "乘风营销大模型",
+   "provider": "山东开创云计算有限公司",
+   "province": "山东省",
+   "how": "province"
+  },
+  {
+   "service": "金圈数商大模型",
+   "provider": "山东影响力智能科技有限公司",
+   "province": "山东省",
+   "how": "province"
+  },
+  {
+   "service": "电擎大模型",
+   "provider": "中国电气装备集团有限公司",
+   "province": "国资委",
+   "how": "none"
+  },
+  {
+   "service": "经纬",
+   "provider": "中国铁塔股份有限公司",
+   "province": "国资委",
+   "how": "none"
+  },
+  {
+   "service": "共工大模型",
+   "provider": "华自科技股份有限公司",
+   "province": "湖南省",
+   "how": "province"
+  },
+  {
+   "service": "华数云启大模型",
+   "provider": "华数云科技有限公司",
+   "province": "浙江省",
+   "how": "province"
+  },
+  {
+   "service": "商学智脑BizBrain",
+   "provider": "浙江工商大学",
+   "province": "浙江省",
+   "how": "province"
+  },
+  {
+   "service": "稻享AI农业大模型",
+   "provider": "浙江王家粮仓供应链有限公司",
+   "province": "浙江省",
+   "how": "province"
+  },
+  {
+   "service": "爱思大语言模型",
+   "provider": "农信数智科技股份有限公司",
+   "province": "江苏省",
+   "how": "province"
+  },
+  {
+   "service": "阳光清言",
+   "provider": "西藏大学",
+   "province": "西藏自治区",
+   "how": "province"
+  },
+  {
+   "service": "和元智擎政易大模型",
+   "provider": "和元达信息科技有限公司",
+   "province": "广东省",
+   "how": "province"
+  },
+  {
+   "service": "LoguVLA大模型",
+   "provider": "福建汉特云智能科技有限公司",
+   "province": "福建省",
+   "how": "province"
+  },
+  {
+   "service": "孩子王大模型",
+   "provider": "孩子王儿童用品股份有限公司",
+   "province": "江苏省",
+   "how": "province"
+  },
+  {
+   "service": "牵星数据价值大模型",
+   "provider": "山东中测信息技术有限公司",
+   "province": "山东省",
+   "how": "province"
+  },
+  {
+   "service": "策源大模型",
+   "provider": "以萨技术股份有限公司",
+   "province": "山东省",
+   "how": "province"
+  },
+  {
+   "service": "聚通汇明大模型",
+   "provider": "山东渤聚通云计算有限公司",
+   "province": "山东省",
+   "how": "province"
+  },
+  {
+   "service": "今瞰大模型",
+   "provider": "山东联信数字科技有限公司",
+   "province": "山东省",
+   "how": "province"
+  },
+  {
+   "service": "信驭",
+   "provider": "山东信通电子股份有限公司",
+   "province": "山东省",
+   "how": "province"
+  },
+  {
+   "service": "优尼家大模型",
+   "provider": "浙江优尼家智能科技有限公司",
+   "province": "浙江省",
+   "how": "province"
+  },
+  {
+   "service": "金蝉智采",
+   "provider": "山西金蝉电子商务有限公司",
+   "province": "山西省",
+   "how": "province"
+  },
+  {
+   "service": "小奥餐饮大模型",
+   "provider": "奥琦玮科技（江苏）有限公司",
+   "province": "江苏省",
+   "how": "province"
+  },
+  {
+   "service": "玄武云裳",
+   "provider": "玄武智算（内蒙古）信息科技有限公司",
+   "province": "内蒙古自治区",
+   "how": "province"
+  },
+  {
+   "service": "蜀天云数大模型",
+   "provider": "工业云制造（四川）创新中心有限公司",
+   "province": "四川省",
+   "how": "province"
+  },
+  {
+   "service": "浩瀚大模型",
+   "provider": "江苏星图智能科技有限公司",
+   "province": "江苏省",
+   "how": "province"
+  },
+  {
+   "service": "博特文书",
+   "provider": "四川信工博特人工智能科技有限公司",
+   "province": "四川省",
+   "how": "province"
+  },
+  {
+   "service": "灵知泛传播大模型",
+   "provider": "四川封面传媒科技有限责任公司",
+   "province": "四川省",
+   "how": "province"
+  },
+  {
+   "service": "安全生产管控大模型",
+   "provider": "磁县鑫盛煤化工有限公司",
+   "province": "河北省",
+   "how": "province"
+  },
+  {
+   "service": "魁星大模型",
+   "provider": "广东讯飞启明科技发展有限公司",
+   "province": "广东省",
+   "how": "province"
+  },
+  {
+   "service": "优顶特多模态大模型",
+   "provider": "优顶特技术有限公司",
+   "province": "广东省",
+   "how": "province"
+  },
+  {
+   "service": "趣乐AI",
+   "provider": "广东云脑智能科技有限公司",
+   "province": "广东省",
+   "how": "province"
+  },
+  {
+   "service": "川文数文化大模型",
+   "provider": "四川省文化大数据有限责任公司",
+   "province": "四川省",
+   "how": "province"
+  },
+  {
+   "service": "先河繁星大模型",
+   "provider": "河北先河环保科技股份有限公司",
+   "province": "河北省",
+   "how": "province"
+  },
+  {
+   "service": "博智惊蛰大模型",
+   "provider": "博智安全科技股份有限公司",
+   "province": "江苏省",
+   "how": "province"
+  },
+  {
+   "service": "玺承SealSeek大模型",
+   "provider": "玺承控股集团有限公司",
+   "province": "江苏省",
+   "how": "province"
+  },
+  {
+   "service": "富衍商业大模型",
+   "provider": "江苏富衍信息科技有限公司",
+   "province": "江苏省",
+   "how": "province"
+  },
+  {
+   "service": "引力大模型",
+   "provider": "浙江百应科技有限公司",
+   "province": "浙江省",
+   "how": "province"
+  },
+  {
+   "service": "酷德AI",
+   "provider": "国网浙江省电力有限公司信息通信分公司",
+   "province": "浙江省",
+   "how": "province"
+  },
+  {
+   "service": "转炉智能炼钢大模型",
+   "provider": "河北永洋特钢集团有限公司",
+   "province": "河北省",
+   "how": "province"
+  },
+  {
+   "service": "老挝语基础大模型",
+   "provider": "广西东信智算科技有限公司",
+   "province": "广西壮族自治区",
+   "how": "province"
+  },
+  {
+   "service": "LeapAI",
+   "provider": "浙江凌艾未来科技有限公司",
+   "province": "浙江省",
+   "how": "province"
+  }
+ ]
+}

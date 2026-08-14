@@ -1,0 +1,320 @@
+{
+ "_comment": "Curated roster of the principal Chinese autonomous-driving organisations — the named-entity layer behind the autonomous vehicles sector page. Scope: robotaxi and robotruck operators, the assisted-driving suppliers selling a full stack to carmakers, the lidar and compute-platform makers the stack runs on, and the carmakers running their own in-house driving programmes. Deliberately NOT a market census: it is a hand-maintained roster of the organisations that define the field, so counts are indicative and additions are a judgement call. Autonomy is where three of this atlas's sectors overlap — the vehicle is NEV, the perception stack is AI, the compute is semiconductors — and a firm appears here only when driving autonomy is its primary identity, so nothing is double-counted: Horizon Robotics sits here rather than in semiconductors because it sells a driving platform, while Huawei's driving unit is left in the AI roster with its parent. Placed at the operating headquarters. Where a firm's permitted operating city or main test base differs from its headquarters, the entry names it under `sites` — printed but counted nowhere. No street coordinates are held: each entry carries a prefecture adcode and the map draws one marker per prefecture at the centroid. Each firm carries a `listing` field: the exchange and ticker where it is directly listed, `private`, `state` for a public-sector body, or `unit:<parent>` where the entity is a division of a listed group. Market capitalisation and valuation are deliberately not held — they move daily and no price feed is connected.",
+ "label": "China autonomous-driving companies (curated roster)",
+ "source": "Compiled from company disclosures, municipal robotaxi permit registers and exchange filings",
+ "confidence": "curated",
+ "asOf": "2026-07",
+ "tiers": {
+  "robotaxi": {
+   "en": "Robotaxi & robotruck operator",
+   "zh": "自动驾驶运营商",
+   "c": "#ec3013",
+   "note": "Runs a driverless fleet under municipal permit"
+  },
+  "stack": {
+   "en": "Assisted-driving supplier",
+   "zh": "智能驾驶供应商",
+   "c": "#0b6f68",
+   "note": "Sells a full driving stack to carmakers"
+  },
+  "sensor": {
+   "en": "Lidar & compute platform",
+   "zh": "传感器与计算平台",
+   "c": "#8a6f00",
+   "note": "Lidar, radar and driving-compute silicon"
+  },
+  "oem": {
+   "en": "Carmaker in-house programme",
+   "zh": "车企自研",
+   "c": "#4a4442",
+   "note": "Vehicle manufacturer developing its own autonomy"
+  }
+ },
+ "firms": [
+  {
+   "en": "Baidu Apollo Go",
+   "zh": "萝卜快跑",
+   "ad": 110000,
+   "tier": "robotaxi",
+   "model": "Apollo RT6",
+   "founded": 2017,
+   "note": "The largest permitted robotaxi fleet in China by ride count",
+   "listing": "unit:Baidu · HKEX 9888 · NASDAQ BIDU",
+   "sites": [
+    {
+     "ad": 430100
+    },
+    {
+     "ad": 440100
+    },
+    {
+     "ad": 510100
+    },
+    {
+     "ad": 440300
+    },
+    {
+     "ad": 120000
+    },
+    {
+     "ad": 420100,
+     "note": "the largest fully driverless service area"
+    }
+   ]
+  },
+  {
+   "en": "Pony.ai",
+   "zh": "小马智行",
+   "ad": 110000,
+   "tier": "robotaxi",
+   "model": "Gen-7 robotaxi",
+   "founded": 2016,
+   "note": "Driverless permits in all four tier-one cities; also runs robotrucks",
+   "listing": "NASDAQ PONY · HKEX 2026",
+   "sites": [
+    {
+     "ad": 440100
+    },
+    {
+     "ad": 440300
+    },
+    {
+     "ad": 310000
+    }
+   ]
+  },
+  {
+   "en": "WeRide",
+   "zh": "文远知行",
+   "ad": 440100,
+   "tier": "robotaxi",
+   "model": "GXR robotaxi · Robobus",
+   "founded": 2017,
+   "note": "Guangzhou operator with the widest overseas permit footprint",
+   "listing": "NASDAQ WRD · HKEX 0800",
+   "sites": [
+    {
+     "ad": 110000
+    },
+    {
+     "ad": 440300
+    }
+   ]
+  },
+  {
+   "en": "AutoX",
+   "zh": "安途",
+   "ad": 440300,
+   "tier": "robotaxi",
+   "model": "Gen5 RoboTaxi",
+   "founded": 2016,
+   "note": "Shenzhen operator; early to remove safety drivers in dense urban areas",
+   "listing": "private",
+   "sites": [
+    {
+     "ad": 310000
+    }
+   ]
+  },
+  {
+   "en": "Didi Autonomous Driving",
+   "zh": "滴滴自动驾驶",
+   "ad": 110000,
+   "tier": "robotaxi",
+   "model": "Didi robotaxi",
+   "founded": 2019,
+   "note": "The ride-hail platform's autonomy arm, testing on its own demand data",
+   "listing": "unit:DiDi Global",
+   "sites": [
+    {
+     "ad": 310000
+    },
+    {
+     "ad": 440100
+    }
+   ]
+  },
+  {
+   "en": "Inceptio Technology",
+   "zh": "嬴彻科技",
+   "ad": 310000,
+   "tier": "robotaxi",
+   "model": "Xuefeng heavy truck",
+   "founded": 2018,
+   "note": "Highway autonomy for freight, sold to logistics fleets rather than operated",
+   "listing": "private"
+  },
+  {
+   "en": "TuSimple",
+   "zh": "图森未来",
+   "ad": 110000,
+   "tier": "robotaxi",
+   "model": "Robotruck platform",
+   "founded": 2015,
+   "note": "Pioneered driverless trucking; since restructured away from US operations",
+   "listing": "private"
+  },
+  {
+   "en": "Trunk Technology",
+   "zh": "主线科技",
+   "ad": 110000,
+   "tier": "robotaxi",
+   "model": "Port robotruck",
+   "founded": 2017,
+   "note": "Container-terminal autonomy at Tianjin and Ningbo ports",
+   "listing": "private",
+   "sites": [
+    {
+     "ad": 120000,
+     "note": "the container terminal"
+    }
+   ]
+  },
+  {
+   "en": "Momenta",
+   "zh": "初速度",
+   "ad": 310000,
+   "tier": "stack",
+   "model": "Mpilot · MSD",
+   "founded": 2016,
+   "note": "The most widely designed-in assisted-driving supplier among Chinese OEMs",
+   "listing": "private"
+  },
+  {
+   "en": "Horizon Robotics",
+   "zh": "地平线",
+   "ad": 110000,
+   "tier": "sensor",
+   "model": "Journey 5 · Journey 6",
+   "founded": 2015,
+   "note": "Driving-compute silicon plus a full stack; the domestic alternative to Nvidia Drive",
+   "listing": "HKEX 9660"
+  },
+  {
+   "en": "Black Sesame Technologies",
+   "zh": "黑芝麻智能",
+   "ad": 440300,
+   "tier": "sensor",
+   "model": "Huashan · Wudang",
+   "founded": 2016,
+   "note": "Automotive compute SoCs for domain and central controllers",
+   "listing": "HKEX 2533"
+  },
+  {
+   "en": "Hesai Technology",
+   "zh": "禾赛科技",
+   "ad": 310000,
+   "tier": "sensor",
+   "model": "AT128 · ATX",
+   "founded": 2014,
+   "note": "The largest lidar maker by volume shipped",
+   "listing": "NASDAQ HSAI · HKEX 2525"
+  },
+  {
+   "en": "RoboSense",
+   "zh": "速腾聚创",
+   "ad": 440300,
+   "tier": "sensor",
+   "model": "MX · M series",
+   "founded": 2014,
+   "note": "Shenzhen lidar maker with the broadest OEM design-in list",
+   "listing": "HKEX 2498"
+  },
+  {
+   "en": "Seyond",
+   "zh": "图达通",
+   "ad": 310000,
+   "tier": "sensor",
+   "model": "Falcon lidar",
+   "founded": 2016,
+   "note": "Long-range lidar, originally built for NIO's platform",
+   "listing": "private"
+  },
+  {
+   "en": "Huawei Intelligent Automotive Solution",
+   "zh": "华为车BU",
+   "ad": 440300,
+   "tier": "stack",
+   "model": "ADS 4",
+   "founded": 2019,
+   "note": "Sells a complete driving and cockpit stack; the anchor of the Aito partnerships",
+   "listing": "unit:Huawei · private"
+  },
+  {
+   "en": "DJI Automotive",
+   "zh": "卓驭科技",
+   "ad": 440300,
+   "tier": "stack",
+   "model": "Chengxing platform",
+   "founded": 2016,
+   "note": "Spun out of DJI; vision-led stack at a low bill of materials",
+   "listing": "private"
+  },
+  {
+   "en": "iMotion Automotive",
+   "zh": "知行汽车科技",
+   "ad": 320500,
+   "tier": "stack",
+   "model": "iDC domain controller",
+   "founded": 2016,
+   "note": "Suzhou supplier of driving domain controllers",
+   "listing": "HKEX 1274"
+  },
+  {
+   "en": "Freetech",
+   "zh": "福瑞泰克",
+   "ad": 330100,
+   "tier": "stack",
+   "model": "ADC domain controller",
+   "founded": 2016,
+   "note": "Hangzhou tier-one selling assisted-driving systems to domestic OEMs",
+   "listing": "private"
+  },
+  {
+   "en": "Xpeng XNGP",
+   "zh": "小鹏智能驾驶",
+   "ad": 440100,
+   "tier": "oem",
+   "model": "XNGP",
+   "founded": 2018,
+   "note": "The most vertically integrated OEM programme, silicon included",
+   "listing": "unit:XPeng · NYSE XPEV · HKEX 9868"
+  },
+  {
+   "en": "NIO Autonomous Driving",
+   "zh": "蔚来智能驾驶",
+   "ad": 310000,
+   "tier": "oem",
+   "model": "NAD · Shenji NX9031",
+   "founded": 2016,
+   "note": "In-house stack on its own inference chip",
+   "listing": "unit:NIO · NYSE NIO · HKEX 9866",
+   "sites": [
+    {
+     "ad": 340100,
+     "note": "NIO China, where the stack is developed"
+    }
+   ]
+  },
+  {
+   "en": "Li Auto Autonomous Driving",
+   "zh": "理想智能驾驶",
+   "ad": 110000,
+   "tier": "oem",
+   "model": "AD Max",
+   "founded": 2019,
+   "note": "End-to-end driving model trained on its own fleet data",
+   "listing": "unit:Li Auto · NASDAQ LI · HKEX 2015"
+  },
+  {
+   "en": "BYD Intelligent Driving",
+   "zh": "比亚迪智驾",
+   "ad": 440300,
+   "tier": "oem",
+   "model": "God's Eye 天神之眼",
+   "founded": 2018,
+   "note": "Put assisted driving into entry-level cars at scale",
+   "listing": "unit:BYD · SZSE 002594 · HKEX 1211"
+  }
+ ]
+}
